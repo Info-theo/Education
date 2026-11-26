@@ -3,6 +3,7 @@
 //
 // Usage (depuis la racine du dépôt) :
 //   node tools/build-catalog.mjs            valide puis écrit Flutter_app/assets/catalog.json
+//                                           et le tableau RESSOURCES.md
 //   node tools/build-catalog.mjs --check    valide seulement (aucun fichier écrit)
 //   node tools/build-catalog.mjs --out a.json --out b.json   destinations personnalisées
 //   node tools/build-catalog.mjs --quiet    masque les avertissements
@@ -14,6 +15,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadCatalog, printIssues } from "./catalog.mjs";
+import { buildTable } from "./build-table.mjs";
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const args = process.argv.slice(2);
@@ -58,5 +60,9 @@ if (!checkOnly) {
     fs.mkdirSync(path.dirname(dest), { recursive: true });
     fs.writeFileSync(dest, json);
     console.log(`→ ${path.relative(repoRoot, dest)}`);
+  }
+  if (!outs.length && !process.env.RESOURCES_DIR) {
+    fs.writeFileSync(path.join(repoRoot, "RESSOURCES.md"), buildTable(catalog.resources, catalog.ordreNiveaux));
+    console.log("→ RESSOURCES.md");
   }
 }

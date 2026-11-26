@@ -24,6 +24,10 @@ Flutter_app/      application Flutter (mobile, web, Windows) — version guidée
   (voir « Vérifier les liens »).
 - `generic_data.json` : ordre des niveaux, couleurs et icônes des niveaux et des matières.
 
+[`RESSOURCES.md`](RESSOURCES.md) : tableau de toutes les ressources (une ligne par matière, une colonne par niveau),
+avec la nature de chacune (cours complet, exercices, ressource, vidéo). Il est **généré** par
+`node tools/build-catalog.mjs` (ou `node tools/build-table.mjs`) : on ne le modifie pas à la main.
+
 Dans VS Code, les fichiers `cours*.json` sont vérifiés pendant la saisie grâce au schéma
 `tools/cours.schema.json` (autocomplétion et soulignement des erreurs).
 
