@@ -1,0 +1,34 @@
+[
+  {
+    "titre": "Biotechnologies en Seconde : vidéos et révisions",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Lumni (France Télévisions)",
+    "url": "https://www.lumni.fr/lycee/seconde/biotechnologies",
+    "titrePage": "Biotechnologies en Seconde | Lumni"
+  },
+  {
+    "titre": "Création et innovation technologiques en Seconde : vidéos et révisions",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Lumni (France Télévisions)",
+    "url": "https://www.lumni.fr/lycee/seconde/creation-et-innovation-technologiques",
+    "titrePage": "Création et innovation technologiques en Seconde | Lumni"
+  },
+  {
+    "titre": "Santé et social en Seconde : vidéos et révisions",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Lumni (France Télévisions)",
+    "url": "https://www.lumni.fr/lycee/seconde/sante-et-social",
+    "titrePage": "Santé et social en Seconde | Lumni"
+  },
+  {
+    "titre": "Sciences et laboratoire en Seconde : vidéos et révisions",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Lumni (France Télévisions)",
+    "url": "https://www.lumni.fr/lycee/seconde/sciences-et-laboratoire",
+    "titrePage": "Sciences et laboratoire en Seconde | Lumni"
+  }
+]

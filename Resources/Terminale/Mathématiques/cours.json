@@ -29,5 +29,29 @@
     "source": "Sésamath",
     "url": "https://mathenpoche.sesamath.net/",
     "titrePage": "Mathenpoche - accueil - index"
+  },
+  {
+    "titre": "Mathématiques complémentaires en Terminale : vidéos et révisions",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Lumni (France Télévisions)",
+    "url": "https://www.lumni.fr/lycee/terminale/mathematiques-complementaires",
+    "titrePage": "Mathématiques complémentaires en Terminale | Lumni"
+  },
+  {
+    "titre": "Mathématiques expertes en Terminale : vidéos et révisions",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Lumni (France Télévisions)",
+    "url": "https://www.lumni.fr/lycee/terminale/mathematiques-expertes",
+    "titrePage": "Mathématiques expertes en Terminale | Lumni"
+  },
+  {
+    "titre": "Maths (voie technologique) en Terminale : vidéos et révisions",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Lumni (France Télévisions)",
+    "url": "https://www.lumni.fr/lycee/terminale/maths-voie-techno",
+    "titrePage": "Maths (voie techno) en Terminale - Révisions & vidéos | Lumni"
   }
 ]

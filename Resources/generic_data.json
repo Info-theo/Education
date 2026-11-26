@@ -106,7 +106,23 @@
         "border": "#a5b4fc",
         "text": "#3730a3",
         "card": "#f8f9ff"
-      }
+      },
+
+      "Allemand": { "base": "#fefce8", "selected": "#ca8a04", "border": "#fde047", "text": "#854d0e", "card": "#fffef5" },
+      "Arts": { "base": "#fdf2f8", "selected": "#db2777", "border": "#f9a8d4", "text": "#9d174d", "card": "#fff8fc" },
+      "EPS": { "base": "#ecfdf5", "selected": "#059669", "border": "#6ee7b7", "text": "#065f46", "card": "#f5fffb" },
+      "Enseignement scientifique": { "base": "#f0fdfa", "selected": "#0d9488", "border": "#5eead4", "text": "#115e59", "card": "#f6fffd" },
+      "Enseignements technologiques": { "base": "#f8fafc", "selected": "#475569", "border": "#cbd5e1", "text": "#334155", "card": "#fcfdfe" },
+      "HLP": { "base": "#faf5ff", "selected": "#9333ea", "border": "#d8b4fe", "text": "#6b21a8", "card": "#fdfaff" },
+      "LLCER": { "base": "#f0f9ff", "selected": "#0284c7", "border": "#7dd3fc", "text": "#075985", "card": "#f7fcff" },
+      "Langues anciennes": { "base": "#fafaf9", "selected": "#a16207", "border": "#d6d3d1", "text": "#57534e", "card": "#fdfdfc" },
+      "NSI (option)": { "base": "#f0fdf4", "selected": "#16a34a", "border": "#86efac", "text": "#166534", "card": "#f7fff9" },
+      "Philosophie": { "base": "#f5f3ff", "selected": "#7c3aed", "border": "#c4b5fd", "text": "#5b21b6", "card": "#fbfaff" },
+      "SES": { "base": "#fff1f2", "selected": "#e11d48", "border": "#fda4af", "text": "#9f1239", "card": "#fff8f9" },
+      "SNT": { "base": "#ecfeff", "selected": "#0891b2", "border": "#67e8f9", "text": "#155e75", "card": "#f5feff" },
+      "Sciences": { "base": "#f7fee7", "selected": "#65a30d", "border": "#bef264", "text": "#3f6212", "card": "#fbfff3" },
+      "Sciences de l'ingénieur": { "base": "#fff7ed", "selected": "#c2410c", "border": "#fdba74", "text": "#7c2d12", "card": "#fffaf5" },
+      "Technologie": { "base": "#f1f5f9", "selected": "#64748b", "border": "#cbd5e1", "text": "#334155", "card": "#fafbfc" }
     },
     "icons": {
       "niveaux": {
@@ -136,7 +152,22 @@
         "SVT": "🌱",
         "Anglais": "🌍",
         "Espagnol": "🗣️",
-        "EMC": "⚖️"
+        "EMC": "⚖️",
+        "Allemand": "🥨",
+        "Arts": "🎨",
+        "EPS": "⚽",
+        "Enseignement scientifique": "🔭",
+        "Enseignements technologiques": "🏭",
+        "HLP": "📜",
+        "LLCER": "🌐",
+        "Langues anciennes": "🏛️",
+        "NSI (option)": "💻",
+        "Philosophie": "🤔",
+        "SES": "📊",
+        "SNT": "🖥️",
+        "Sciences": "🔬",
+        "Sciences de l'ingénieur": "⚙️",
+        "Technologie": "🔧"
       }
     }
   }

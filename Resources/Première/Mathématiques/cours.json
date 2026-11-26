@@ -29,5 +29,21 @@
     "source": "Sésamath",
     "url": "https://mathenpoche.sesamath.net/",
     "titrePage": "Mathenpoche - accueil - index"
+  },
+  {
+    "titre": "Maths (voie générale) en Première : vidéos et révisions",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Lumni (France Télévisions)",
+    "url": "https://www.lumni.fr/lycee/premiere/maths-voie-generale",
+    "titrePage": "Maths (voie générale) en Première - Révisions & vidéos | Lumni"
+  },
+  {
+    "titre": "Maths (voie technologique) en Première : vidéos et révisions",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Lumni (France Télévisions)",
+    "url": "https://www.lumni.fr/lycee/premiere/maths-voie-techno",
+    "titrePage": "Maths (voie techno) en Première - Révisions & vidéos | Lumni"
   }
 ]

@@ -7,5 +7,13 @@
     "nature": "ressource",
     "source": "Site pédagogique D",
     "url": "data/Terminale/Mathématiques/cours.json"
+  },
+  {
+    "titre": "NSI (numérique et sciences informatiques) en Terminale : vidéos et révisions",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Lumni (France Télévisions)",
+    "url": "https://www.lumni.fr/lycee/terminale/nsi",
+    "titrePage": "Numérique et sciences informatiques en Terminale | Lumni"
   }
 ]

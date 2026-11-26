@@ -26,5 +26,13 @@
         "titrePage": "THEME III - L'information (vecteurs, nécessité, enjeux) - Cours d'Histoire Géographie et HGGSP en lycée"
       }
     ]
+  },
+  {
+    "titre": "EMC en Seconde : vidéos et révisions",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Lumni (France Télévisions)",
+    "url": "https://www.lumni.fr/lycee/seconde/enseignement-moral-et-civique",
+    "titrePage": "EMC en Seconde - Révisions & vidéos | Lumni"
   }
 ]
