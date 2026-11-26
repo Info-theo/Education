@@ -4,7 +4,10 @@
 > `node tools/build-catalog.mjs`). **Ne pas le modifier à la main** : modifie les fichiers
 > `Resources/<Niveau>/<Matière>/cours*.json`, puis relance la commande.
 
-**288 ressources publiées** : 68 cours complets, 35 exercices, 185 ressources, dont 14 vidéos.
+**Version filtrable** (cours complets, exercices, ressources, vidéos ; par cycle) : page « Tableau » du site,
+[info-theo.github.io/Education/tableau/](https://info-theo.github.io/Education/tableau/).
+
+**288 ressources publiées** : 67 cours complets, 35 exercices, 186 ressources, dont 14 vidéos.
 
 Légende : 📚 cours complet (propre au niveau, suit le programme) · ✏️ exercices · 🧰 ressource (outil, site général, révisions) · 🎬 vidéo · — rien pour l'instant
 
@@ -52,7 +55,7 @@ Dans chaque case : cours complets / total des ressources.
 
 | Matière | L1 |
 |---|:---:|
-| Physique | 1 / 1 |
+| Physique-Chimie | 0 / 1 |
 
 ## Primaire
 
@@ -94,4 +97,4 @@ Dans chaque case : cours complets / total des ressources.
 
 | Matière | L1 |
 |---|---|
-| **Physique** | 📚 [Physique Chimie Terminale](https://www.pccl.fr/classes_preparatoires_scientifiques_cpge_mpsi_pcsi_ptsi.htm) |
+| **Physique-Chimie** | 🧰 [Physique-chimie en prépa scientifique (CPGE MPSI, PCSI, PTSI) : animations et vidéos](https://www.pccl.fr/classes_preparatoires_scientifiques_cpge_mpsi_pcsi_ptsi.htm) |

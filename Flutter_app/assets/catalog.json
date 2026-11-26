@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-26T10:19:07.657Z",
+  "generatedAt": "2026-11-26T14:31:36.230Z",
   "ordreNiveaux": [
     "CP",
     "CE1",
@@ -2529,15 +2529,15 @@
     },
     {
       "niveau": "L1",
-      "matiere": "Physique",
+      "matiere": "Physique-Chimie",
       "chapitre": "",
-      "titre": "Physique Chimie Terminale",
+      "titre": "Physique-chimie en prépa scientifique (CPGE MPSI, PCSI, PTSI) : animations et vidéos",
       "type": "link",
-      "nature": "cours",
+      "nature": "ressource",
       "source": "PCCL Physique Chimie Collège Lycée",
       "url": "https://www.pccl.fr/classes_preparatoires_scientifiques_cpge_mpsi_pcsi_ptsi.htm",
       "titrePage": "PCCL - Physique Chimie Classes Préparatoires Scientifiques. CPGE - MPSI - PCSI - PTSI - Animations flash interactives gratuites",
-      "sourceFile": "L1/Physique/cours.json",
+      "sourceFile": "L1/Physique-Chimie/cours.json",
       "courseLabel": "cours.json"
     },
     {

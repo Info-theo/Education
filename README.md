@@ -27,6 +27,7 @@ Flutter_app/      application Flutter (mobile, web, Windows) — version guidée
 [`RESSOURCES.md`](RESSOURCES.md) : tableau de toutes les ressources (une ligne par matière, une colonne par niveau),
 avec la nature de chacune (cours complet, exercices, ressource, vidéo). Il est **généré** par
 `node tools/build-catalog.mjs` (ou `node tools/build-table.mjs`) : on ne le modifie pas à la main.
+La même vue, **filtrable** par catégorie et par cycle, est la page `/tableau/` du site.
 
 Dans VS Code, les fichiers `cours*.json` sont vérifiés pendant la saisie grâce au schéma
 `tools/cours.schema.json` (autocomplétion et soulignement des erreurs).
@@ -121,6 +122,7 @@ Le workflow `.github/workflows/pages.yml` construit les deux applications et pub
 |---|---|
 | `https://<compte>.github.io/<dépôt>/` | version React guidée |
 | `…/avance/` | version React, recherche avancée |
+| `…/tableau/` | tableau filtrable des ressources (matière × niveau) |
 | `…/flutter/` | version Flutter (web) |
 | `…/catalog.json` | catalogue complet des ressources |
 

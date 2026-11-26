@@ -155,6 +155,9 @@ export default function PageClient({
           <Link href="/" className="switch-link">
             ← Version guidée
           </Link>
+          <Link href="/tableau" className="switch-link">
+            📋 Tableau
+          </Link>
           <a
             href={suggestUrl(
               selectedNiveaux.length === 1 ? selectedNiveaux[0] : null,

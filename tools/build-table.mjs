@@ -54,6 +54,9 @@ export function buildTable(resources, ordreNiveaux = []) {
     "> `node tools/build-catalog.mjs`). **Ne pas le modifier à la main** : modifie les fichiers",
     "> `Resources/<Niveau>/<Matière>/cours*.json`, puis relance la commande.",
     "",
+    "**Version filtrable** (cours complets, exercices, ressources, vidéos ; par cycle) : page « Tableau » du site,",
+    "[info-theo.github.io/Education/tableau/](https://info-theo.github.io/Education/tableau/).",
+    "",
     `**${resources.length} ressources publiées** : ${byNature("cours")} cours complets, ${byNature("exercices")} exercices, ` +
       `${byNature("ressource")} ressources, dont ${resources.filter(isVideo).length} vidéos.`,
     "",

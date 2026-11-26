@@ -243,6 +243,9 @@ export default function PageClient({
               >
                 💡 Suggérer une ressource
               </a>
+              <Link href="/tableau" className="switch-link">
+                📋 Tableau
+              </Link>
               <Link href="/avance" className="switch-link">
                 Recherche avancée →
               </Link>
