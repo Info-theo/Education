@@ -71,7 +71,7 @@ void main() {
 
     await tester.tap(find.textContaining('Cours complets'));
     await tester.pumpAndSettle();
-    expect(find.text('$cours · Cours complets'), findsOneWidget);
+    expect(find.text('📚 $cours cours complet${cours > 1 ? 's' : ''}'), findsOneWidget);
     expect(find.text('📚 Cours complet'), findsNWidgets(cours));
   });
 
@@ -88,5 +88,29 @@ void main() {
     expect(suggest.queryParameters['template'], 'suggestion.yml');
     expect(suggest.queryParameters['niveau'], '3ème');
     expect(suggest.queryParameters['title'], '[Suggestion] 3ème · SVT');
+  });
+
+  testWidgets("étape 2 : le filtre « Cours complets » est repris à l'étape 3", (tester) async {
+    tester.view.physicalSize = const Size(1200, 3000);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+
+    await tester.pumpWidget(MaterialApp(home: SubjectsScreen(catalog: catalog, niveau: '3ème')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.widgetWithText(ChoiceChip, 'Tout (${catalog.countForLevel('3ème')})'));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('📚 1 cours complet'), findsWidgets); // indice sous chaque matière
+
+    await tester.tap(find.textContaining('📚 Cours complets'));
+    await tester.pumpAndSettle();
+    expect(find.text('Pas de cours complets'), findsWidgets); // Anglais, Espagnol…
+
+    await tester.tap(find.text('Mathématiques'));
+    await tester.pumpAndSettle();
+    expect(find.text('📚 1 cours complet'), findsOneWidget); // titre de l'étape 3
+
+    // Remet le filtre à zéro pour les autres tests.
+    await tester.tap(find.textContaining('Tout ('));
+    await tester.pumpAndSettle();
   });
 }

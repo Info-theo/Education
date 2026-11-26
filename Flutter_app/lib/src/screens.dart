@@ -9,6 +9,9 @@ import 'widgets.dart';
 const _lastLevelKey = 'education:dernier-niveau';
 const allSubjects = '__toutes__';
 
+/// « 1 cours complet », « 3 cours complets », « 2 vidéos »…
+String kindCount(int n, Category c) => '$n ${(n > 1 ? c.label : c.tag).toLowerCase()}';
+
 /// Filtre par catégorie, conservé d'une matière à l'autre pendant la session.
 Category? _lastCategory;
 
@@ -158,20 +161,47 @@ class _LevelsScreenState extends State<LevelsScreen> {
 /* Étape 2 : la matière                                                */
 /* ------------------------------------------------------------------ */
 
-class SubjectsScreen extends StatelessWidget {
+class SubjectsScreen extends StatefulWidget {
   const SubjectsScreen({super.key, required this.catalog, required this.niveau});
 
   final Catalog catalog;
   final String niveau;
 
   @override
-  Widget build(BuildContext context) {
-    final subjects = catalog.subjectsFor(niveau);
-    final total = catalog.countForLevel(niveau);
+  State<SubjectsScreen> createState() => _SubjectsScreenState();
+}
 
-    void open(String matiere) => Navigator.of(context).push(MaterialPageRoute(
+class _SubjectsScreenState extends State<SubjectsScreen> {
+  Category? _category = _lastCategory;
+
+  void _setCategory(Category? value) => setState(() => _category = _lastCategory = value);
+
+  @override
+  Widget build(BuildContext context) {
+    final catalog = widget.catalog;
+    final niveau = widget.niveau;
+    final subjects = catalog.subjectsFor(niveau);
+    final ofLevel = catalog.forLevel(niveau);
+    final total = ofLevel.length;
+
+    int countFor(String? matiere, Category? c) =>
+        ofLevel.where((r) => (matiere == null || r.matiere == matiere) && (c == null || r.matches(c))).length;
+
+    // Au retour de l'étape 3, reprendre le filtre éventuellement changé là-bas.
+    void open(String matiere) => Navigator.of(context)
+        .push(MaterialPageRoute(
           builder: (_) => ResourcesScreen(catalog: catalog, niveau: niveau, matiere: matiere),
-        ));
+        ))
+        .then((_) {
+          if (mounted) setState(() => _category = _lastCategory);
+        });
+
+    String countLabel(String? matiere) {
+      final c = _category;
+      if (c == null) return plural(matiere == null ? total : countFor(matiere, null), 'ressource');
+      final n = countFor(matiere, c);
+      return n == 0 ? 'Pas de ${c.label.toLowerCase()}' : '${c.icon} ${kindCount(n, c)}';
+    }
 
     return withLevelTheme(
       context,
@@ -186,8 +216,33 @@ class SubjectsScreen extends StatelessWidget {
           SectionTitle(
             eyebrow: 'Étape 2',
             title: 'Choisis ta matière',
-            trailing: Text('${plural(total, 'ressource')} en $niveau', style: const TextStyle(color: muted)),
+            trailing: Text(
+              _category == null
+                  ? '${plural(total, 'ressource')} en $niveau'
+                  : '${kindCount(countFor(null, _category), _category!)} en $niveau',
+              style: const TextStyle(color: muted),
+            ),
           ),
+          if (total > 0) ...[
+            Wrap(spacing: 8, runSpacing: 8, children: [
+              ChoiceChip(
+                label: Text('Tout ($total)'),
+                selected: _category == null,
+                onSelected: (_) => _setCategory(null),
+              ),
+              for (final c in Category.values)
+                if (countFor(null, c) > 0 || c == _category)
+                  Tooltip(
+                    message: c.hint,
+                    child: ChoiceChip(
+                      label: Text('${c.icon} ${c.label} (${countFor(null, c)})'),
+                      selected: _category == c,
+                      onSelected: (on) => _setCategory(on ? c : null),
+                    ),
+                  ),
+            ]),
+            const SizedBox(height: 16),
+          ],
           if (subjects.isEmpty)
             EmptyState(onBack: () => Navigator.of(context).pop())
           else
@@ -195,18 +250,26 @@ class SubjectsScreen extends StatelessWidget {
               minWidth: 220,
               children: [
                 for (final s in subjects)
-                  ChoiceTile(
-                    icon: catalog.subjectIcon(s.key),
-                    title: s.key,
-                    count: plural(s.value, 'ressource'),
-                    palette: catalog.subjectPalette(s.key),
-                    onTap: () => open(s.key),
+                  Opacity(
+                    opacity: _category != null && countFor(s.key, _category) == 0 ? 0.5 : 1,
+                    child: ChoiceTile(
+                      icon: catalog.subjectIcon(s.key),
+                      title: s.key,
+                      hint: _category == null
+                          ? (countFor(s.key, Category.cours) > 0
+                              ? '📚 ${plural(countFor(s.key, Category.cours), 'cours complet')}'
+                              : 'Pas encore de cours complet')
+                          : null,
+                      count: countLabel(s.key),
+                      palette: catalog.subjectPalette(s.key),
+                      onTap: () => open(s.key),
+                    ),
                   ),
                 ChoiceTile(
                   icon: '✨',
                   title: 'Tout voir',
                   hint: 'Toutes les matières de $niveau',
-                  count: plural(total, 'ressource'),
+                  count: countLabel(null),
                   onTap: () => open(allSubjects),
                 ),
               ],
@@ -292,7 +355,7 @@ class _ResourcesScreenState extends State<ResourcesScreen> {
               eyebrow: 'Étape 3',
               title: _category == null
                   ? '${plural(results.length, 'ressource')} pour toi'
-                  : '${results.length} · ${_category!.label}',
+                  : '${_category!.icon} ${kindCount(results.length, _category!)}',
               trailing: courses.length > 1
                   ? SegmentedButton<String?>(
                       showSelectedIcon: false,

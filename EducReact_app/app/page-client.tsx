@@ -71,6 +71,11 @@ function typeInfo(r: Resource) {
   return { icon: "🌐", label: "Site web", action: "Ouvrir le site" };
 }
 
+/** « 1 cours complet », « 3 cours complets », « 2 vidéos »… */
+function kindCount(n: number, kind: Kind) {
+  return `${n} ${(n > 1 ? kindInfo(kind).label : kindInfo(kind).tag).toLowerCase()}`;
+}
+
 function plural(n: number, word: string) {
   return `${n} ${word}${n > 1 ? "s" : ""}`;
 }
@@ -158,6 +163,14 @@ export default function PageClient({
     ressourcesNiveau.forEach((r) => map.set(r.matiere, (map.get(r.matiere) ?? 0) + 1));
     return [...map.entries()].sort((a, b) => a[0].localeCompare(b[0], "fr"));
   }, [ressourcesNiveau]);
+
+  /** Étape 2 : nombre de ressources par catégorie pour tout le niveau, et par matière. */
+  const kindCountsNiveau = useMemo(
+    () => KINDS.map((k) => ({ ...k, count: ressourcesNiveau.filter((r) => matchesKind(r, k.id)).length })),
+    [ressourcesNiveau]
+  );
+  const countFor = (m: string | null, k: Kind | null) =>
+    ressourcesNiveau.filter((r) => (m === null || r.matiere === m) && (k === null || matchesKind(r, k))).length;
 
   const ressourcesMatiere = useMemo(
     () => (matiere === ALL_SUBJECTS ? ressourcesNiveau : ressourcesNiveau.filter((r) => r.matiere === matiere)),
@@ -388,8 +401,34 @@ export default function PageClient({
               <p className="eyebrow">Étape 2</p>
               <h2>Choisis ta matière</h2>
             </div>
-            <p className="section-note">{plural(ressourcesNiveau.length, "ressource")} en {niveau}</p>
+            <p className="section-note">
+              {kind
+                ? `${kindCount(countFor(null, kind), kind)} en ${niveau}`
+                : `${plural(ressourcesNiveau.length, "ressource")} en ${niveau}`}
+            </p>
           </section>
+
+          {ressourcesNiveau.length ? (
+            <div className="kind-filter" role="group" aria-label="Ce que tu cherches">
+              <button type="button" className="kind-chip" aria-pressed={kind === null} onClick={() => setKind(null)}>
+                Tout <span className="kind-count">{ressourcesNiveau.length}</span>
+              </button>
+              {kindCountsNiveau
+                .filter((k) => k.count > 0 || k.id === kind)
+                .map((k) => (
+                  <button
+                    key={k.id}
+                    type="button"
+                    className="kind-chip"
+                    title={k.hint}
+                    aria-pressed={kind === k.id}
+                    onClick={() => setKind((prev) => (prev === k.id ? null : k.id))}
+                  >
+                    {k.icon} {k.label} <span className="kind-count">{k.count}</span>
+                  </button>
+                ))}
+            </div>
+          ) : null}
 
           {matieres.length === 0 ? (
             <EmptyState onBack={goHome} />
@@ -397,11 +436,13 @@ export default function PageClient({
             <div className="tile-grid">
               {matieres.map(([m, count], i) => {
                 const p = palette(m, "matiere");
+                const nCours = countFor(m, "cours");
+                const nKind = kind ? countFor(m, kind) : count;
                 return (
                   <button
                     key={m}
                     type="button"
-                    className="tile"
+                    className={`tile ${kind && nKind === 0 ? "dimmed" : ""}`}
                     style={
                       {
                         "--tile-bg": p.base,
@@ -415,7 +456,18 @@ export default function PageClient({
                   >
                     <span className="tile-icon">{styleData.icons?.matieres?.[m] ?? "📘"}</span>
                     <span className="tile-title">{m}</span>
-                    <span className="tile-count">{plural(count, "ressource")}</span>
+                    {kind ? (
+                      <span className="tile-count">
+                        {nKind === 0 ? `Pas de ${kindInfo(kind).label.toLowerCase()}` : `${kindInfo(kind).icon} ${kindCount(nKind, kind)}`}
+                      </span>
+                    ) : (
+                      <>
+                        <span className="tile-hint">
+                          {nCours ? `📚 ${plural(nCours, "cours complet")}` : "Pas encore de cours complet"}
+                        </span>
+                        <span className="tile-count">{plural(count, "ressource")}</span>
+                      </>
+                    )}
                   </button>
                 );
               })}
@@ -428,7 +480,9 @@ export default function PageClient({
                 <span className="tile-icon">✨</span>
                 <span className="tile-title">Tout voir</span>
                 <span className="tile-hint">Toutes les matières de {niveau}</span>
-                <span className="tile-count">{plural(ressourcesNiveau.length, "ressource")}</span>
+                <span className="tile-count">
+                  {kind ? `${kindInfo(kind).icon} ${kindCount(countFor(null, kind), kind)}` : plural(ressourcesNiveau.length, "ressource")}
+                </span>
               </button>
             </div>
           )}
@@ -442,7 +496,7 @@ export default function PageClient({
             <div>
               <p className="eyebrow">Étape 3</p>
               <h2>
-                {kind ? `${resultats.length} · ${kindInfo(kind).label}` : `${plural(resultats.length, "ressource")} pour toi`}
+                {kind ? `${kindInfo(kind).icon} ${kindCount(resultats.length, kind)}` : `${plural(resultats.length, "ressource")} pour toi`}
               </h2>
             </div>
             {courses.length > 1 ? (

@@ -888,3 +888,18 @@ button {
   color: var(--accent);
   text-decoration: underline;
 }
+
+/* Matière sans ressource pour le filtre choisi (étape 2) : reste cliquable, mais en retrait. */
+/* (l'animation d'apparition fixe l'opacité de la tuile : on estompe donc son contenu) */
+.tile.dimmed {
+  border-style: dashed;
+}
+
+.tile.dimmed > * {
+  opacity: 0.45;
+  filter: grayscale(0.7);
+}
+
+.tile.dimmed:hover > * {
+  opacity: 0.8;
+}
