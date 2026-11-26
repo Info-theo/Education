@@ -98,6 +98,14 @@
         "border": "#fdba74",
         "text": "#9a3412",
         "card": "#fffaf5"
+      },
+
+      "EMC": {
+        "base": "#eef2ff",
+        "selected": "#4338ca",
+        "border": "#a5b4fc",
+        "text": "#3730a3",
+        "card": "#f8f9ff"
       }
     },
     "icons": {
@@ -127,7 +135,8 @@
         "Physique-Chimie": "🧪",
         "SVT": "🌱",
         "Anglais": "🌍",
-        "Espagnol": "🗣️"
+        "Espagnol": "🗣️",
+        "EMC": "⚖️"
       }
     }
   }

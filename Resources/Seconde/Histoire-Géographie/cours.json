@@ -144,33 +144,5 @@
         "titrePage": "Thème IV - L'Afrique australe : un espace en profonde mutation - Cours d'Histoire Géographie et HGGSP en lycée"
       }
     ]
-  },
-  {
-    "titre": "EMC 2nde : cours de M. Bouvier (programme 2024)",
-    "type": "link",
-    "nature": "cours",
-    "source": "Yann Bouvier (professeur d'histoire-géographie)",
-    "url": "https://yann-bouvier.jimdofree.com/2nde/emc/",
-    "titrePage": "COURS D'E.M.C. - 2nde (prog. 2024) - Cours d'Histoire Géographie et HGGSP en lycée",
-    "chapitre": [
-      {
-        "titre": "Thème 1 : l'État de droit",
-        "type": "link",
-        "url": "https://yann-bouvier.jimdofree.com/2nde/emc/theme-i-l-%C3%A9tat-de-droit/",
-        "titrePage": "Thème I - L'État de droit - Cours d'Histoire Géographie et HGGSP en lycée"
-      },
-      {
-        "titre": "Thème 2 : droits et responsabilité, la protection de l'environnement",
-        "type": "link",
-        "url": "https://yann-bouvier.jimdofree.com/2nde/emc/theme-ii-droits-et-responsabilit%C3%A9/",
-        "titrePage": "Thème II - Droits et responsabilitÉ : la protection de l'environnement - Cours d'Histoire Géographie et HGGSP en lycée"
-      },
-      {
-        "titre": "Thème 3 : l'information",
-        "type": "link",
-        "url": "https://yann-bouvier.jimdofree.com/2nde/emc/theme-iii-l-information/",
-        "titrePage": "THEME III - L'information (vecteurs, nécessité, enjeux) - Cours d'Histoire Géographie et HGGSP en lycée"
-      }
-    ]
   }
 ]

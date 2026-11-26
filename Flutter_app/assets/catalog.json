@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-26T10:17:59.360Z",
+  "generatedAt": "2026-11-26T10:19:07.657Z",
   "ordreNiveaux": [
     "CP",
     "CE1",
@@ -191,6 +191,13 @@
         "border": "#fdba74",
         "text": "#9a3412",
         "card": "#fffaf5"
+      },
+      "EMC": {
+        "base": "#eef2ff",
+        "selected": "#4338ca",
+        "border": "#a5b4fc",
+        "text": "#3730a3",
+        "card": "#f8f9ff"
       }
     },
     "icons": {
@@ -220,7 +227,8 @@
         "Physique-Chimie": "🧪",
         "SVT": "🌱",
         "Anglais": "🌍",
-        "Espagnol": "🗣️"
+        "Espagnol": "🗣️",
+        "EMC": "⚖️"
       }
     }
   },
@@ -2599,6 +2607,32 @@
     },
     {
       "niveau": "Première",
+      "matiere": "EMC",
+      "chapitre": "",
+      "titre": "EMC 1re (voie générale) : cours de M. Bouvier",
+      "type": "link",
+      "nature": "cours",
+      "source": "Yann Bouvier (professeur d'histoire-géographie)",
+      "url": "https://yann-bouvier.jimdofree.com/premieres/emc-1eres-g%C3%A9n%C3%A9rales/",
+      "titrePage": "EMC PREMIÈRE - Cours d'Histoire Géographie et HGGSP en lycée",
+      "sourceFile": "Première/EMC/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Première",
+      "matiere": "EMC",
+      "chapitre": "",
+      "titre": "EMC 1re STMG : projet de M. Bouvier",
+      "type": "link",
+      "nature": "cours",
+      "source": "Yann Bouvier (professeur d'histoire-géographie)",
+      "url": "https://yann-bouvier.jimdofree.com/premieres/emc-projet-stmg/",
+      "titrePage": "PROJET D'EMC - 1re STMG - Cours d'Histoire Géographie et HGGSP en lycée",
+      "sourceFile": "Première/EMC/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Première",
       "matiere": "Espagnol",
       "chapitre": "",
       "titre": "Espagnol en Première : vidéos et révisions",
@@ -2891,32 +2925,6 @@
       "niveau": "Première",
       "matiere": "Histoire-Géographie",
       "chapitre": "",
-      "titre": "EMC 1re (voie générale) : cours de M. Bouvier",
-      "type": "link",
-      "nature": "cours",
-      "source": "Yann Bouvier (professeur d'histoire-géographie)",
-      "url": "https://yann-bouvier.jimdofree.com/premieres/emc-1eres-g%C3%A9n%C3%A9rales/",
-      "titrePage": "EMC PREMIÈRE - Cours d'Histoire Géographie et HGGSP en lycée",
-      "sourceFile": "Première/Histoire-Géographie/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "Première",
-      "matiere": "Histoire-Géographie",
-      "chapitre": "",
-      "titre": "EMC 1re STMG : projet de M. Bouvier",
-      "type": "link",
-      "nature": "cours",
-      "source": "Yann Bouvier (professeur d'histoire-géographie)",
-      "url": "https://yann-bouvier.jimdofree.com/premieres/emc-projet-stmg/",
-      "titrePage": "PROJET D'EMC - 1re STMG - Cours d'Histoire Géographie et HGGSP en lycée",
-      "sourceFile": "Première/Histoire-Géographie/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "Première",
-      "matiere": "Histoire-Géographie",
-      "chapitre": "",
       "titre": "Méthodologie de l'histoire-géographie en série technologique",
       "type": "link",
       "nature": "ressource",
@@ -3196,6 +3204,36 @@
       "url": "https://audio-lingua.ac-versailles.fr/spip.php?rubrique2",
       "titrePage": "Audio Lingua - - mp3 en anglais, allemand, arabe, catalan, chinois, corse, créole, espagnol, hébreu, italien, russe, occitan, portugais et français",
       "sourceFile": "Seconde/Anglais/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Seconde",
+      "matiere": "EMC",
+      "chapitre": "",
+      "titre": "EMC 2nde : cours de M. Bouvier (programme 2024)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Yann Bouvier (professeur d'histoire-géographie)",
+      "url": "https://yann-bouvier.jimdofree.com/2nde/emc/",
+      "titrePage": "COURS D'E.M.C. - 2nde (prog. 2024) - Cours d'Histoire Géographie et HGGSP en lycée",
+      "sousRessources": [
+        {
+          "titre": "Thème 1 : l'État de droit",
+          "url": "https://yann-bouvier.jimdofree.com/2nde/emc/theme-i-l-%C3%A9tat-de-droit/",
+          "titrePage": "Thème I - L'État de droit - Cours d'Histoire Géographie et HGGSP en lycée"
+        },
+        {
+          "titre": "Thème 2 : droits et responsabilité, la protection de l'environnement",
+          "url": "https://yann-bouvier.jimdofree.com/2nde/emc/theme-ii-droits-et-responsabilit%C3%A9/",
+          "titrePage": "Thème II - Droits et responsabilitÉ : la protection de l'environnement - Cours d'Histoire Géographie et HGGSP en lycée"
+        },
+        {
+          "titre": "Thème 3 : l'information",
+          "url": "https://yann-bouvier.jimdofree.com/2nde/emc/theme-iii-l-information/",
+          "titrePage": "THEME III - L'information (vecteurs, nécessité, enjeux) - Cours d'Histoire Géographie et HGGSP en lycée"
+        }
+      ],
+      "sourceFile": "Seconde/EMC/cours.json",
       "courseLabel": "cours.json"
     },
     {
@@ -3482,36 +3520,6 @@
           "titre": "Thème 4 : l'Afrique australe, un espace en mutation",
           "url": "https://yann-bouvier.jimdofree.com/2nde/geographie/theme-iv-afrique-australe/",
           "titrePage": "Thème IV - L'Afrique australe : un espace en profonde mutation - Cours d'Histoire Géographie et HGGSP en lycée"
-        }
-      ],
-      "sourceFile": "Seconde/Histoire-Géographie/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "Seconde",
-      "matiere": "Histoire-Géographie",
-      "chapitre": "",
-      "titre": "EMC 2nde : cours de M. Bouvier (programme 2024)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Yann Bouvier (professeur d'histoire-géographie)",
-      "url": "https://yann-bouvier.jimdofree.com/2nde/emc/",
-      "titrePage": "COURS D'E.M.C. - 2nde (prog. 2024) - Cours d'Histoire Géographie et HGGSP en lycée",
-      "sousRessources": [
-        {
-          "titre": "Thème 1 : l'État de droit",
-          "url": "https://yann-bouvier.jimdofree.com/2nde/emc/theme-i-l-%C3%A9tat-de-droit/",
-          "titrePage": "Thème I - L'État de droit - Cours d'Histoire Géographie et HGGSP en lycée"
-        },
-        {
-          "titre": "Thème 2 : droits et responsabilité, la protection de l'environnement",
-          "url": "https://yann-bouvier.jimdofree.com/2nde/emc/theme-ii-droits-et-responsabilit%C3%A9/",
-          "titrePage": "Thème II - Droits et responsabilitÉ : la protection de l'environnement - Cours d'Histoire Géographie et HGGSP en lycée"
-        },
-        {
-          "titre": "Thème 3 : l'information",
-          "url": "https://yann-bouvier.jimdofree.com/2nde/emc/theme-iii-l-information/",
-          "titrePage": "THEME III - L'information (vecteurs, nécessité, enjeux) - Cours d'Histoire Géographie et HGGSP en lycée"
         }
       ],
       "sourceFile": "Seconde/Histoire-Géographie/cours.json",
