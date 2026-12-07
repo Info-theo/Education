@@ -70,5 +70,21 @@
     "source": "Maths-cours.fr",
     "url": "https://www.maths-cours.fr/classe/troisieme/",
     "titrePage": "Troisième – Maths-cours.fr"
+  },
+  {
+    "titre": "Cours et exercices de maths en vidéo, 3e (jaicompris.com)",
+    "type": "link",
+    "nature": "cours",
+    "source": "jaicompris.com",
+    "url": "https://jaicompris.com/lycee/math/troisieme.php",
+    "titrePage": "troisième - Cours et exercices de Mathématiques en vidéos"
+  },
+  {
+    "titre": "Sujets du brevet de maths corrigés en vidéo (jaicompris.com)",
+    "type": "link",
+    "nature": "exercices",
+    "source": "jaicompris.com",
+    "url": "https://jaicompris.com/lycee/math/brevet-maths-corrige.php",
+    "titrePage": "brevet maths Sujets et Corrigés - collège"
   }
 ]

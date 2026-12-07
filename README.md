@@ -123,6 +123,7 @@ Le workflow `.github/workflows/pages.yml` construit les deux applications et pub
 | `https://<compte>.github.io/<dépôt>/` | version React guidée |
 | `…/avance/` | version React, recherche avancée |
 | `…/tableau/` | tableau filtrable des ressources (matière × niveau) |
+| `…/remerciements/` | sites et auteurs référencés, par matière (générée depuis le catalogue) |
 | `…/flutter/` | version Flutter (web) |
 | `…/catalog.json` | catalogue complet des ressources |
 

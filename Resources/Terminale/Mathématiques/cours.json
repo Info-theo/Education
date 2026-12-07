@@ -133,5 +133,45 @@
     "source": "Maths-cours.fr",
     "url": "https://www.maths-cours.fr/classe/terminale-expertes/",
     "titrePage": "Terminale Expert – Maths-cours.fr"
+  },
+  {
+    "titre": "Cours et exercices de maths en vidéo, spécialité Terminale (jaicompris.com)",
+    "type": "link",
+    "nature": "cours",
+    "source": "jaicompris.com",
+    "url": "https://jaicompris.com/lycee/math/terminaleS-math.php",
+    "titrePage": "Terminale spécialité mathématique : cours et exercices en vidéo"
+  },
+  {
+    "titre": "Cours et exercices de maths en vidéo, maths complémentaires Terminale (jaicompris.com)",
+    "type": "link",
+    "nature": "cours",
+    "source": "jaicompris.com",
+    "url": "https://jaicompris.com/lycee/math/option-maths-complementaire.php",
+    "titrePage": "Terminale option maths complémentaires : cours et exercices en vidéo de mathématiques"
+  },
+  {
+    "titre": "Cours et exercices de maths en vidéo, maths expertes Terminale (jaicompris.com)",
+    "type": "link",
+    "nature": "cours",
+    "source": "jaicompris.com",
+    "url": "https://jaicompris.com/lycee/math/option-maths-expertes.php",
+    "titrePage": "Option Mathématiques expertes cours et exercices en vidéo"
+  },
+  {
+    "titre": "Cours et exercices de maths en vidéo, Terminale STMG (jaicompris.com)",
+    "type": "link",
+    "nature": "cours",
+    "source": "jaicompris.com",
+    "url": "https://jaicompris.com/lycee/math/terminale_STMG.php",
+    "titrePage": "terminale STMG mathématiques, cours et exercices, expliqué en vidéo"
+  },
+  {
+    "titre": "Sujets du bac de maths (spécialité) corrigés en vidéo (jaicompris.com)",
+    "type": "link",
+    "nature": "exercices",
+    "source": "jaicompris.com",
+    "url": "https://jaicompris.com/lycee/math/terminaleS-math-sujet-bac.php",
+    "titrePage": "Corrigés Sujets de bac - Terminale spécialité mathématique"
   }
 ]

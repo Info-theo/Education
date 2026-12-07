@@ -73,6 +73,9 @@ export default function TablePageClient({
             <Link href="/avance" className="switch-link">
               Recherche avancée →
             </Link>
+            <Link href="/remerciements" className="switch-link">
+              💐 Remerciements
+            </Link>
           </span>
         </div>
         <h1>Tableau des ressources</h1>

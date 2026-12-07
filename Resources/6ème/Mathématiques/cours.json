@@ -46,5 +46,13 @@
     "source": "Automaths (Les maths au quotidien)",
     "url": "https://maths-au-quotidien.fr/automaths/#/notions/6e",
     "titrePage": "Automaths"
+  },
+  {
+    "titre": "Cours et exercices de maths en vidéo, 6e (jaicompris.com)",
+    "type": "link",
+    "nature": "cours",
+    "source": "jaicompris.com",
+    "url": "https://jaicompris.com/lycee/math/sixieme.php",
+    "titrePage": "sixième - Cours et exercices de Mathématiques - collège"
   }
 ]

@@ -53,5 +53,13 @@
     "source": "Maths-cours.fr",
     "url": "https://www.maths-cours.fr/classe/seconde/",
     "titrePage": "Seconde – Maths-cours.fr"
+  },
+  {
+    "titre": "Cours et exercices de maths en vidéo, Seconde (jaicompris.com)",
+    "type": "link",
+    "nature": "cours",
+    "source": "jaicompris.com",
+    "url": "https://jaicompris.com/lycee/math/seconde-math.php",
+    "titrePage": "Cours et exercices de Mathématiques en classe de Seconde en vidéo"
   }
 ]

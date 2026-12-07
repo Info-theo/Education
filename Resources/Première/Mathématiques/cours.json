@@ -109,5 +109,29 @@
     "source": "Maths-cours.fr",
     "url": "https://www.maths-cours.fr/classe/premiere/",
     "titrePage": "Première Spécialité – Maths-cours.fr"
+  },
+  {
+    "titre": "Cours et exercices de maths en vidéo, spécialité Première (jaicompris.com)",
+    "type": "link",
+    "nature": "cours",
+    "source": "jaicompris.com",
+    "url": "https://jaicompris.com/lycee/math/premiereS-math.php",
+    "titrePage": "Cours et exercices de Mathématiques première spécialité maths en vidéo"
+  },
+  {
+    "titre": "Cours et exercices de maths en vidéo, tronc commun Première (enseignement scientifique) (jaicompris.com)",
+    "type": "link",
+    "nature": "cours",
+    "source": "jaicompris.com",
+    "url": "https://jaicompris.com/lycee/math/option-maths-premiere.php",
+    "titrePage": "première tronc commun mathématiques - enseignement scientifique cours et exercices en vidéo"
+  },
+  {
+    "titre": "Automatismes : calcul sans calculatrice (épreuve anticipée, brevet) (jaicompris.com)",
+    "type": "link",
+    "nature": "exercices",
+    "source": "jaicompris.com",
+    "url": "https://jaicompris.com/lycee/math/calcul/automatisme.php",
+    "titrePage": "Automatismes Maths Brevet Bac première Calcul sans calculatrice"
   }
 ]

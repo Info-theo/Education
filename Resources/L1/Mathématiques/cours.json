@@ -14,5 +14,21 @@
     "source": "Automaths (Les maths au quotidien)",
     "url": "https://maths-au-quotidien.fr/automaths/#/notions/prepa",
     "titrePage": "Automaths"
+  },
+  {
+    "titre": "Réussir son entrée en prépa scientifique : conseils et exercices (jaicompris.com)",
+    "type": "link",
+    "nature": "ressource",
+    "source": "jaicompris.com",
+    "url": "https://jaicompris.com/lycee/math/prepa_rentree_sup.php",
+    "titrePage": "Conseils et exercices de mathématiques pour réussir son entrée en prépa scientifique"
+  },
+  {
+    "titre": "Cours et exercices de maths en vidéo, prépa 1re année (MPSI, PCSI, ECG) (jaicompris.com)",
+    "type": "link",
+    "nature": "cours",
+    "source": "jaicompris.com",
+    "url": "https://jaicompris.com/lycee/math/prepa_mpsi.php",
+    "titrePage": "Prépa MPSI PCSI ECS CPGE Première année - cours et exercices en vidéo"
   }
 ]

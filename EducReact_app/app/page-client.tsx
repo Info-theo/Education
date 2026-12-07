@@ -259,6 +259,9 @@ export default function PageClient({
               <Link href="/tableau" className="switch-link">
                 📋 Tableau
               </Link>
+              <Link href="/remerciements" className="switch-link">
+                💐 Remerciements
+              </Link>
               <Link href="/avance" className="switch-link">
                 Recherche avancée →
               </Link>
