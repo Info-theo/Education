@@ -6,5 +6,28 @@
     "source": "jaicompris.com",
     "url": "https://jaicompris.com/lycee/math/prepa_licence_annee2.php",
     "titrePage": "prépa maths deuxième année PSI MP Licence L2"
+  },
+  {
+    "titre": "Cours et exercices de maths de deuxième année (Exo7, Université de Lille)",
+    "type": "link",
+    "nature": "cours",
+    "source": "Exo7 (Université de Lille)",
+    "url": "https://exo7.emath.fr/deux.html",
+    "titrePage": "Exo7 : Cours et exercices de mathématiques — Deuxième année"
+  },
+  {
+    "titre": "Polycopiés de cours de licence (Université de Toulouse, X. Buff)",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Université Toulouse III (Xavier Buff)",
+    "url": "https://www.math.univ-toulouse.fr/~buff/Enseignement/Enseignement.html"
+  },
+  {
+    "titre": "Algèbre linéaire (MIT 18.06) (en anglais)",
+    "type": "link",
+    "nature": "cours",
+    "source": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/",
+    "titrePage": "Linear Algebra | Mathematics | MIT OpenCourseWare"
   }
 ]

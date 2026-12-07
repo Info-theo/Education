@@ -1,0 +1,25 @@
+[
+  {
+    "titre": "Intégration, probabilités et processus aléatoires, polycopié (J.-F. Le Gall, ENS)",
+    "type": "link",
+    "nature": "cours",
+    "source": "ENS / Université Paris-Saclay (Jean-François Le Gall)",
+    "url": "https://www.imo.universite-paris-saclay.fr/~jean-francois.le-gall/IPPA2.pdf"
+  },
+  {
+    "titre": "Mesure et intégration (MIT 18.125) (en anglais)",
+    "type": "link",
+    "nature": "cours",
+    "source": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/18-125-measure-and-integration-fall-2003/",
+    "titrePage": "Measure and Integration | Mathematics | MIT OpenCourseWare"
+  },
+  {
+    "titre": "Méthodes matricielles pour l'analyse de données et l'apprentissage (MIT 18.065) (en anglais)",
+    "type": "link",
+    "nature": "cours",
+    "source": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/",
+    "titrePage": "Matrix Methods in Data Analysis, Signal Processing, and Machine Learning | Mathematics | MIT OpenCourseWare"
+  }
+]

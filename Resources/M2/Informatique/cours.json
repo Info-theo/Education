@@ -1,0 +1,18 @@
+[
+  {
+    "titre": "Deep learning pour la vision par ordinateur (Stanford CS231n) (en anglais)",
+    "type": "link",
+    "nature": "cours",
+    "source": "Stanford University",
+    "url": "https://cs231n.stanford.edu/",
+    "titrePage": "Stanford University CS231n: Deep Learning for Computer Vision"
+  },
+  {
+    "titre": "Traitement automatique des langues par deep learning (Stanford CS224N) (en anglais)",
+    "type": "link",
+    "nature": "cours",
+    "source": "Stanford University",
+    "url": "https://web.stanford.edu/class/cs224n/",
+    "titrePage": "Stanford CS 224N | Natural Language Processing with Deep Learning"
+  }
+]

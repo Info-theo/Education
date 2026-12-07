@@ -1,0 +1,17 @@
+[
+  {
+    "titre": "Mécanique quantique I (MIT 8.04) (en anglais)",
+    "type": "link",
+    "nature": "cours",
+    "source": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/",
+    "titrePage": "Quantum Physics I | Physics | MIT OpenCourseWare"
+  },
+  {
+    "titre": "Physique statistique L3 : tutorats et examens (ENS de Lyon, S. Manneville)",
+    "type": "link",
+    "nature": "ressource",
+    "source": "ENS de Lyon (Sébastien Manneville)",
+    "url": "https://perso.ens-lyon.fr/sebastien.manneville/"
+  }
+]

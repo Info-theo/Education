@@ -6,5 +6,29 @@
     "source": "PCCL Physique Chimie Collège Lycée",
     "url": "https://www.pccl.fr/classes_preparatoires_scientifiques_cpge_mpsi_pcsi_ptsi.htm",
     "titrePage": "PCCL - Physique Chimie Classes Préparatoires Scientifiques. CPGE - MPSI - PCSI - PTSI - Animations flash interactives gratuites"
+  },
+  {
+    "titre": "Université en Ligne : cours de L1 en maths, physique, chimie et biologie (Unisciel)",
+    "type": "link",
+    "nature": "cours",
+    "source": "Unisciel (Université des sciences en ligne)",
+    "url": "https://uel.unisciel.fr/",
+    "titrePage": "Université en Ligne"
+  },
+  {
+    "titre": "Mécanique classique (MIT 8.01) (en anglais)",
+    "type": "link",
+    "nature": "cours",
+    "source": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+    "titrePage": "Classical Mechanics | Physics | MIT OpenCourseWare"
+  },
+  {
+    "titre": "Culture Sciences Physique : articles et ressources (ENS de Lyon)",
+    "type": "link",
+    "nature": "ressource",
+    "source": "ENS de Lyon",
+    "url": "https://culturesciencesphysique.ens-lyon.fr/",
+    "titrePage": "Accueil — Culture Sciences Physique"
   }
 ]

@@ -30,5 +30,36 @@
     "source": "jaicompris.com",
     "url": "https://jaicompris.com/lycee/math/prepa_mpsi.php",
     "titrePage": "Prépa MPSI PCSI ECS CPGE Première année - cours et exercices en vidéo"
+  },
+  {
+    "titre": "Cours et exercices de maths de première année (Exo7, Université de Lille)",
+    "type": "link",
+    "nature": "cours",
+    "source": "Exo7 (Université de Lille)",
+    "url": "https://exo7.emath.fr/un.html",
+    "titrePage": "Exo7 : Cours et exercices de mathématiques — Première année"
+  },
+  {
+    "titre": "Polycopiés de cours de licence (Université de Toulouse, X. Buff)",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Université Toulouse III (Xavier Buff)",
+    "url": "https://www.math.univ-toulouse.fr/~buff/Enseignement/Enseignement.html"
+  },
+  {
+    "titre": "Analyse à une variable (MIT 18.01) (en anglais)",
+    "type": "link",
+    "nature": "cours",
+    "source": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+    "titrePage": "Single Variable Calculus | Mathematics | MIT OpenCourseWare"
+  },
+  {
+    "titre": "Université en Ligne : cours de L1 en maths, physique, chimie et biologie (Unisciel)",
+    "type": "link",
+    "nature": "cours",
+    "source": "Unisciel (Université des sciences en ligne)",
+    "url": "https://uel.unisciel.fr/",
+    "titrePage": "Université en Ligne"
   }
 ]

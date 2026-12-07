@@ -1,0 +1,18 @@
+[
+  {
+    "titre": "AUNEGe : ressources en économie et gestion des universités françaises",
+    "type": "link",
+    "nature": "ressource",
+    "source": "AUNEGe (Université numérique économie gestion)",
+    "url": "https://aunege.fr/",
+    "titrePage": "Page d'accueil | AUNEGe"
+  },
+  {
+    "titre": "Principes de macroéconomie (MIT 14.02) (en anglais)",
+    "type": "link",
+    "nature": "cours",
+    "source": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/14-02-principles-of-macroeconomics-spring-2023/",
+    "titrePage": "Principles of Macroeconomics | Economics | MIT OpenCourseWare"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "titre": "AUNEGe : ressources en économie et gestion des universités françaises",
+    "type": "link",
+    "nature": "ressource",
+    "source": "AUNEGe (Université numérique économie gestion)",
+    "url": "https://aunege.fr/",
+    "titrePage": "Page d'accueil | AUNEGe"
+  },
+  {
+    "titre": "Théorie de la finance (MIT Sloan 15.401) (en anglais)",
+    "type": "link",
+    "nature": "cours",
+    "source": "MIT OpenCourseWare (MIT Sloan)",
+    "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/",
+    "titrePage": "Finance Theory I | Sloan School of Management | MIT OpenCourseWare"
+  },
+  {
+    "titre": "MOOC de HEC Paris (gestion, finance, stratégie)",
+    "type": "link",
+    "nature": "ressource",
+    "source": "HEC Paris (Coursera)",
+    "url": "https://www.coursera.org/partners/hec",
+    "titrePage": "HEC Paris Online Courses | Coursera"
+  },
+  {
+    "titre": "MOOC de l'ESSEC (management, finance, stratégie)",
+    "type": "link",
+    "nature": "ressource",
+    "source": "ESSEC Business School (Coursera)",
+    "url": "https://www.coursera.org/partners/essec",
+    "titrePage": "ESSEC Business School Online Courses | Coursera"
+  }
+]
