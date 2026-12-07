@@ -38,5 +38,152 @@
     "source": "calcul@TICE (Académie de Lille)",
     "url": "https://calculatice.ac-lille.fr/",
     "titrePage": "calcul@TICE"
+  },
+  {
+    "titre": "Automaths : questions flash et automatismes, 5e",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Automaths (Les maths au quotidien)",
+    "url": "https://maths-au-quotidien.fr/automaths/#/notions/5e",
+    "titrePage": "Automaths"
+  },
+  {
+    "titre": "Cours de maths 5e : un PDF par chapitre",
+    "type": "link",
+    "nature": "cours",
+    "source": "automaths.com",
+    "url": "https://www.automaths.com/index.php?rub=12",
+    "titrePage": "Cours et activité au format PDF",
+    "chapitre": [
+      {
+        "titre": "Expressions numériques",
+        "type": "link",
+        "url": "https://www.automaths.com/5/cours/5_C1_C.pdf"
+      },
+      {
+        "titre": "Fractions : comparaisons",
+        "type": "link",
+        "url": "https://www.automaths.com/5/cours/5_C2_C.pdf"
+      },
+      {
+        "titre": "Fractions : opérations",
+        "type": "link",
+        "url": "https://www.automaths.com/5/cours/5_C3_C.pdf"
+      },
+      {
+        "titre": "Comparaisons de nombres relatifs",
+        "type": "link",
+        "url": "https://www.automaths.com/5/cours/5_C4_C.pdf"
+      },
+      {
+        "titre": "Opérations avec les nombres relatifs",
+        "type": "link",
+        "url": "https://www.automaths.com/5/cours/5_C5_C.pdf"
+      },
+      {
+        "titre": "Proportionnalité",
+        "type": "link",
+        "url": "https://www.automaths.com/5/cours/5_C6_C.pdf"
+      },
+      {
+        "titre": "Symétrie centrale et axiale",
+        "type": "link",
+        "url": "https://www.automaths.com/5/cours/5_C8_C.pdf"
+      },
+      {
+        "titre": "Angles",
+        "type": "link",
+        "url": "https://www.automaths.com/5/cours/5_C9_C.pdf"
+      },
+      {
+        "titre": "Parallélogrammes",
+        "type": "link",
+        "url": "https://www.automaths.com/5/cours/5_C10_C.pdf"
+      },
+      {
+        "titre": "Triangles",
+        "type": "link",
+        "url": "https://www.automaths.com/5/cours/5_C11_C.pdf"
+      },
+      {
+        "titre": "Cercles et disques",
+        "type": "link",
+        "url": "https://www.automaths.com/5/cours/5_C12_C.pdf"
+      },
+      {
+        "titre": "Prismes et cylindre",
+        "type": "link",
+        "url": "https://www.automaths.com/5/cours/5_C13_C.pdf"
+      },
+      {
+        "titre": "Repère",
+        "type": "link",
+        "url": "https://www.automaths.com/5/cours/5_C14_C.pdf"
+      }
+    ]
+  },
+  {
+    "titre": "Exercices de maths 5e, interactifs en ligne",
+    "type": "link",
+    "nature": "exercices",
+    "source": "automaths.com",
+    "url": "https://www.automaths.com/index.php?rub=13",
+    "titrePage": "Automaths : mathématiques pour le collège",
+    "chapitre": [
+      {
+        "titre": "Priorités opératoires",
+        "type": "link",
+        "url": "https://www.automaths.com/indexexo.php?rub=531",
+        "titrePage": "Automaths : mathématiques pour le collège"
+      },
+      {
+        "titre": "Distributivité",
+        "type": "link",
+        "url": "https://www.automaths.com/indexexo.php?rub=532",
+        "titrePage": "Automaths : mathématiques pour le collège"
+      },
+      {
+        "titre": "Nombres relatifs : comparaisons",
+        "type": "link",
+        "url": "https://www.automaths.com/indexexo.php?rub=533",
+        "titrePage": "Automaths : mathématiques pour le collège"
+      },
+      {
+        "titre": "Nombre relatifs : opérations",
+        "type": "link",
+        "url": "https://www.automaths.com/indexexo.php?rub=534",
+        "titrePage": "Automaths : mathématiques pour le collège"
+      },
+      {
+        "titre": "Divisibilité",
+        "type": "link",
+        "url": "https://www.automaths.com/indexexo.php?rub=535",
+        "titrePage": "Automaths : mathématiques pour le collège"
+      },
+      {
+        "titre": "Pourcentages",
+        "type": "link",
+        "url": "https://www.automaths.com/indexexo.php?rub=536",
+        "titrePage": "Automaths : mathématiques pour le collège"
+      },
+      {
+        "titre": "Cercles et disques",
+        "type": "link",
+        "url": "https://www.automaths.com/indexexo.php?rub=537",
+        "titrePage": "Automaths : mathématiques pour le collège"
+      },
+      {
+        "titre": "Cylindres",
+        "type": "link",
+        "url": "https://www.automaths.com/indexexo.php?rub=538",
+        "titrePage": "Automaths : mathématiques pour le collège"
+      },
+      {
+        "titre": "Parallélogrammes",
+        "type": "link",
+        "url": "https://www.automaths.com/indexexo.php?rub=539",
+        "titrePage": "Automaths : mathématiques pour le collège"
+      }
+    ]
   }
 ]

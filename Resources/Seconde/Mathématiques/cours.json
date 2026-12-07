@@ -29,5 +29,21 @@
     "source": "Sésamath",
     "url": "https://mathenpoche.sesamath.net/",
     "titrePage": "Mathenpoche - accueil - index"
+  },
+  {
+    "titre": "Automaths : questions flash et automatismes, Seconde",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Automaths (Les maths au quotidien)",
+    "url": "https://maths-au-quotidien.fr/automaths/#/notions/2de",
+    "titrePage": "Automaths"
+  },
+  {
+    "titre": "Automaths : questions flash et automatismes, Seconde professionnelle",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Automaths (Les maths au quotidien)",
+    "url": "https://maths-au-quotidien.fr/automaths/#/notions/2de_pro",
+    "titrePage": "Automaths"
   }
 ]

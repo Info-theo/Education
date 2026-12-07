@@ -53,5 +53,53 @@
     "source": "Lumni (France Télévisions)",
     "url": "https://www.lumni.fr/lycee/terminale/maths-voie-techno",
     "titrePage": "Maths (voie techno) en Terminale - Révisions & vidéos | Lumni"
+  },
+  {
+    "titre": "Automaths : questions flash et automatismes, spécialité maths Terminale générale",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Automaths (Les maths au quotidien)",
+    "url": "https://maths-au-quotidien.fr/automaths/#/notions/term-G",
+    "titrePage": "Automaths"
+  },
+  {
+    "titre": "Automaths : questions flash et automatismes, maths complémentaires",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Automaths (Les maths au quotidien)",
+    "url": "https://maths-au-quotidien.fr/automaths/#/notions/maths-complementaires",
+    "titrePage": "Automaths"
+  },
+  {
+    "titre": "Automaths : questions flash et automatismes, maths expertes",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Automaths (Les maths au quotidien)",
+    "url": "https://maths-au-quotidien.fr/automaths/#/notions/maths-expertes",
+    "titrePage": "Automaths"
+  },
+  {
+    "titre": "Automaths : questions flash et automatismes, voie technologique",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Automaths (Les maths au quotidien)",
+    "url": "https://maths-au-quotidien.fr/automaths/#/notions/voie-technologique",
+    "titrePage": "Automaths"
+  },
+  {
+    "titre": "Automaths : questions flash et automatismes, spécialité STI2D",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Automaths (Les maths au quotidien)",
+    "url": "https://maths-au-quotidien.fr/automaths/#/notions/spe-STI2D",
+    "titrePage": "Automaths"
+  },
+  {
+    "titre": "Automaths : questions flash et automatismes, Terminale professionnelle",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Automaths (Les maths au quotidien)",
+    "url": "https://maths-au-quotidien.fr/automaths/#/notions/term_pro",
+    "titrePage": "Automaths"
   }
 ]

@@ -45,5 +45,86 @@
     "source": "Lumni (France Télévisions)",
     "url": "https://www.lumni.fr/lycee/premiere/maths-voie-techno",
     "titrePage": "Maths (voie techno) en Première - Révisions & vidéos | Lumni"
+  },
+  {
+    "titre": "Automaths : questions flash et automatismes, tronc commun de 1re générale",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Automaths (Les maths au quotidien)",
+    "url": "https://maths-au-quotidien.fr/automaths/#/notions/tronc-com-1reG",
+    "titrePage": "Automaths"
+  },
+  {
+    "titre": "Automaths : questions flash et automatismes, spécialité maths 1re générale",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Automaths (Les maths au quotidien)",
+    "url": "https://maths-au-quotidien.fr/automaths/#/notions/1re-G",
+    "titrePage": "Automaths"
+  },
+  {
+    "titre": "Automaths : questions flash et automatismes, voie technologique",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Automaths (Les maths au quotidien)",
+    "url": "https://maths-au-quotidien.fr/automaths/#/notions/voie-technologique",
+    "titrePage": "Automaths"
+  },
+  {
+    "titre": "Automaths : questions flash et automatismes, spécialité STI2D",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Automaths (Les maths au quotidien)",
+    "url": "https://maths-au-quotidien.fr/automaths/#/notions/spe-STI2D",
+    "titrePage": "Automaths"
+  },
+  {
+    "titre": "Automaths : questions flash et automatismes, Première professionnelle",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Automaths (Les maths au quotidien)",
+    "url": "https://maths-au-quotidien.fr/automaths/#/notions/1re_pro",
+    "titrePage": "Automaths"
+  },
+  {
+    "titre": "Tests d'entraînement de maths 1re (PDF)",
+    "type": "link",
+    "nature": "exercices",
+    "source": "automaths.com",
+    "url": "https://www.automaths.com/index.php?rub=13",
+    "titrePage": "Automaths : mathématiques pour le collège",
+    "chapitre": [
+      {
+        "titre": "Second degré",
+        "type": "link",
+        "url": "https://www.automaths.com/1/Second%20Degr%C3%A9/2021%202022%20Test%201%20Second%20degr%C3%A9.pdf"
+      },
+      {
+        "titre": "Suites numériques",
+        "type": "link",
+        "url": "https://www.automaths.com/1/Suites%20num%C3%A9riques/2020%202021%20Test%201%20-%20Suites%20num%C3%A9riques.pdf"
+      },
+      {
+        "titre": "Dérivation (Partie 1)",
+        "type": "link",
+        "url": "https://www.automaths.com/1/D%C3%A9rivation%20%28Partie%201%29/2019%202020%20Test%20-%20Calculs%20de%20D%C3%A9riv%C3%A9es.pdf"
+      },
+      {
+        "titre": "Dérivation (Partie 2)",
+        "type": "link",
+        "url": "https://www.automaths.com/1/D%C3%A9rivation%20%28Partie%202%29/2021%202022%20Test%201%20Etudes%20de%20variations.pdf"
+      },
+      {
+        "titre": "Produit scalaire",
+        "type": "link",
+        "url": "https://www.automaths.com/1/Produit%20Scalaire/2020%202021%20Test%20-%20Produit%20scalaire.pdf"
+      },
+      {
+        "titre": "Primitives",
+        "type": "link",
+        "url": "https://www.automaths.com/index.php?rub=1111",
+        "titrePage": "Automaths : mathématiques pour le collège"
+      }
+    ]
   }
 ]

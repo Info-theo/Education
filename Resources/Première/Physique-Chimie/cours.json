@@ -46,5 +46,13 @@
     "source": "ENS (Paris)",
     "url": "https://culturesciences.chimie.ens.fr/",
     "titrePage": "Accueil | CultureSciences-Chimie"
+  },
+  {
+    "titre": "Automaths : questions flash et automatismes, outils mathématiques pour la physique-chimie",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Automaths (Les maths au quotidien)",
+    "url": "https://maths-au-quotidien.fr/automaths/#/notions/physique",
+    "titrePage": "Automaths"
   }
 ]

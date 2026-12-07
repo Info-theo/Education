@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-26T15:07:24.398Z",
+  "generatedAt": "2026-12-07T13:11:20.776Z",
   "ordreNiveaux": [
     "CP",
     "CE1",
@@ -557,6 +557,7 @@
       "nature": "ressource",
       "source": "francaisfacile.com",
       "url": "https://www.francaisfacile.com/",
+      "titrePage": "Cours et exercices de français gratuits",
       "sourceFile": "3ème/Français/cours.json",
       "courseLabel": "cours.json"
     },
@@ -744,6 +745,112 @@
     },
     {
       "niveau": "3ème",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Automaths : questions flash et automatismes, 3e (avec automatismes du brevet)",
+      "type": "link",
+      "nature": "exercices",
+      "source": "Automaths (Les maths au quotidien)",
+      "url": "https://maths-au-quotidien.fr/automaths/#/notions/3e",
+      "titrePage": "Automaths",
+      "sourceFile": "3ème/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "3ème",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Cours de maths 3e : un PDF par chapitre",
+      "type": "link",
+      "nature": "cours",
+      "source": "automaths.com",
+      "url": "https://www.automaths.com/index.php?rub=12",
+      "titrePage": "Cours et activité au format PDF",
+      "sousRessources": [
+        {
+          "titre": "Factorisations - Développements",
+          "url": "https://www.automaths.com/3/cours/3_C1_C.pdf"
+        },
+        {
+          "titre": "Equations",
+          "url": "https://www.automaths.com/3/cours/3_Equations_C.pdf"
+        },
+        {
+          "titre": "Inéquations",
+          "url": "https://www.automaths.com/3/cours/3_Inequations_C.pdf"
+        },
+        {
+          "titre": "Système",
+          "url": "https://www.automaths.com/3/cours/3_C4_C.pdf"
+        },
+        {
+          "titre": "Racines carrés",
+          "url": "https://www.automaths.com/3/cours/3_Racines_C.pdf"
+        },
+        {
+          "titre": "Arithmétique",
+          "url": "https://www.automaths.com/3/cours/3_Arithmetique_C.pdf"
+        },
+        {
+          "titre": "Statistiques",
+          "url": "https://www.automaths.com/3/cours/3_Statistiques_C.pdf"
+        },
+        {
+          "titre": "Géométrie dans l'espace",
+          "url": "https://www.automaths.com/3/cours/3_Espace_C.pdf"
+        },
+        {
+          "titre": "Trigonométrie",
+          "url": "https://www.automaths.com/3/cours/3_Trigonometrie_C.pdf"
+        },
+        {
+          "titre": "Théorème de Thalès",
+          "url": "https://www.automaths.com/3/cours/3_Thales_C.pdf"
+        },
+        {
+          "titre": "Angles inscrits et angles au centre",
+          "url": "https://www.automaths.com/3/cours/3_Angles_C.pdf"
+        },
+        {
+          "titre": "Polygones réguliers",
+          "url": "https://www.automaths.com/3/cours/3_Polygones_C.pdf"
+        }
+      ],
+      "sourceFile": "3ème/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "3ème",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Exercices de maths 3e, interactifs en ligne",
+      "type": "link",
+      "nature": "exercices",
+      "source": "automaths.com",
+      "url": "https://www.automaths.com/index.php?rub=13",
+      "titrePage": "Automaths : mathématiques pour le collège",
+      "sousRessources": [
+        {
+          "titre": "PGCD : les algorithmes de calcul",
+          "url": "https://www.automaths.com/index.php?rub=331",
+          "titrePage": "Automaths : mathématiques pour le collège"
+        },
+        {
+          "titre": "PGCD : calcul mental ou à la calculatrice",
+          "url": "https://www.automaths.com/index.php?rub=333",
+          "titrePage": "Automaths : mathématiques pour le collège"
+        },
+        {
+          "titre": "Systèmes d'équations",
+          "url": "https://www.automaths.com/index.php?rub=332",
+          "titrePage": "Automaths : mathématiques pour le collège"
+        }
+      ],
+      "sourceFile": "3ème/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "3ème",
       "matiere": "Physique-Chimie",
       "chapitre": "",
       "titre": "Cours de chimie 3ème",
@@ -751,22 +858,22 @@
       "nature": "cours",
       "source": "https://physique-chimie-college.fr/",
       "url": "https://physique-chimie-college.fr/",
-      "titrePage": "Physique Chimie Collège - cours gratuits",
+      "titrePage": "Physique Chimie Collège : Cours Gratuits 5e, 4e, 3e & Brevet",
       "sousRessources": [
         {
           "titre": "Chimie",
           "url": "https://physique-chimie-college.fr/cours-3eme-chimie/",
-          "titrePage": "Cours de chimie de 3eme"
+          "titrePage": "Cours de Chimie 3ème : Atomes, Ions, pH et Réactions (Brevet)"
         },
         {
           "titre": "Electricité",
           "url": "https://physique-chimie-college.fr/cours-3eme-electricite/",
-          "titrePage": "Cours d'électricité de 3eme"
+          "titrePage": "Cours d'Électricité 3ème : Puissance, Énergie et Alternateur"
         },
         {
           "titre": "Mécanique",
           "url": "https://physique-chimie-college.fr/cours-3eme-mecanique/",
-          "titrePage": "Cours de mécanique de 3eme"
+          "titrePage": "Cours de Mécanique 3ème : Forces, Poids, Masse et Énergie"
         }
       ],
       "sourceFile": "3ème/Physique-Chimie/cours.json",
@@ -1084,6 +1191,7 @@
       "nature": "ressource",
       "source": "francaisfacile.com",
       "url": "https://www.francaisfacile.com/",
+      "titrePage": "Cours et exercices de français gratuits",
       "sourceFile": "4ème/Français/cours.json",
       "courseLabel": "cours.json"
     },
@@ -1258,6 +1366,129 @@
     },
     {
       "niveau": "4ème",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Automaths : questions flash et automatismes, 4e",
+      "type": "link",
+      "nature": "exercices",
+      "source": "Automaths (Les maths au quotidien)",
+      "url": "https://maths-au-quotidien.fr/automaths/#/notions/4e",
+      "titrePage": "Automaths",
+      "sourceFile": "4ème/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "4ème",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Cours de maths 4e : un PDF par chapitre",
+      "type": "link",
+      "nature": "cours",
+      "source": "automaths.com",
+      "url": "https://www.automaths.com/index.php?rub=12",
+      "titrePage": "Cours et activité au format PDF",
+      "sousRessources": [
+        {
+          "titre": "Qu'est ce qu'une conjecture ?",
+          "url": "https://www.automaths.com/4/cours/4_Conjectures_C.pdf"
+        },
+        {
+          "titre": "Qu'est ce qu'un contre-exemple ?",
+          "url": "https://www.automaths.com/4/cours/4_Contrexemples_C.pdf"
+        },
+        {
+          "titre": "La mise en équation d'un problème",
+          "url": "https://www.automaths.com/4/cours/4_Equations_C.pdf"
+        },
+        {
+          "titre": "Opérations sur les nombres relatifs",
+          "url": "https://www.automaths.com/4/cours/Nombres%20relatifs/Cours%20-%20Nombres%20relatifs.pdf"
+        },
+        {
+          "titre": "Calcul fractionnaire",
+          "url": "https://www.automaths.com/4/cours/4_Fractions_Additions%20et%20soustractions%20de%20fractions.pdf"
+        },
+        {
+          "titre": "Puissances",
+          "url": "https://www.automaths.com/4/cours/Puissances/Activit%C3%A9%20-%20%20Ordre%20de%20grandeur.pdf"
+        },
+        {
+          "titre": "Théorème de Pythagore",
+          "url": "https://www.automaths.com/4/cours/Th%C3%A9or%C3%A8me%20de%20Pythagore/A1%20-%20Decouverte%20du%20th%C3%A9or%C3%A8me%20de%20Pythagore.pdf"
+        },
+        {
+          "titre": "Théorème de la Droite des Milieux",
+          "url": "https://www.automaths.com/4/cours/4_DroiteMilieux_D%C3%A9monstration%20du%20Th%C3%A9or%C3%A8me%20de%20la%20Droite%20des%20Milieux.pdf"
+        },
+        {
+          "titre": "Droites remarquables d'un triangle",
+          "url": "https://www.automaths.com/4/cours/Droites%20remarquables%20dans%20un%20triangle/C%20-%20M%C3%A9dinanes%20dans%20un%20triangle.pdf"
+        },
+        {
+          "titre": "Théorème de Thales",
+          "url": "https://www.automaths.com/4/cours/4_thales.pdf"
+        }
+      ],
+      "sourceFile": "4ème/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "4ème",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Exercices de maths 4e, interactifs en ligne",
+      "type": "link",
+      "nature": "exercices",
+      "source": "automaths.com",
+      "url": "https://www.automaths.com/index.php?rub=13",
+      "titrePage": "Automaths : mathématiques pour le collège",
+      "sousRessources": [
+        {
+          "titre": "Nombres relatifs",
+          "url": "https://www.automaths.com/index.php?rub=431",
+          "titrePage": "Automaths : mathématiques pour le collège"
+        },
+        {
+          "titre": "Calculs algébrique",
+          "url": "https://www.automaths.com/index.php?rub=434",
+          "titrePage": "Automaths : mathématiques pour le collège"
+        },
+        {
+          "titre": "Statistiques",
+          "url": "https://www.automaths.com/indexexo.php?rub=436",
+          "titrePage": "Automaths : mathématiques pour le collège"
+        },
+        {
+          "titre": "Théorème de Pythagore",
+          "url": "https://www.automaths.com/indexe.php?rub=437",
+          "titrePage": "Automaths : mathématiques pour le collège"
+        },
+        {
+          "titre": "Théorème de la droite des milieux",
+          "url": "https://www.automaths.com/index.php?rub=438",
+          "titrePage": "Automaths : mathématiques pour le collège"
+        },
+        {
+          "titre": "Cosinus d'un angle aigu",
+          "url": "https://www.automaths.com/index.php?rub=439",
+          "titrePage": "Automaths : mathématiques pour le collège"
+        },
+        {
+          "titre": "Théorème de Thalès",
+          "url": "https://www.automaths.com/index.php?rub=4310",
+          "titrePage": "Automaths : mathématiques pour le collège"
+        },
+        {
+          "titre": "Translation",
+          "url": "https://www.automaths.com/index.php?rub=4312",
+          "titrePage": "Automaths : mathématiques pour le collège"
+        }
+      ],
+      "sourceFile": "4ème/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "4ème",
       "matiere": "Physique-Chimie",
       "chapitre": "",
       "titre": "Cours de chimie 4ème",
@@ -1265,22 +1496,22 @@
       "nature": "cours",
       "source": "https://physique-chimie-college.fr/",
       "url": "https://physique-chimie-college.fr/",
-      "titrePage": "Physique Chimie Collège - cours gratuits",
+      "titrePage": "Physique Chimie Collège : Cours Gratuits 5e, 4e, 3e & Brevet",
       "sousRessources": [
         {
           "titre": "Chimie",
           "url": "https://physique-chimie-college.fr/cours-4eme-chimie/",
-          "titrePage": "Cours de chimie de 4eme"
+          "titrePage": "Cours de Chimie 4ème : L'Air, Molécules, Atomes et Combustions"
         },
         {
           "titre": "Electricité",
           "url": "https://physique-chimie-college.fr/cours-4eme-electricite/",
-          "titrePage": "Cours de chimie de 4eme"
+          "titrePage": "Cours d'Électricité 4ème : Tension, Intensité et Loi d'Ohm"
         },
         {
           "titre": "Lumière",
           "url": "https://physique-chimie-college.fr/cours-4eme-lumiere/",
-          "titrePage": "Cours de lumière de 4eme"
+          "titrePage": "Cours de Lumière 4ème : Couleurs, Lentilles et Vitesse"
         }
       ],
       "sourceFile": "4ème/Physique-Chimie/cours.json",
@@ -1598,6 +1829,7 @@
       "nature": "ressource",
       "source": "francaisfacile.com",
       "url": "https://www.francaisfacile.com/",
+      "titrePage": "Cours et exercices de français gratuits",
       "sourceFile": "5ème/Français/cours.json",
       "courseLabel": "cours.json"
     },
@@ -1772,6 +2004,146 @@
     },
     {
       "niveau": "5ème",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Automaths : questions flash et automatismes, 5e",
+      "type": "link",
+      "nature": "exercices",
+      "source": "Automaths (Les maths au quotidien)",
+      "url": "https://maths-au-quotidien.fr/automaths/#/notions/5e",
+      "titrePage": "Automaths",
+      "sourceFile": "5ème/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "5ème",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Cours de maths 5e : un PDF par chapitre",
+      "type": "link",
+      "nature": "cours",
+      "source": "automaths.com",
+      "url": "https://www.automaths.com/index.php?rub=12",
+      "titrePage": "Cours et activité au format PDF",
+      "sousRessources": [
+        {
+          "titre": "Expressions numériques",
+          "url": "https://www.automaths.com/5/cours/5_C1_C.pdf"
+        },
+        {
+          "titre": "Fractions : comparaisons",
+          "url": "https://www.automaths.com/5/cours/5_C2_C.pdf"
+        },
+        {
+          "titre": "Fractions : opérations",
+          "url": "https://www.automaths.com/5/cours/5_C3_C.pdf"
+        },
+        {
+          "titre": "Comparaisons de nombres relatifs",
+          "url": "https://www.automaths.com/5/cours/5_C4_C.pdf"
+        },
+        {
+          "titre": "Opérations avec les nombres relatifs",
+          "url": "https://www.automaths.com/5/cours/5_C5_C.pdf"
+        },
+        {
+          "titre": "Proportionnalité",
+          "url": "https://www.automaths.com/5/cours/5_C6_C.pdf"
+        },
+        {
+          "titre": "Symétrie centrale et axiale",
+          "url": "https://www.automaths.com/5/cours/5_C8_C.pdf"
+        },
+        {
+          "titre": "Angles",
+          "url": "https://www.automaths.com/5/cours/5_C9_C.pdf"
+        },
+        {
+          "titre": "Parallélogrammes",
+          "url": "https://www.automaths.com/5/cours/5_C10_C.pdf"
+        },
+        {
+          "titre": "Triangles",
+          "url": "https://www.automaths.com/5/cours/5_C11_C.pdf"
+        },
+        {
+          "titre": "Cercles et disques",
+          "url": "https://www.automaths.com/5/cours/5_C12_C.pdf"
+        },
+        {
+          "titre": "Prismes et cylindre",
+          "url": "https://www.automaths.com/5/cours/5_C13_C.pdf"
+        },
+        {
+          "titre": "Repère",
+          "url": "https://www.automaths.com/5/cours/5_C14_C.pdf"
+        }
+      ],
+      "sourceFile": "5ème/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "5ème",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Exercices de maths 5e, interactifs en ligne",
+      "type": "link",
+      "nature": "exercices",
+      "source": "automaths.com",
+      "url": "https://www.automaths.com/index.php?rub=13",
+      "titrePage": "Automaths : mathématiques pour le collège",
+      "sousRessources": [
+        {
+          "titre": "Priorités opératoires",
+          "url": "https://www.automaths.com/indexexo.php?rub=531",
+          "titrePage": "Automaths : mathématiques pour le collège"
+        },
+        {
+          "titre": "Distributivité",
+          "url": "https://www.automaths.com/indexexo.php?rub=532",
+          "titrePage": "Automaths : mathématiques pour le collège"
+        },
+        {
+          "titre": "Nombres relatifs : comparaisons",
+          "url": "https://www.automaths.com/indexexo.php?rub=533",
+          "titrePage": "Automaths : mathématiques pour le collège"
+        },
+        {
+          "titre": "Nombre relatifs : opérations",
+          "url": "https://www.automaths.com/indexexo.php?rub=534",
+          "titrePage": "Automaths : mathématiques pour le collège"
+        },
+        {
+          "titre": "Divisibilité",
+          "url": "https://www.automaths.com/indexexo.php?rub=535",
+          "titrePage": "Automaths : mathématiques pour le collège"
+        },
+        {
+          "titre": "Pourcentages",
+          "url": "https://www.automaths.com/indexexo.php?rub=536",
+          "titrePage": "Automaths : mathématiques pour le collège"
+        },
+        {
+          "titre": "Cercles et disques",
+          "url": "https://www.automaths.com/indexexo.php?rub=537",
+          "titrePage": "Automaths : mathématiques pour le collège"
+        },
+        {
+          "titre": "Cylindres",
+          "url": "https://www.automaths.com/indexexo.php?rub=538",
+          "titrePage": "Automaths : mathématiques pour le collège"
+        },
+        {
+          "titre": "Parallélogrammes",
+          "url": "https://www.automaths.com/indexexo.php?rub=539",
+          "titrePage": "Automaths : mathématiques pour le collège"
+        }
+      ],
+      "sourceFile": "5ème/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "5ème",
       "matiere": "Physique-Chimie",
       "chapitre": "",
       "titre": "Cours de chimie 5ème",
@@ -1779,22 +2151,22 @@
       "nature": "cours",
       "source": "https://physique-chimie-college.fr/",
       "url": "https://physique-chimie-college.fr/",
-      "titrePage": "Physique Chimie Collège - cours gratuits",
+      "titrePage": "Physique Chimie Collège : Cours Gratuits 5e, 4e, 3e & Brevet",
       "sousRessources": [
         {
           "titre": "Chimie",
           "url": "https://physique-chimie-college.fr/cours-5eme-chimie/",
-          "titrePage": "Cours de chimie de 5eme"
+          "titrePage": "Cours de Chimie 5ème : L'Eau, Mélanges et Changements d'État"
         },
         {
           "titre": "Electricité",
           "url": "https://physique-chimie-college.fr/cours-5eme-electricite/",
-          "titrePage": "Cours d'électricité de 5eme"
+          "titrePage": "Cours d'Électricité 5ème : Circuits, Dipôles et Schématisation"
         },
         {
           "titre": "Lumière",
           "url": "https://physique-chimie-college.fr/cours-5eme-lumiere/",
-          "titrePage": "Cours de lumière de 5eme"
+          "titrePage": "Cours de Lumière 5ème : Sources, Propagation et Ombres"
         }
       ],
       "sourceFile": "5ème/Physique-Chimie/cours.json",
@@ -2047,6 +2419,7 @@
       "nature": "ressource",
       "source": "francaisfacile.com",
       "url": "https://www.francaisfacile.com/",
+      "titrePage": "Cours et exercices de français gratuits",
       "sourceFile": "6ème/Français/cours.json",
       "courseLabel": "cours.json"
     },
@@ -2216,6 +2589,19 @@
       "source": "calcul@TICE (Académie de Lille)",
       "url": "https://calculatice.ac-lille.fr/",
       "titrePage": "calcul@TICE",
+      "sourceFile": "6ème/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "6ème",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Automaths : questions flash et automatismes, 6e",
+      "type": "link",
+      "nature": "exercices",
+      "source": "Automaths (Les maths au quotidien)",
+      "url": "https://maths-au-quotidien.fr/automaths/#/notions/6e",
+      "titrePage": "Automaths",
       "sourceFile": "6ème/Mathématiques/cours.json",
       "courseLabel": "cours.json"
     },
@@ -3286,6 +3672,32 @@
     },
     {
       "niveau": "L1",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Automaths : questions flash et automatismes, BTS",
+      "type": "link",
+      "nature": "exercices",
+      "source": "Automaths (Les maths au quotidien)",
+      "url": "https://maths-au-quotidien.fr/automaths/#/notions/BTS",
+      "titrePage": "Automaths",
+      "sourceFile": "L1/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "L1",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Automaths : questions flash et automatismes, prépa (CPGE)",
+      "type": "link",
+      "nature": "exercices",
+      "source": "Automaths (Les maths au quotidien)",
+      "url": "https://maths-au-quotidien.fr/automaths/#/notions/prepa",
+      "titrePage": "Automaths",
+      "sourceFile": "L1/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "L1",
       "matiere": "Physique-Chimie",
       "chapitre": "",
       "titre": "Physique-chimie en prépa scientifique (CPGE MPSI, PCSI, PTSI) : animations et vidéos",
@@ -3618,6 +4030,7 @@
       "nature": "ressource",
       "source": "francaisfacile.com",
       "url": "https://www.francaisfacile.com/",
+      "titrePage": "Cours et exercices de français gratuits",
       "sourceFile": "Première/Français/cours.json",
       "courseLabel": "cours.json"
     },
@@ -3952,6 +4365,111 @@
     },
     {
       "niveau": "Première",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Automaths : questions flash et automatismes, tronc commun de 1re générale",
+      "type": "link",
+      "nature": "exercices",
+      "source": "Automaths (Les maths au quotidien)",
+      "url": "https://maths-au-quotidien.fr/automaths/#/notions/tronc-com-1reG",
+      "titrePage": "Automaths",
+      "sourceFile": "Première/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Première",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Automaths : questions flash et automatismes, spécialité maths 1re générale",
+      "type": "link",
+      "nature": "exercices",
+      "source": "Automaths (Les maths au quotidien)",
+      "url": "https://maths-au-quotidien.fr/automaths/#/notions/1re-G",
+      "titrePage": "Automaths",
+      "sourceFile": "Première/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Première",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Automaths : questions flash et automatismes, voie technologique",
+      "type": "link",
+      "nature": "exercices",
+      "source": "Automaths (Les maths au quotidien)",
+      "url": "https://maths-au-quotidien.fr/automaths/#/notions/voie-technologique",
+      "titrePage": "Automaths",
+      "sourceFile": "Première/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Première",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Automaths : questions flash et automatismes, spécialité STI2D",
+      "type": "link",
+      "nature": "exercices",
+      "source": "Automaths (Les maths au quotidien)",
+      "url": "https://maths-au-quotidien.fr/automaths/#/notions/spe-STI2D",
+      "titrePage": "Automaths",
+      "sourceFile": "Première/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Première",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Automaths : questions flash et automatismes, Première professionnelle",
+      "type": "link",
+      "nature": "exercices",
+      "source": "Automaths (Les maths au quotidien)",
+      "url": "https://maths-au-quotidien.fr/automaths/#/notions/1re_pro",
+      "titrePage": "Automaths",
+      "sourceFile": "Première/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Première",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Tests d'entraînement de maths 1re (PDF)",
+      "type": "link",
+      "nature": "exercices",
+      "source": "automaths.com",
+      "url": "https://www.automaths.com/index.php?rub=13",
+      "titrePage": "Automaths : mathématiques pour le collège",
+      "sousRessources": [
+        {
+          "titre": "Second degré",
+          "url": "https://www.automaths.com/1/Second%20Degr%C3%A9/2021%202022%20Test%201%20Second%20degr%C3%A9.pdf"
+        },
+        {
+          "titre": "Suites numériques",
+          "url": "https://www.automaths.com/1/Suites%20num%C3%A9riques/2020%202021%20Test%201%20-%20Suites%20num%C3%A9riques.pdf"
+        },
+        {
+          "titre": "Dérivation (Partie 1)",
+          "url": "https://www.automaths.com/1/D%C3%A9rivation%20%28Partie%201%29/2019%202020%20Test%20-%20Calculs%20de%20D%C3%A9riv%C3%A9es.pdf"
+        },
+        {
+          "titre": "Dérivation (Partie 2)",
+          "url": "https://www.automaths.com/1/D%C3%A9rivation%20%28Partie%202%29/2021%202022%20Test%201%20Etudes%20de%20variations.pdf"
+        },
+        {
+          "titre": "Produit scalaire",
+          "url": "https://www.automaths.com/1/Produit%20Scalaire/2020%202021%20Test%20-%20Produit%20scalaire.pdf"
+        },
+        {
+          "titre": "Primitives",
+          "url": "https://www.automaths.com/index.php?rub=1111",
+          "titrePage": "Automaths : mathématiques pour le collège"
+        }
+      ],
+      "sourceFile": "Première/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Première",
       "matiere": "NSI (option)",
       "chapitre": "",
       "titre": "NSI Saint-Aspais Première",
@@ -4051,6 +4569,19 @@
       "source": "ENS (Paris)",
       "url": "https://culturesciences.chimie.ens.fr/",
       "titrePage": "Accueil | CultureSciences-Chimie",
+      "sourceFile": "Première/Physique-Chimie/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Première",
+      "matiere": "Physique-Chimie",
+      "chapitre": "",
+      "titre": "Automaths : questions flash et automatismes, outils mathématiques pour la physique-chimie",
+      "type": "link",
+      "nature": "exercices",
+      "source": "Automaths (Les maths au quotidien)",
+      "url": "https://maths-au-quotidien.fr/automaths/#/notions/physique",
+      "titrePage": "Automaths",
       "sourceFile": "Première/Physique-Chimie/cours.json",
       "courseLabel": "cours.json"
     },
@@ -4431,6 +4962,7 @@
       "nature": "ressource",
       "source": "francaisfacile.com",
       "url": "https://www.francaisfacile.com/",
+      "titrePage": "Cours et exercices de français gratuits",
       "sourceFile": "Seconde/Français/cours.json",
       "courseLabel": "cours.json"
     },
@@ -4686,6 +5218,32 @@
     },
     {
       "niveau": "Seconde",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Automaths : questions flash et automatismes, Seconde",
+      "type": "link",
+      "nature": "exercices",
+      "source": "Automaths (Les maths au quotidien)",
+      "url": "https://maths-au-quotidien.fr/automaths/#/notions/2de",
+      "titrePage": "Automaths",
+      "sourceFile": "Seconde/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Seconde",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Automaths : questions flash et automatismes, Seconde professionnelle",
+      "type": "link",
+      "nature": "exercices",
+      "source": "Automaths (Les maths au quotidien)",
+      "url": "https://maths-au-quotidien.fr/automaths/#/notions/2de_pro",
+      "titrePage": "Automaths",
+      "sourceFile": "Seconde/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Seconde",
       "matiere": "Physique-Chimie",
       "chapitre": "",
       "titre": "Physique Chimie Seconde",
@@ -4733,6 +5291,19 @@
       "source": "Ptable",
       "url": "https://ptable.com/?lang=fr",
       "titrePage": "Tableau Périodique - Ptable",
+      "sourceFile": "Seconde/Physique-Chimie/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Seconde",
+      "matiere": "Physique-Chimie",
+      "chapitre": "",
+      "titre": "Automaths : questions flash et automatismes, outils mathématiques pour la physique-chimie",
+      "type": "link",
+      "nature": "exercices",
+      "source": "Automaths (Les maths au quotidien)",
+      "url": "https://maths-au-quotidien.fr/automaths/#/notions/physique",
+      "titrePage": "Automaths",
       "sourceFile": "Seconde/Physique-Chimie/cours.json",
       "courseLabel": "cours.json"
     },
@@ -5409,6 +5980,84 @@
     },
     {
       "niveau": "Terminale",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Automaths : questions flash et automatismes, spécialité maths Terminale générale",
+      "type": "link",
+      "nature": "exercices",
+      "source": "Automaths (Les maths au quotidien)",
+      "url": "https://maths-au-quotidien.fr/automaths/#/notions/term-G",
+      "titrePage": "Automaths",
+      "sourceFile": "Terminale/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Terminale",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Automaths : questions flash et automatismes, maths complémentaires",
+      "type": "link",
+      "nature": "exercices",
+      "source": "Automaths (Les maths au quotidien)",
+      "url": "https://maths-au-quotidien.fr/automaths/#/notions/maths-complementaires",
+      "titrePage": "Automaths",
+      "sourceFile": "Terminale/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Terminale",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Automaths : questions flash et automatismes, maths expertes",
+      "type": "link",
+      "nature": "exercices",
+      "source": "Automaths (Les maths au quotidien)",
+      "url": "https://maths-au-quotidien.fr/automaths/#/notions/maths-expertes",
+      "titrePage": "Automaths",
+      "sourceFile": "Terminale/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Terminale",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Automaths : questions flash et automatismes, voie technologique",
+      "type": "link",
+      "nature": "exercices",
+      "source": "Automaths (Les maths au quotidien)",
+      "url": "https://maths-au-quotidien.fr/automaths/#/notions/voie-technologique",
+      "titrePage": "Automaths",
+      "sourceFile": "Terminale/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Terminale",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Automaths : questions flash et automatismes, spécialité STI2D",
+      "type": "link",
+      "nature": "exercices",
+      "source": "Automaths (Les maths au quotidien)",
+      "url": "https://maths-au-quotidien.fr/automaths/#/notions/spe-STI2D",
+      "titrePage": "Automaths",
+      "sourceFile": "Terminale/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Terminale",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Automaths : questions flash et automatismes, Terminale professionnelle",
+      "type": "link",
+      "nature": "exercices",
+      "source": "Automaths (Les maths au quotidien)",
+      "url": "https://maths-au-quotidien.fr/automaths/#/notions/term_pro",
+      "titrePage": "Automaths",
+      "sourceFile": "Terminale/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Terminale",
       "matiere": "NSI (option)",
       "chapitre": "",
       "titre": "NSI (numérique et sciences informatiques) en Terminale : vidéos et révisions",
@@ -5547,6 +6196,19 @@
       "source": "ENS (Paris)",
       "url": "https://culturesciences.chimie.ens.fr/",
       "titrePage": "Accueil | CultureSciences-Chimie",
+      "sourceFile": "Terminale/Physique-Chimie/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Terminale",
+      "matiere": "Physique-Chimie",
+      "chapitre": "",
+      "titre": "Automaths : questions flash et automatismes, outils mathématiques pour la physique-chimie",
+      "type": "link",
+      "nature": "exercices",
+      "source": "Automaths (Les maths au quotidien)",
+      "url": "https://maths-au-quotidien.fr/automaths/#/notions/physique",
+      "titrePage": "Automaths",
       "sourceFile": "Terminale/Physique-Chimie/cours.json",
       "courseLabel": "cours.json"
     },

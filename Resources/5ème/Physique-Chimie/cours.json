@@ -5,25 +5,25 @@
     "nature": "cours",
     "source": "https://physique-chimie-college.fr/",
     "url": "https://physique-chimie-college.fr/",
-    "titrePage": "Physique Chimie Collège - cours gratuits",
+    "titrePage": "Physique Chimie Collège : Cours Gratuits 5e, 4e, 3e & Brevet",
     "chapitre": [
       {
         "titre": "Chimie",
         "type": "link",
         "url": "https://physique-chimie-college.fr/cours-5eme-chimie/",
-        "titrePage": "Cours de chimie de 5eme"
+        "titrePage": "Cours de Chimie 5ème : L'Eau, Mélanges et Changements d'État"
       },
       {
         "titre": "Electricité",
         "type": "link",
         "url": "https://physique-chimie-college.fr/cours-5eme-electricite/",
-        "titrePage": "Cours d'électricité de 5eme"
+        "titrePage": "Cours d'Électricité 5ème : Circuits, Dipôles et Schématisation"
       },
       {
         "titre": "Lumière",
         "type": "link",
         "url": "https://physique-chimie-college.fr/cours-5eme-lumiere/",
-        "titrePage": "Cours de lumière de 5eme"
+        "titrePage": "Cours de Lumière 5ème : Sources, Propagation et Ombres"
       }
     ]
   },

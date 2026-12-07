@@ -38,5 +38,131 @@
     "source": "calcul@TICE (Académie de Lille)",
     "url": "https://calculatice.ac-lille.fr/",
     "titrePage": "calcul@TICE"
+  },
+  {
+    "titre": "Automaths : questions flash et automatismes, 4e",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Automaths (Les maths au quotidien)",
+    "url": "https://maths-au-quotidien.fr/automaths/#/notions/4e",
+    "titrePage": "Automaths"
+  },
+  {
+    "titre": "Cours de maths 4e : un PDF par chapitre",
+    "type": "link",
+    "nature": "cours",
+    "source": "automaths.com",
+    "url": "https://www.automaths.com/index.php?rub=12",
+    "titrePage": "Cours et activité au format PDF",
+    "chapitre": [
+      {
+        "titre": "Qu'est ce qu'une conjecture ?",
+        "type": "link",
+        "url": "https://www.automaths.com/4/cours/4_Conjectures_C.pdf"
+      },
+      {
+        "titre": "Qu'est ce qu'un contre-exemple ?",
+        "type": "link",
+        "url": "https://www.automaths.com/4/cours/4_Contrexemples_C.pdf"
+      },
+      {
+        "titre": "La mise en équation d'un problème",
+        "type": "link",
+        "url": "https://www.automaths.com/4/cours/4_Equations_C.pdf"
+      },
+      {
+        "titre": "Opérations sur les nombres relatifs",
+        "type": "link",
+        "url": "https://www.automaths.com/4/cours/Nombres%20relatifs/Cours%20-%20Nombres%20relatifs.pdf"
+      },
+      {
+        "titre": "Calcul fractionnaire",
+        "type": "link",
+        "url": "https://www.automaths.com/4/cours/4_Fractions_Additions%20et%20soustractions%20de%20fractions.pdf"
+      },
+      {
+        "titre": "Puissances",
+        "type": "link",
+        "url": "https://www.automaths.com/4/cours/Puissances/Activit%C3%A9%20-%20%20Ordre%20de%20grandeur.pdf"
+      },
+      {
+        "titre": "Théorème de Pythagore",
+        "type": "link",
+        "url": "https://www.automaths.com/4/cours/Th%C3%A9or%C3%A8me%20de%20Pythagore/A1%20-%20Decouverte%20du%20th%C3%A9or%C3%A8me%20de%20Pythagore.pdf"
+      },
+      {
+        "titre": "Théorème de la Droite des Milieux",
+        "type": "link",
+        "url": "https://www.automaths.com/4/cours/4_DroiteMilieux_D%C3%A9monstration%20du%20Th%C3%A9or%C3%A8me%20de%20la%20Droite%20des%20Milieux.pdf"
+      },
+      {
+        "titre": "Droites remarquables d'un triangle",
+        "type": "link",
+        "url": "https://www.automaths.com/4/cours/Droites%20remarquables%20dans%20un%20triangle/C%20-%20M%C3%A9dinanes%20dans%20un%20triangle.pdf"
+      },
+      {
+        "titre": "Théorème de Thales",
+        "type": "link",
+        "url": "https://www.automaths.com/4/cours/4_thales.pdf"
+      }
+    ]
+  },
+  {
+    "titre": "Exercices de maths 4e, interactifs en ligne",
+    "type": "link",
+    "nature": "exercices",
+    "source": "automaths.com",
+    "url": "https://www.automaths.com/index.php?rub=13",
+    "titrePage": "Automaths : mathématiques pour le collège",
+    "chapitre": [
+      {
+        "titre": "Nombres relatifs",
+        "type": "link",
+        "url": "https://www.automaths.com/index.php?rub=431",
+        "titrePage": "Automaths : mathématiques pour le collège"
+      },
+      {
+        "titre": "Calculs algébrique",
+        "type": "link",
+        "url": "https://www.automaths.com/index.php?rub=434",
+        "titrePage": "Automaths : mathématiques pour le collège"
+      },
+      {
+        "titre": "Statistiques",
+        "type": "link",
+        "url": "https://www.automaths.com/indexexo.php?rub=436",
+        "titrePage": "Automaths : mathématiques pour le collège"
+      },
+      {
+        "titre": "Théorème de Pythagore",
+        "type": "link",
+        "url": "https://www.automaths.com/indexe.php?rub=437",
+        "titrePage": "Automaths : mathématiques pour le collège"
+      },
+      {
+        "titre": "Théorème de la droite des milieux",
+        "type": "link",
+        "url": "https://www.automaths.com/index.php?rub=438",
+        "titrePage": "Automaths : mathématiques pour le collège"
+      },
+      {
+        "titre": "Cosinus d'un angle aigu",
+        "type": "link",
+        "url": "https://www.automaths.com/index.php?rub=439",
+        "titrePage": "Automaths : mathématiques pour le collège"
+      },
+      {
+        "titre": "Théorème de Thalès",
+        "type": "link",
+        "url": "https://www.automaths.com/index.php?rub=4310",
+        "titrePage": "Automaths : mathématiques pour le collège"
+      },
+      {
+        "titre": "Translation",
+        "type": "link",
+        "url": "https://www.automaths.com/index.php?rub=4312",
+        "titrePage": "Automaths : mathématiques pour le collège"
+      }
+    ]
   }
 ]

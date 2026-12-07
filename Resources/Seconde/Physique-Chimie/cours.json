@@ -30,5 +30,13 @@
     "source": "Ptable",
     "url": "https://ptable.com/?lang=fr",
     "titrePage": "Tableau Périodique - Ptable"
+  },
+  {
+    "titre": "Automaths : questions flash et automatismes, outils mathématiques pour la physique-chimie",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Automaths (Les maths au quotidien)",
+    "url": "https://maths-au-quotidien.fr/automaths/#/notions/physique",
+    "titrePage": "Automaths"
   }
 ]

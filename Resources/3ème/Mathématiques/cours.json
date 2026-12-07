@@ -38,5 +38,111 @@
     "source": "calcul@TICE (Académie de Lille)",
     "url": "https://calculatice.ac-lille.fr/",
     "titrePage": "calcul@TICE"
+  },
+  {
+    "titre": "Automaths : questions flash et automatismes, 3e (avec automatismes du brevet)",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Automaths (Les maths au quotidien)",
+    "url": "https://maths-au-quotidien.fr/automaths/#/notions/3e",
+    "titrePage": "Automaths"
+  },
+  {
+    "titre": "Cours de maths 3e : un PDF par chapitre",
+    "type": "link",
+    "nature": "cours",
+    "source": "automaths.com",
+    "url": "https://www.automaths.com/index.php?rub=12",
+    "titrePage": "Cours et activité au format PDF",
+    "chapitre": [
+      {
+        "titre": "Factorisations - Développements",
+        "type": "link",
+        "url": "https://www.automaths.com/3/cours/3_C1_C.pdf"
+      },
+      {
+        "titre": "Equations",
+        "type": "link",
+        "url": "https://www.automaths.com/3/cours/3_Equations_C.pdf"
+      },
+      {
+        "titre": "Inéquations",
+        "type": "link",
+        "url": "https://www.automaths.com/3/cours/3_Inequations_C.pdf"
+      },
+      {
+        "titre": "Système",
+        "type": "link",
+        "url": "https://www.automaths.com/3/cours/3_C4_C.pdf"
+      },
+      {
+        "titre": "Racines carrés",
+        "type": "link",
+        "url": "https://www.automaths.com/3/cours/3_Racines_C.pdf"
+      },
+      {
+        "titre": "Arithmétique",
+        "type": "link",
+        "url": "https://www.automaths.com/3/cours/3_Arithmetique_C.pdf"
+      },
+      {
+        "titre": "Statistiques",
+        "type": "link",
+        "url": "https://www.automaths.com/3/cours/3_Statistiques_C.pdf"
+      },
+      {
+        "titre": "Géométrie dans l'espace",
+        "type": "link",
+        "url": "https://www.automaths.com/3/cours/3_Espace_C.pdf"
+      },
+      {
+        "titre": "Trigonométrie",
+        "type": "link",
+        "url": "https://www.automaths.com/3/cours/3_Trigonometrie_C.pdf"
+      },
+      {
+        "titre": "Théorème de Thalès",
+        "type": "link",
+        "url": "https://www.automaths.com/3/cours/3_Thales_C.pdf"
+      },
+      {
+        "titre": "Angles inscrits et angles au centre",
+        "type": "link",
+        "url": "https://www.automaths.com/3/cours/3_Angles_C.pdf"
+      },
+      {
+        "titre": "Polygones réguliers",
+        "type": "link",
+        "url": "https://www.automaths.com/3/cours/3_Polygones_C.pdf"
+      }
+    ]
+  },
+  {
+    "titre": "Exercices de maths 3e, interactifs en ligne",
+    "type": "link",
+    "nature": "exercices",
+    "source": "automaths.com",
+    "url": "https://www.automaths.com/index.php?rub=13",
+    "titrePage": "Automaths : mathématiques pour le collège",
+    "chapitre": [
+      {
+        "titre": "PGCD : les algorithmes de calcul",
+        "type": "link",
+        "url": "https://www.automaths.com/index.php?rub=331",
+        "titrePage": "Automaths : mathématiques pour le collège"
+      },
+      {
+        "titre": "PGCD : calcul mental ou à la calculatrice",
+        "type": "link",
+        "url": "https://www.automaths.com/index.php?rub=333",
+        "titrePage": "Automaths : mathématiques pour le collège"
+      },
+      {
+        "titre": "Systèmes d'équations",
+        "type": "link",
+        "url": "https://www.automaths.com/index.php?rub=332",
+        "titrePage": "Automaths : mathématiques pour le collège"
+      }
+    ]
   }
 ]

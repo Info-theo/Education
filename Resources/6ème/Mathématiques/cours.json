@@ -38,5 +38,13 @@
     "source": "calcul@TICE (Académie de Lille)",
     "url": "https://calculatice.ac-lille.fr/",
     "titrePage": "calcul@TICE"
+  },
+  {
+    "titre": "Automaths : questions flash et automatismes, 6e",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Automaths (Les maths au quotidien)",
+    "url": "https://maths-au-quotidien.fr/automaths/#/notions/6e",
+    "titrePage": "Automaths"
   }
 ]

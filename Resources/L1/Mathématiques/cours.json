@@ -1,0 +1,18 @@
+[
+  {
+    "titre": "Automaths : questions flash et automatismes, BTS",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Automaths (Les maths au quotidien)",
+    "url": "https://maths-au-quotidien.fr/automaths/#/notions/BTS",
+    "titrePage": "Automaths"
+  },
+  {
+    "titre": "Automaths : questions flash et automatismes, prépa (CPGE)",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Automaths (Les maths au quotidien)",
+    "url": "https://maths-au-quotidien.fr/automaths/#/notions/prepa",
+    "titrePage": "Automaths"
+  }
+]
