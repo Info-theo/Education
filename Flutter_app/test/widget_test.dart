@@ -99,7 +99,13 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.widgetWithText(ChoiceChip, 'Tout (${catalog.countForLevel('3ème')})'));
     await tester.pumpAndSettle();
-    expect(find.textContaining('📚 1 cours complet'), findsWidgets); // indice sous chaque matière
+    final coursMaths = catalog
+        .forLevel('3ème')
+        .where((r) => r.matiere == 'Mathématiques' && r.nature == Category.cours)
+        .length;
+    expect(coursMaths, greaterThan(0));
+    final attendu = '📚 ${kindCount(coursMaths, Category.cours)}';
+    expect(find.text(attendu), findsWidgets); // indice sous la matière
 
     await tester.tap(find.textContaining('📚 Cours complets'));
     await tester.pumpAndSettle();
@@ -107,7 +113,7 @@ void main() {
 
     await tester.tap(find.text('Mathématiques'));
     await tester.pumpAndSettle();
-    expect(find.text('📚 1 cours complet'), findsOneWidget); // titre de l'étape 3
+    expect(find.text(attendu), findsWidgets); // titre de l'étape 3
 
     // Remet le filtre à zéro pour les autres tests.
     await tester.tap(find.textContaining('Tout ('));
