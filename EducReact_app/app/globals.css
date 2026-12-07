@@ -904,63 +904,255 @@ button {
   opacity: 0.8;
 }
 
-/* ---------- Page « Remerciements » ---------- */
+/* ---------- Page « Remerciements » : une lettre ---------- */
 
 .thanks-shell {
-  max-width: 980px;
+  --paper: #fffdf7;
+  --paper-line: #eadfc8;
+  --sepia: #5b4630;
+  --sepia-soft: #8a7358;
+  --seal: #b4432f;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+  max-width: 860px;
 }
 
-.thanks-index {
+.thanks-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.thanks-letter {
+  position: relative;
+  background: var(--paper);
+  border: 1px solid var(--paper-line);
+  border-radius: 6px;
+  box-shadow: 0 1px 0 #fff inset, 0 24px 48px rgba(91, 70, 48, 0.12), 0 2px 6px rgba(91, 70, 48, 0.08);
+  padding: clamp(28px, 6vw, 64px) clamp(22px, 7vw, 80px);
+  color: var(--sepia);
+  font-family: var(--serif);
+  font-size: 1.08rem;
+  line-height: 1.75;
+}
+
+.thanks-letter::before {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  border: 1px solid var(--paper-line);
+  border-radius: 3px;
+  pointer-events: none;
+}
+
+.thanks-stamp {
+  position: absolute;
+  top: clamp(18px, 4vw, 34px);
+  right: clamp(18px, 4vw, 34px);
+  width: 92px;
+  padding: 10px 6px;
+  text-align: center;
+  background: #fff;
+  border: 2px dashed var(--seal);
+  outline: 4px solid #fff;
+  color: var(--seal);
+  transform: rotate(4deg);
+  font-family: var(--serif);
+  line-height: 1.15;
+}
+
+.thanks-stamp strong {
+  display: block;
+  font-size: 1.7rem;
+}
+
+.thanks-stamp span {
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.thanks-place {
+  margin: 0 0 28px;
+  font-style: italic;
+  color: var(--sepia-soft);
+}
+
+.thanks-title {
+  margin: 0 0 22px;
+  padding-right: 110px;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  line-height: 1.15;
+  color: var(--sepia);
+}
+
+.thanks-letter p {
+  margin: 0 0 16px;
+}
+
+.thanks-letter .thanks-salutation {
+  font-style: italic;
+}
+
+.thanks-dropcap::first-letter {
+  float: left;
+  font-size: 3.4em;
+  line-height: 0.9;
+  padding: 6px 8px 0 0;
+  color: var(--seal);
+}
+
+.thanks-signature {
+  margin-top: 28px;
+  text-align: right;
+  font-style: italic;
+}
+
+.thanks-signature span {
+  display: block;
+  font-size: 1.5rem;
+  color: var(--seal);
+}
+
+.thanks-ornament {
+  margin: 34px 0 26px;
+  text-align: center;
+  color: var(--sepia-soft);
+  font-size: 1.3rem;
+  letter-spacing: 0.6em;
+}
+
+.thanks-ornament::before,
+.thanks-ornament::after {
+  content: "";
+  display: inline-block;
+  width: 22%;
+  height: 1px;
+  margin: 0 14px;
+  vertical-align: middle;
+  background: var(--paper-line);
+}
+
+.thanks-toc {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  padding: 16px 20px;
+  justify-content: center;
+  gap: 2px 26px;
+  font-style: italic;
+  line-height: 2;
 }
 
-.thanks-index .kind-chip {
+.thanks-toc a {
+  color: var(--sepia);
   text-decoration: none;
+  border-bottom: 1px solid transparent;
+  white-space: nowrap;
+}
+
+.thanks-toc a:hover {
+  color: var(--seal);
+  border-bottom-color: currentColor;
 }
 
 .thanks-section {
-  padding: 18px 22px;
-  scroll-margin-top: 16px;
+  margin-top: 40px;
+  scroll-margin-top: 20px;
 }
 
 .thanks-section h2 {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin: 0 0 10px;
-  font-size: 1.2rem;
+  margin: 0 0 6px;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 1.55rem;
+  font-variant: small-caps;
+  letter-spacing: 0.04em;
+  color: var(--sepia);
+}
+
+.thanks-section h2 small {
+  margin-left: 10px;
+  font-size: 0.85rem;
+  font-variant: normal;
+  font-style: italic;
+  letter-spacing: 0;
+  color: var(--sepia-soft);
 }
 
 .thanks-list {
   margin: 0;
   padding: 0;
   list-style: none;
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 10px 20px;
+  columns: 2 300px;
+  column-gap: 44px;
 }
 
 .thanks-list li {
+  break-inside: avoid;
+  padding: 7px 0;
+}
+
+.thanks-line {
   display: flex;
-  flex-direction: column;
-  gap: 2px;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.thanks-line::after {
+  content: "";
+  order: 1;
+  flex: 1;
+  min-width: 16px;
+  border-bottom: 1px dotted var(--sepia-soft);
+  transform: translateY(-4px);
 }
 
 .thanks-name {
-  color: var(--ink);
-  font-weight: 800;
+  flex: 0 1 auto;
+  max-width: 68%;
+  color: var(--sepia);
   text-decoration: none;
 }
 
 .thanks-name:hover {
-  color: var(--accent);
+  color: var(--seal);
   text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.thanks-levels {
+  order: 2;
+  font-style: italic;
+  font-size: 0.92rem;
+  min-width: 0;
+  text-align: right;
+  color: var(--sepia-soft);
 }
 
 .thanks-meta {
-  color: var(--muted);
-  font-size: 0.85rem;
+  display: block;
+  font-size: 0.8rem;
+  color: var(--sepia-soft);
+}
+
+.thanks-postscript {
+  margin-top: 44px;
+  padding-top: 18px;
+  border-top: 1px solid var(--paper-line);
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--sepia-soft);
+}
+
+@media (max-width: 560px) {
+  .thanks-stamp {
+    position: static;
+    margin: 0 0 18px auto;
+  }
+
+  .thanks-title {
+    padding-right: 0;
+  }
 }

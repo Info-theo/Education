@@ -43,79 +43,112 @@ function groupSites(resources: Resource[], levelOrder: string[]): Site[] {
     .sort((a, b) => a.nom.localeCompare(b.nom, "fr"));
 }
 
+// Classes prépa : rangées entre la Terminale et la L1, elles ne doivent pas
+// couper la suite « Seconde → L1 » d'un site qui n'en a pas.
+const PREPA = new Set(["MPSI", "MP2I", "PCSI", "PTSI", "BCPST 1", "MP", "MPI", "PC", "PSI", "PT", "BCPST 2", "ECG 1", "ECG 2", "Hypokhâgne", "Khâgne"]);
+
 /** « CP → CM2 » quand les niveaux se suivent, sinon la liste. */
 function levelsLabel(niveaux: string[], levelOrder: string[]) {
-  const idx = niveaux.map((n) => levelOrder.indexOf(n));
+  const order = niveaux.some((n) => PREPA.has(n)) ? levelOrder : levelOrder.filter((n) => !PREPA.has(n));
+  const idx = niveaux.map((n) => order.indexOf(n));
   const contiguous = idx.every((i) => i >= 0) && idx.every((i, k) => k === 0 || i === idx[k - 1] + 1);
   return niveaux.length > 2 && contiguous ? `${niveaux[0]} → ${niveaux[niveaux.length - 1]}` : niveaux.join(", ");
 }
 
 export default function ThanksPage() {
-  const { resources, levelOrder, styleData } = loadCatalog();
+  const { resources, levelOrder } = loadCatalog();
   const matieres = [...new Set(resources.map((r) => r.matiere))].sort((a, b) => a.localeCompare(b, "fr"));
   const tous = groupSites(resources, levelOrder);
   const nbSites = new Set(tous.map((s) => s.hote)).size;
 
   return (
     <main className="page-shell thanks-shell">
-      <header className="hero card-surface">
-        <div className="hero-top">
-          <p className="eyebrow">Ressources pédagogiques</p>
-          <span className="hero-links">
-            <Link href="/" className="switch-link">
-              ← Version guidée
-            </Link>
-            <Link href="/tableau" className="switch-link">
-              📋 Tableau
-            </Link>
-          </span>
-        </div>
-        <h1>Merci ! 💐</h1>
-        <p className="table-lede">
-          Ce catalogue ne contient aucun cours : il renvoie vers le travail de professeurs, d&apos;associations,
-          d&apos;universités et de médias publics qui partagent librement leurs ressources. Merci à chacun
-          d&apos;entre eux : {resources.length} ressources de {nbSites} sites sont référencées ici.
-        </p>
-        <p className="table-lede">
-          Les contenus restent la propriété de leurs auteurs : pour toute réutilisation, référez-vous aux
-          conditions de chaque site.
-        </p>
-      </header>
-
-      <nav className="thanks-index card-surface" aria-label="Matières">
-        {matieres.map((m) => (
-          <a key={m} href={`#${encodeURIComponent(m)}`} className="kind-chip">
-            {styleData.icons?.matieres?.[m] ?? "📘"} {m}
-          </a>
-        ))}
+      <nav className="thanks-nav" aria-label="Navigation">
+        <Link href="/" className="switch-link">
+          ← Version guidée
+        </Link>
+        <Link href="/tableau" className="switch-link">
+          📋 Tableau
+        </Link>
       </nav>
 
-      {matieres.map((m) => {
-        const sites = groupSites(
-          resources.filter((r) => r.matiere === m),
-          levelOrder
-        );
-        return (
-          <section key={m} id={encodeURIComponent(m)} className="thanks-section card-surface">
-            <h2>
-              {styleData.icons?.matieres?.[m] ?? "📘"} {m}
-              <span className="group-count">{sites.length}</span>
-            </h2>
-            <ul className="thanks-list">
-              {sites.map((s) => (
-                <li key={`${s.nom}|${s.hote}`}>
-                  <a href={s.lien} target="_blank" rel="noreferrer" className="thanks-name">
-                    {s.nom}
-                  </a>
-                  <span className="thanks-meta">
-                    {s.hote} · {levelsLabel(s.niveaux, levelOrder)} · {s.ressources} ressource{s.ressources > 1 ? "s" : ""}
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </section>
-        );
-      })}
+      <article className="thanks-letter">
+        <div className="thanks-stamp" aria-hidden="true">
+          <strong>{nbSites}</strong>
+          <span>sites</span>
+          <br />
+          <span>merci</span>
+        </div>
+
+        <p className="thanks-place">Ressources pédagogiques, du CP à la fac</p>
+        <h1 className="thanks-title">Lettre de remerciements</h1>
+
+        <p className="thanks-salutation">À toutes celles et ceux qui partagent leurs cours,</p>
+        <p className="thanks-dropcap">
+          Ce catalogue ne contient aucun cours. Il n&apos;existe que grâce à vous : professeurs qui publiez vos
+          fiches le soir, associations, universités, écoles et médias publics qui ouvrez vos ressources à tous. Les{" "}
+          {resources.length} ressources réunies ici, de {nbSites} sites, sont le fruit de votre travail.
+        </p>
+        <p>
+          Grâce à vous, un élève qui bloque sur un chapitre trouve une autre explication, une vidéo, un exercice
+          corrigé, sans payer ni créer de compte. Ce que vous partagez librement aide chaque jour des élèves que vous
+          ne rencontrerez jamais.
+        </p>
+        <p>Pour tout cela, merci.</p>
+        <p className="thanks-signature">
+          Avec toute notre reconnaissance,
+          <span>L&apos;équipe Ressources pédagogiques</span>
+        </p>
+
+        <div className="thanks-ornament" aria-hidden="true">
+          ❦
+        </div>
+
+        <nav className="thanks-toc" aria-label="Matières">
+          {matieres.map((m) => (
+            <a key={m} href={`#${encodeURIComponent(m)}`}>
+              {m}
+            </a>
+          ))}
+        </nav>
+
+        {matieres.map((m) => {
+          const sites = groupSites(
+            resources.filter((r) => r.matiere === m),
+            levelOrder
+          );
+          return (
+            <section key={m} id={encodeURIComponent(m)} className="thanks-section">
+              <h2>
+                {m}
+                <small>
+                  {sites.length} site{sites.length > 1 ? "s" : ""}
+                </small>
+              </h2>
+              <ul className="thanks-list">
+                {sites.map((s) => (
+                  <li key={`${s.nom}|${s.hote}`}>
+                    <span className="thanks-line">
+                      <a href={s.lien} target="_blank" rel="noreferrer" className="thanks-name">
+                        {s.nom}
+                      </a>
+                      <span className="thanks-levels">{levelsLabel(s.niveaux, levelOrder)}</span>
+                    </span>
+                    <span className="thanks-meta">
+                      {s.hote} · {s.ressources} ressource{s.ressources > 1 ? "s" : ""}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          );
+        })}
+
+        <p className="thanks-postscript">
+          P.-S. Les contenus restent la propriété de leurs auteurs : pour toute réutilisation, référez-vous aux
+          conditions de chaque site.
+        </p>
+      </article>
     </main>
   );
 }
