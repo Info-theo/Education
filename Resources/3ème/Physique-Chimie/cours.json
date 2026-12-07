@@ -1,31 +1,11 @@
 [
   {
-    "titre": "Cours de chimie 3ème",
+    "titre": "Cours de physique-chimie 3ème",
     "type": "link",
     "nature": "cours",
     "source": "https://physique-chimie-college.fr/",
     "url": "https://physique-chimie-college.fr/",
-    "titrePage": "Physique Chimie Collège : Cours Gratuits 5e, 4e, 3e & Brevet",
-    "chapitre": [
-      {
-        "titre": "Chimie",
-        "type": "link",
-        "url": "https://physique-chimie-college.fr/cours-3eme-chimie/",
-        "titrePage": "Cours de Chimie 3ème : Atomes, Ions, pH et Réactions (Brevet)"
-      },
-      {
-        "titre": "Electricité",
-        "type": "link",
-        "url": "https://physique-chimie-college.fr/cours-3eme-electricite/",
-        "titrePage": "Cours d'Électricité 3ème : Puissance, Énergie et Alternateur"
-      },
-      {
-        "titre": "Mécanique",
-        "type": "link",
-        "url": "https://physique-chimie-college.fr/cours-3eme-mecanique/",
-        "titrePage": "Cours de Mécanique 3ème : Forces, Poids, Masse et Énergie"
-      }
-    ]
+    "titrePage": "Physique Chimie Collège : Cours Gratuits 5e, 4e, 3e & Brevet"
   },
   {
     "titre": "Physique Chimie 3ème",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T13:11:20.776Z",
+  "generatedAt": "2026-12-07T13:20:07.645Z",
   "ordreNiveaux": [
     "CP",
     "CE1",
@@ -766,56 +766,6 @@
       "source": "automaths.com",
       "url": "https://www.automaths.com/index.php?rub=12",
       "titrePage": "Cours et activité au format PDF",
-      "sousRessources": [
-        {
-          "titre": "Factorisations - Développements",
-          "url": "https://www.automaths.com/3/cours/3_C1_C.pdf"
-        },
-        {
-          "titre": "Equations",
-          "url": "https://www.automaths.com/3/cours/3_Equations_C.pdf"
-        },
-        {
-          "titre": "Inéquations",
-          "url": "https://www.automaths.com/3/cours/3_Inequations_C.pdf"
-        },
-        {
-          "titre": "Système",
-          "url": "https://www.automaths.com/3/cours/3_C4_C.pdf"
-        },
-        {
-          "titre": "Racines carrés",
-          "url": "https://www.automaths.com/3/cours/3_Racines_C.pdf"
-        },
-        {
-          "titre": "Arithmétique",
-          "url": "https://www.automaths.com/3/cours/3_Arithmetique_C.pdf"
-        },
-        {
-          "titre": "Statistiques",
-          "url": "https://www.automaths.com/3/cours/3_Statistiques_C.pdf"
-        },
-        {
-          "titre": "Géométrie dans l'espace",
-          "url": "https://www.automaths.com/3/cours/3_Espace_C.pdf"
-        },
-        {
-          "titre": "Trigonométrie",
-          "url": "https://www.automaths.com/3/cours/3_Trigonometrie_C.pdf"
-        },
-        {
-          "titre": "Théorème de Thalès",
-          "url": "https://www.automaths.com/3/cours/3_Thales_C.pdf"
-        },
-        {
-          "titre": "Angles inscrits et angles au centre",
-          "url": "https://www.automaths.com/3/cours/3_Angles_C.pdf"
-        },
-        {
-          "titre": "Polygones réguliers",
-          "url": "https://www.automaths.com/3/cours/3_Polygones_C.pdf"
-        }
-      ],
       "sourceFile": "3ème/Mathématiques/cours.json",
       "courseLabel": "cours.json"
     },
@@ -829,23 +779,6 @@
       "source": "automaths.com",
       "url": "https://www.automaths.com/index.php?rub=13",
       "titrePage": "Automaths : mathématiques pour le collège",
-      "sousRessources": [
-        {
-          "titre": "PGCD : les algorithmes de calcul",
-          "url": "https://www.automaths.com/index.php?rub=331",
-          "titrePage": "Automaths : mathématiques pour le collège"
-        },
-        {
-          "titre": "PGCD : calcul mental ou à la calculatrice",
-          "url": "https://www.automaths.com/index.php?rub=333",
-          "titrePage": "Automaths : mathématiques pour le collège"
-        },
-        {
-          "titre": "Systèmes d'équations",
-          "url": "https://www.automaths.com/index.php?rub=332",
-          "titrePage": "Automaths : mathématiques pour le collège"
-        }
-      ],
       "sourceFile": "3ème/Mathématiques/cours.json",
       "courseLabel": "cours.json"
     },
@@ -853,29 +786,12 @@
       "niveau": "3ème",
       "matiere": "Physique-Chimie",
       "chapitre": "",
-      "titre": "Cours de chimie 3ème",
+      "titre": "Cours de physique-chimie 3ème",
       "type": "link",
       "nature": "cours",
       "source": "https://physique-chimie-college.fr/",
       "url": "https://physique-chimie-college.fr/",
       "titrePage": "Physique Chimie Collège : Cours Gratuits 5e, 4e, 3e & Brevet",
-      "sousRessources": [
-        {
-          "titre": "Chimie",
-          "url": "https://physique-chimie-college.fr/cours-3eme-chimie/",
-          "titrePage": "Cours de Chimie 3ème : Atomes, Ions, pH et Réactions (Brevet)"
-        },
-        {
-          "titre": "Electricité",
-          "url": "https://physique-chimie-college.fr/cours-3eme-electricite/",
-          "titrePage": "Cours d'Électricité 3ème : Puissance, Énergie et Alternateur"
-        },
-        {
-          "titre": "Mécanique",
-          "url": "https://physique-chimie-college.fr/cours-3eme-mecanique/",
-          "titrePage": "Cours de Mécanique 3ème : Forces, Poids, Masse et Énergie"
-        }
-      ],
       "sourceFile": "3ème/Physique-Chimie/cours.json",
       "courseLabel": "cours.json"
     },
@@ -954,23 +870,6 @@
       "source": "Cours de SVT 3eme Collège Francois d'Assise",
       "url": "https://svt.francois-d-assise.fr/troisieme.html",
       "titrePage": "Cours et activités de SVT niveau 3ème",
-      "sousRessources": [
-        {
-          "titre": "PARTIE A – CORPS HUMAIN ET SANTE",
-          "url": "https://svt.francois-d-assise.fr/troisiemepartiea.html",
-          "titrePage": "SVT niveau 3ème partie A"
-        },
-        {
-          "titre": "PARTIE B – PLANETE TERRE, ENVIRONNEMENT ET ACTION HUMAINE",
-          "url": "https://svt.francois-d-assise.fr/troisiemepartieb.html",
-          "titrePage": "SVT niveau 3ème partie B"
-        },
-        {
-          "titre": "PARTIE C – LE VIVANT ET SON EVOLUTION",
-          "url": "https://svt.francois-d-assise.fr/troisiemepartiec.html",
-          "titrePage": "SVT niveau 3ème partie C"
-        }
-      ],
       "sourceFile": "3ème/SVT/cours.json",
       "courseLabel": "cours.json"
     },
@@ -1387,48 +1286,6 @@
       "source": "automaths.com",
       "url": "https://www.automaths.com/index.php?rub=12",
       "titrePage": "Cours et activité au format PDF",
-      "sousRessources": [
-        {
-          "titre": "Qu'est ce qu'une conjecture ?",
-          "url": "https://www.automaths.com/4/cours/4_Conjectures_C.pdf"
-        },
-        {
-          "titre": "Qu'est ce qu'un contre-exemple ?",
-          "url": "https://www.automaths.com/4/cours/4_Contrexemples_C.pdf"
-        },
-        {
-          "titre": "La mise en équation d'un problème",
-          "url": "https://www.automaths.com/4/cours/4_Equations_C.pdf"
-        },
-        {
-          "titre": "Opérations sur les nombres relatifs",
-          "url": "https://www.automaths.com/4/cours/Nombres%20relatifs/Cours%20-%20Nombres%20relatifs.pdf"
-        },
-        {
-          "titre": "Calcul fractionnaire",
-          "url": "https://www.automaths.com/4/cours/4_Fractions_Additions%20et%20soustractions%20de%20fractions.pdf"
-        },
-        {
-          "titre": "Puissances",
-          "url": "https://www.automaths.com/4/cours/Puissances/Activit%C3%A9%20-%20%20Ordre%20de%20grandeur.pdf"
-        },
-        {
-          "titre": "Théorème de Pythagore",
-          "url": "https://www.automaths.com/4/cours/Th%C3%A9or%C3%A8me%20de%20Pythagore/A1%20-%20Decouverte%20du%20th%C3%A9or%C3%A8me%20de%20Pythagore.pdf"
-        },
-        {
-          "titre": "Théorème de la Droite des Milieux",
-          "url": "https://www.automaths.com/4/cours/4_DroiteMilieux_D%C3%A9monstration%20du%20Th%C3%A9or%C3%A8me%20de%20la%20Droite%20des%20Milieux.pdf"
-        },
-        {
-          "titre": "Droites remarquables d'un triangle",
-          "url": "https://www.automaths.com/4/cours/Droites%20remarquables%20dans%20un%20triangle/C%20-%20M%C3%A9dinanes%20dans%20un%20triangle.pdf"
-        },
-        {
-          "titre": "Théorème de Thales",
-          "url": "https://www.automaths.com/4/cours/4_thales.pdf"
-        }
-      ],
       "sourceFile": "4ème/Mathématiques/cours.json",
       "courseLabel": "cours.json"
     },
@@ -1442,48 +1299,6 @@
       "source": "automaths.com",
       "url": "https://www.automaths.com/index.php?rub=13",
       "titrePage": "Automaths : mathématiques pour le collège",
-      "sousRessources": [
-        {
-          "titre": "Nombres relatifs",
-          "url": "https://www.automaths.com/index.php?rub=431",
-          "titrePage": "Automaths : mathématiques pour le collège"
-        },
-        {
-          "titre": "Calculs algébrique",
-          "url": "https://www.automaths.com/index.php?rub=434",
-          "titrePage": "Automaths : mathématiques pour le collège"
-        },
-        {
-          "titre": "Statistiques",
-          "url": "https://www.automaths.com/indexexo.php?rub=436",
-          "titrePage": "Automaths : mathématiques pour le collège"
-        },
-        {
-          "titre": "Théorème de Pythagore",
-          "url": "https://www.automaths.com/indexe.php?rub=437",
-          "titrePage": "Automaths : mathématiques pour le collège"
-        },
-        {
-          "titre": "Théorème de la droite des milieux",
-          "url": "https://www.automaths.com/index.php?rub=438",
-          "titrePage": "Automaths : mathématiques pour le collège"
-        },
-        {
-          "titre": "Cosinus d'un angle aigu",
-          "url": "https://www.automaths.com/index.php?rub=439",
-          "titrePage": "Automaths : mathématiques pour le collège"
-        },
-        {
-          "titre": "Théorème de Thalès",
-          "url": "https://www.automaths.com/index.php?rub=4310",
-          "titrePage": "Automaths : mathématiques pour le collège"
-        },
-        {
-          "titre": "Translation",
-          "url": "https://www.automaths.com/index.php?rub=4312",
-          "titrePage": "Automaths : mathématiques pour le collège"
-        }
-      ],
       "sourceFile": "4ème/Mathématiques/cours.json",
       "courseLabel": "cours.json"
     },
@@ -1491,29 +1306,12 @@
       "niveau": "4ème",
       "matiere": "Physique-Chimie",
       "chapitre": "",
-      "titre": "Cours de chimie 4ème",
+      "titre": "Cours de physique-chimie 4ème",
       "type": "link",
       "nature": "cours",
       "source": "https://physique-chimie-college.fr/",
       "url": "https://physique-chimie-college.fr/",
       "titrePage": "Physique Chimie Collège : Cours Gratuits 5e, 4e, 3e & Brevet",
-      "sousRessources": [
-        {
-          "titre": "Chimie",
-          "url": "https://physique-chimie-college.fr/cours-4eme-chimie/",
-          "titrePage": "Cours de Chimie 4ème : L'Air, Molécules, Atomes et Combustions"
-        },
-        {
-          "titre": "Electricité",
-          "url": "https://physique-chimie-college.fr/cours-4eme-electricite/",
-          "titrePage": "Cours d'Électricité 4ème : Tension, Intensité et Loi d'Ohm"
-        },
-        {
-          "titre": "Lumière",
-          "url": "https://physique-chimie-college.fr/cours-4eme-lumiere/",
-          "titrePage": "Cours de Lumière 4ème : Couleurs, Lentilles et Vitesse"
-        }
-      ],
       "sourceFile": "4ème/Physique-Chimie/cours.json",
       "courseLabel": "cours.json"
     },
@@ -1592,23 +1390,6 @@
       "source": "Cours de SVT 4eme Collège Francois d'Assise",
       "url": "https://svt.francois-d-assise.fr/quatrieme.html",
       "titrePage": "Cours et activités de SVT niveau 4ème",
-      "sousRessources": [
-        {
-          "titre": "PARTIE A – PLANETE TERRE, ENVIRONNEMENT ET ACTION HUMAINE",
-          "url": "https://svt.francois-d-assise.fr/quatriemepartiea.html",
-          "titrePage": "SVT niveau 4ème partie A"
-        },
-        {
-          "titre": "PARTIE B – LE VIVANT ET SON EVOLUTION",
-          "url": "https://svt.francois-d-assise.fr/quatriemepartieb.html",
-          "titrePage": "SVT niveau 4ème partie B"
-        },
-        {
-          "titre": "PARTIE C – LE CORPS HUMAIN ET SANTE",
-          "url": "https://svt.francois-d-assise.fr/quatriemepartiec.html",
-          "titrePage": "SVT niveau 4ème partie C"
-        }
-      ],
       "sourceFile": "4ème/SVT/cours.json",
       "courseLabel": "cours.json"
     },
@@ -2025,60 +1806,6 @@
       "source": "automaths.com",
       "url": "https://www.automaths.com/index.php?rub=12",
       "titrePage": "Cours et activité au format PDF",
-      "sousRessources": [
-        {
-          "titre": "Expressions numériques",
-          "url": "https://www.automaths.com/5/cours/5_C1_C.pdf"
-        },
-        {
-          "titre": "Fractions : comparaisons",
-          "url": "https://www.automaths.com/5/cours/5_C2_C.pdf"
-        },
-        {
-          "titre": "Fractions : opérations",
-          "url": "https://www.automaths.com/5/cours/5_C3_C.pdf"
-        },
-        {
-          "titre": "Comparaisons de nombres relatifs",
-          "url": "https://www.automaths.com/5/cours/5_C4_C.pdf"
-        },
-        {
-          "titre": "Opérations avec les nombres relatifs",
-          "url": "https://www.automaths.com/5/cours/5_C5_C.pdf"
-        },
-        {
-          "titre": "Proportionnalité",
-          "url": "https://www.automaths.com/5/cours/5_C6_C.pdf"
-        },
-        {
-          "titre": "Symétrie centrale et axiale",
-          "url": "https://www.automaths.com/5/cours/5_C8_C.pdf"
-        },
-        {
-          "titre": "Angles",
-          "url": "https://www.automaths.com/5/cours/5_C9_C.pdf"
-        },
-        {
-          "titre": "Parallélogrammes",
-          "url": "https://www.automaths.com/5/cours/5_C10_C.pdf"
-        },
-        {
-          "titre": "Triangles",
-          "url": "https://www.automaths.com/5/cours/5_C11_C.pdf"
-        },
-        {
-          "titre": "Cercles et disques",
-          "url": "https://www.automaths.com/5/cours/5_C12_C.pdf"
-        },
-        {
-          "titre": "Prismes et cylindre",
-          "url": "https://www.automaths.com/5/cours/5_C13_C.pdf"
-        },
-        {
-          "titre": "Repère",
-          "url": "https://www.automaths.com/5/cours/5_C14_C.pdf"
-        }
-      ],
       "sourceFile": "5ème/Mathématiques/cours.json",
       "courseLabel": "cours.json"
     },
@@ -2092,53 +1819,6 @@
       "source": "automaths.com",
       "url": "https://www.automaths.com/index.php?rub=13",
       "titrePage": "Automaths : mathématiques pour le collège",
-      "sousRessources": [
-        {
-          "titre": "Priorités opératoires",
-          "url": "https://www.automaths.com/indexexo.php?rub=531",
-          "titrePage": "Automaths : mathématiques pour le collège"
-        },
-        {
-          "titre": "Distributivité",
-          "url": "https://www.automaths.com/indexexo.php?rub=532",
-          "titrePage": "Automaths : mathématiques pour le collège"
-        },
-        {
-          "titre": "Nombres relatifs : comparaisons",
-          "url": "https://www.automaths.com/indexexo.php?rub=533",
-          "titrePage": "Automaths : mathématiques pour le collège"
-        },
-        {
-          "titre": "Nombre relatifs : opérations",
-          "url": "https://www.automaths.com/indexexo.php?rub=534",
-          "titrePage": "Automaths : mathématiques pour le collège"
-        },
-        {
-          "titre": "Divisibilité",
-          "url": "https://www.automaths.com/indexexo.php?rub=535",
-          "titrePage": "Automaths : mathématiques pour le collège"
-        },
-        {
-          "titre": "Pourcentages",
-          "url": "https://www.automaths.com/indexexo.php?rub=536",
-          "titrePage": "Automaths : mathématiques pour le collège"
-        },
-        {
-          "titre": "Cercles et disques",
-          "url": "https://www.automaths.com/indexexo.php?rub=537",
-          "titrePage": "Automaths : mathématiques pour le collège"
-        },
-        {
-          "titre": "Cylindres",
-          "url": "https://www.automaths.com/indexexo.php?rub=538",
-          "titrePage": "Automaths : mathématiques pour le collège"
-        },
-        {
-          "titre": "Parallélogrammes",
-          "url": "https://www.automaths.com/indexexo.php?rub=539",
-          "titrePage": "Automaths : mathématiques pour le collège"
-        }
-      ],
       "sourceFile": "5ème/Mathématiques/cours.json",
       "courseLabel": "cours.json"
     },
@@ -2146,29 +1826,12 @@
       "niveau": "5ème",
       "matiere": "Physique-Chimie",
       "chapitre": "",
-      "titre": "Cours de chimie 5ème",
+      "titre": "Cours de physique-chimie 5ème",
       "type": "link",
       "nature": "cours",
       "source": "https://physique-chimie-college.fr/",
       "url": "https://physique-chimie-college.fr/",
       "titrePage": "Physique Chimie Collège : Cours Gratuits 5e, 4e, 3e & Brevet",
-      "sousRessources": [
-        {
-          "titre": "Chimie",
-          "url": "https://physique-chimie-college.fr/cours-5eme-chimie/",
-          "titrePage": "Cours de Chimie 5ème : L'Eau, Mélanges et Changements d'État"
-        },
-        {
-          "titre": "Electricité",
-          "url": "https://physique-chimie-college.fr/cours-5eme-electricite/",
-          "titrePage": "Cours d'Électricité 5ème : Circuits, Dipôles et Schématisation"
-        },
-        {
-          "titre": "Lumière",
-          "url": "https://physique-chimie-college.fr/cours-5eme-lumiere/",
-          "titrePage": "Cours de Lumière 5ème : Sources, Propagation et Ombres"
-        }
-      ],
       "sourceFile": "5ème/Physique-Chimie/cours.json",
       "courseLabel": "cours.json"
     },
@@ -2234,23 +1897,6 @@
       "source": "Cours de SVT 5eme Collège Francois d'Assise",
       "url": "https://svt.francois-d-assise.fr/cinquieme.html",
       "titrePage": "Cours et activités de SVT niveau 5ème",
-      "sousRessources": [
-        {
-          "titre": "PARTIE A – PLANETE TERRE, ENVIRONNEMENT ET ACTION HUMAINE",
-          "url": "https://svt.francois-d-assise.fr/cinquiemepartiea.html",
-          "titrePage": "SVT niveau 5ème partie A"
-        },
-        {
-          "titre": "PARTIE B – LE CORPS HUMAIN ET SANTE",
-          "url": "https://svt.francois-d-assise.fr/cinquiemepartieb.html",
-          "titrePage": "SVT niveau 5ème partie B"
-        },
-        {
-          "titre": "PARTIE C – LE VIVANT ET SON EVOLUTION",
-          "url": "https://svt.francois-d-assise.fr/cinquiemepartiec.html",
-          "titrePage": "SVT niveau 5ème partie C"
-        }
-      ],
       "sourceFile": "5ème/SVT/cours.json",
       "courseLabel": "cours.json"
     },
@@ -2680,18 +2326,6 @@
       "source": "Cours de SVT 6eme Collège Francois d'Assise",
       "url": "https://svt.francois-d-assise.fr/3.html",
       "titrePage": "Cours et activités de SVT niveau 6ème",
-      "sousRessources": [
-        {
-          "titre": "PARTIE B – LA TERRE, UNE PLANETE VIVANTE",
-          "url": "https://svt.francois-d-assise.fr/7.html",
-          "titrePage": "SVT niveau 6ème partie A"
-        },
-        {
-          "titre": "PARTIE A – LE VIVANT ET SA DIVERSITE",
-          "url": "https://svt.francois-d-assise.fr/6.html",
-          "titrePage": "SVT niveau 6ème partie A"
-        }
-      ],
       "sourceFile": "6ème/SVT/cours.json",
       "courseLabel": "cours.json"
     },
@@ -4161,28 +3795,6 @@
       "source": "Yann Bouvier (professeur d'histoire-géographie)",
       "url": "https://yann-bouvier.jimdofree.com/premieres/histoire-stmg/",
       "titrePage": "COURS D'HISTOIRE - 1re STMG - Cours d'Histoire Géographie et HGGSP en lycée",
-      "sousRessources": [
-        {
-          "titre": "Thème 1 : la Révolution française et l'Europe (1789-1815)",
-          "url": "https://yann-bouvier.jimdofree.com/premieres/histoire-stmg/theme-1-la-revolution-francaise/",
-          "titrePage": "Thème 1 - La Révolution française et l'Europe (1789-1815) - Cours d'Histoire Géographie et HGGSP en lycée"
-        },
-        {
-          "titre": "Thème 2 : la France de 1848 à 1870",
-          "url": "https://yann-bouvier.jimdofree.com/premieres/histoire-stmg/theme-2-la-france-1848-1870/",
-          "titrePage": "Thème 2 - La France (1848 à 1870) - Cours d'Histoire Géographie et HGGSP en lycée"
-        },
-        {
-          "titre": "Thème 3 : la IIIe République, un régime, un empire colonial",
-          "url": "https://yann-bouvier.jimdofree.com/premieres/histoire-stmg/theme-3-la-iiie-republique/",
-          "titrePage": "thème 3 - La IIIe République : un régime, un empire colonial - Cours d'Histoire Géographie et HGGSP en lycée"
-        },
-        {
-          "titre": "Thème 4 : la Première Guerre mondiale (1914-1918)",
-          "url": "https://yann-bouvier.jimdofree.com/premieres/histoire-stmg/theme-4-la-premiere-guerre-mondiale/",
-          "titrePage": "Thème IV - La Première Guerre mondiale (1914-1918) - Cours d'Histoire Géographie et HGGSP en lycée"
-        }
-      ],
       "sourceFile": "Première/Histoire-Géographie/cours.json",
       "courseLabel": "cours.json"
     },
@@ -4196,28 +3808,6 @@
       "source": "Yann Bouvier (professeur d'histoire-géographie)",
       "url": "https://yann-bouvier.jimdofree.com/premieres/geographie-stmg/",
       "titrePage": "COURS DE GÉOGRAPHIE - 1re STMG - Cours d'Histoire Géographie et HGGSP en lycée",
-      "sousRessources": [
-        {
-          "titre": "Thème 1 : urbanisation et métropolisation dans le monde",
-          "url": "https://yann-bouvier.jimdofree.com/premieres/geographie-stmg/theme-1-urbanisation-et-metropolisation/",
-          "titrePage": "Thème 1 - Urbanisation et métropolisation dans le monde - Cours d'Histoire Géographie et HGGSP en lycée"
-        },
-        {
-          "titre": "Thème 2 : acteurs et espaces de production",
-          "url": "https://yann-bouvier.jimdofree.com/premieres/geographie-stmg/theme-2-acteurs-et-espaces-de-production/",
-          "titrePage": "Thème II - Acteurs et espaces de production - Cours d'Histoire Géographie et HGGSP en lycée"
-        },
-        {
-          "titre": "Thème 3 : les espaces ruraux dans le monde",
-          "url": "https://yann-bouvier.jimdofree.com/premieres/geographie-stmg/theme-3-espaces-ruraux/",
-          "titrePage": "Thème III - Les espaces ruraux dans le monde - Cours d'Histoire Géographie et HGGSP en lycée"
-        },
-        {
-          "titre": "Thème 4 : le territoire chinois et ses recompositions",
-          "url": "https://yann-bouvier.jimdofree.com/premieres/geographie-stmg/theme-4-territoire-chinois/",
-          "titrePage": "Thème IV - Le territoire chinois et ses recompositions - Cours d'Histoire Géographie et HGGSP en lycée"
-        }
-      ],
       "sourceFile": "Première/Histoire-Géographie/cours.json",
       "courseLabel": "cours.json"
     },
@@ -4438,33 +4028,19 @@
       "source": "automaths.com",
       "url": "https://www.automaths.com/index.php?rub=13",
       "titrePage": "Automaths : mathématiques pour le collège",
-      "sousRessources": [
-        {
-          "titre": "Second degré",
-          "url": "https://www.automaths.com/1/Second%20Degr%C3%A9/2021%202022%20Test%201%20Second%20degr%C3%A9.pdf"
-        },
-        {
-          "titre": "Suites numériques",
-          "url": "https://www.automaths.com/1/Suites%20num%C3%A9riques/2020%202021%20Test%201%20-%20Suites%20num%C3%A9riques.pdf"
-        },
-        {
-          "titre": "Dérivation (Partie 1)",
-          "url": "https://www.automaths.com/1/D%C3%A9rivation%20%28Partie%201%29/2019%202020%20Test%20-%20Calculs%20de%20D%C3%A9riv%C3%A9es.pdf"
-        },
-        {
-          "titre": "Dérivation (Partie 2)",
-          "url": "https://www.automaths.com/1/D%C3%A9rivation%20%28Partie%202%29/2021%202022%20Test%201%20Etudes%20de%20variations.pdf"
-        },
-        {
-          "titre": "Produit scalaire",
-          "url": "https://www.automaths.com/1/Produit%20Scalaire/2020%202021%20Test%20-%20Produit%20scalaire.pdf"
-        },
-        {
-          "titre": "Primitives",
-          "url": "https://www.automaths.com/index.php?rub=1111",
-          "titrePage": "Automaths : mathématiques pour le collège"
-        }
-      ],
+      "sourceFile": "Première/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Première",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Cours et exercices de maths 1re technologique - Yvan Monka",
+      "type": "link",
+      "nature": "cours",
+      "source": "Maths et Tiques (Yvan Monka)",
+      "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere-tech",
+      "titrePage": "1ère Techno",
       "sourceFile": "Première/Mathématiques/cours.json",
       "courseLabel": "cours.json"
     },
@@ -4764,23 +4340,6 @@
       "source": "Yann Bouvier (professeur d'histoire-géographie)",
       "url": "https://yann-bouvier.jimdofree.com/2nde/emc/",
       "titrePage": "COURS D'E.M.C. - 2nde (prog. 2024) - Cours d'Histoire Géographie et HGGSP en lycée",
-      "sousRessources": [
-        {
-          "titre": "Thème 1 : l'État de droit",
-          "url": "https://yann-bouvier.jimdofree.com/2nde/emc/theme-i-l-%C3%A9tat-de-droit/",
-          "titrePage": "Thème I - L'État de droit - Cours d'Histoire Géographie et HGGSP en lycée"
-        },
-        {
-          "titre": "Thème 2 : droits et responsabilité, la protection de l'environnement",
-          "url": "https://yann-bouvier.jimdofree.com/2nde/emc/theme-ii-droits-et-responsabilit%C3%A9/",
-          "titrePage": "Thème II - Droits et responsabilitÉ : la protection de l'environnement - Cours d'Histoire Géographie et HGGSP en lycée"
-        },
-        {
-          "titre": "Thème 3 : l'information",
-          "url": "https://yann-bouvier.jimdofree.com/2nde/emc/theme-iii-l-information/",
-          "titrePage": "THEME III - L'information (vecteurs, nécessité, enjeux) - Cours d'Histoire Géographie et HGGSP en lycée"
-        }
-      ],
       "sourceFile": "Seconde/EMC/cours.json",
       "courseLabel": "cours.json"
     },
@@ -4989,13 +4548,6 @@
       "source": "histoiregeographie.net",
       "url": "https://www.histoiregeographie.net/2de/géographie",
       "titrePage": "Histoire – Géographie - Géographie 🌍",
-      "sousRessources": [
-        {
-          "titre": "Méthodologie",
-          "url": "https://www.histoiregeographie.net/2de/g%C3%A9ographie/m%C3%A9thodologie",
-          "titrePage": "Histoire – Géographie - Méthodologie 📝"
-        }
-      ],
       "sourceFile": "Seconde/Histoire-Géographie/cours.json",
       "courseLabel": "cours.json"
     },
@@ -5087,33 +4639,6 @@
       "source": "Yann Bouvier (professeur d'histoire-géographie)",
       "url": "https://yann-bouvier.jimdofree.com/2nde/histoire/",
       "titrePage": "COURS D'HISTOIRE - SECONDE - Cours d'Histoire Géographie et HGGSP en lycée",
-      "sousRessources": [
-        {
-          "titre": "Introduction : la périodisation",
-          "url": "https://yann-bouvier.jimdofree.com/2nde/histoire/intro-la-periodisation/",
-          "titrePage": "THÈME INTRODUCTIF - LA PÉRIODISATION - Cours d'Histoire Géographie et HGGSP en lycée"
-        },
-        {
-          "titre": "Thème 1 : le monde méditerranéen, empreintes antiques et médiévales",
-          "url": "https://yann-bouvier.jimdofree.com/2nde/histoire/theme-i-monde-mediterraneen/",
-          "titrePage": "THÈME I - LE MONDE MÉDITERRANÉEN : EMPREINTES ANTIQUES ET MÉDIÉVALES - Cours d'Histoire Géographie et HGGSP en lycée"
-        },
-        {
-          "titre": "Thème 2 : le temps des mutations (XVe-XVIe siècles)",
-          "url": "https://yann-bouvier.jimdofree.com/2nde/histoire/theme-ii-xve-xvie-siecle/",
-          "titrePage": "Thème II - le temps des mutations (XV°-XVI° siècles) - Cours d'Histoire Géographie et HGGSP en lycée"
-        },
-        {
-          "titre": "Thème 3 : l'État à l'époque moderne (France, Angleterre)",
-          "url": "https://yann-bouvier.jimdofree.com/2nde/histoire/theme-iii-l-etat-a-l-epoque-moderne/",
-          "titrePage": "Thème III - L'Etat à l'époque moderne (France, Angleterre) - Cours d'Histoire Géographie et HGGSP en lycée"
-        },
-        {
-          "titre": "Thème 4 : dynamiques et ruptures (XVIIe-XVIIIe siècles)",
-          "url": "https://yann-bouvier.jimdofree.com/2nde/histoire/theme-iv-xviie-et-xviiie-siecles/",
-          "titrePage": "Thème IV - Le temps des dynamiques et des ruptures (XVII° - XVIII° siècles) - Cours d'Histoire Géographie et HGGSP en lycée"
-        }
-      ],
       "sourceFile": "Seconde/Histoire-Géographie/cours.json",
       "courseLabel": "cours.json"
     },
@@ -5127,28 +4652,6 @@
       "source": "Yann Bouvier (professeur d'histoire-géographie)",
       "url": "https://yann-bouvier.jimdofree.com/2nde/geographie/",
       "titrePage": "COURS DE GÉOGRAPHIE - SECONDE - Cours d'Histoire Géographie et HGGSP en lycée",
-      "sousRessources": [
-        {
-          "titre": "Thème 1 : sociétés et environnements, des équilibres fragiles",
-          "url": "https://yann-bouvier.jimdofree.com/2nde/geographie/theme-i-societes-et-environnements/",
-          "titrePage": "THÈME 1 - SOCIÉTÉS ET ENVIRONNEMENTS : DES ÉQUILIBRES FRAGILES - Cours d'Histoire Géographie et HGGSP en lycée"
-        },
-        {
-          "titre": "Thème 2 : territoires, populations et développement",
-          "url": "https://yann-bouvier.jimdofree.com/2nde/geographie/theme-ii-territoires-populations-developpement/",
-          "titrePage": "THÈME 2 - Territoires, populations et développement : quels défis ? - Cours d'Histoire Géographie et HGGSP en lycée"
-        },
-        {
-          "titre": "Thème 3 : des mobilités généralisées",
-          "url": "https://yann-bouvier.jimdofree.com/2nde/geographie/theme-iii-mobilites/",
-          "titrePage": "thème III - Des mobilités généralisées - Cours d'Histoire Géographie et HGGSP en lycée"
-        },
-        {
-          "titre": "Thème 4 : l'Afrique australe, un espace en mutation",
-          "url": "https://yann-bouvier.jimdofree.com/2nde/geographie/theme-iv-afrique-australe/",
-          "titrePage": "Thème IV - L'Afrique australe : un espace en profonde mutation - Cours d'Histoire Géographie et HGGSP en lycée"
-        }
-      ],
       "sourceFile": "Seconde/Histoire-Géographie/cours.json",
       "courseLabel": "cours.json"
     },
@@ -5785,28 +5288,6 @@
       "source": "Yann Bouvier (professeur d'histoire-géographie)",
       "url": "https://yann-bouvier.jimdofree.com/hggsp/terminales-eds/",
       "titrePage": "Cours de Terminale HGGSP - Cours d'Histoire Géographie et HGGSP en lycée",
-      "sousRessources": [
-        {
-          "titre": "Thème 2 : faire la guerre, faire la paix",
-          "url": "https://yann-bouvier.jimdofree.com/hggsp/terminales-eds/theme-2-guerres-et-paix/",
-          "titrePage": "THÈME II - Faire la guerre, faire la paix : formes de conflits et modes de résolution - Cours d'Histoire Géographie et HGGSP en lycée"
-        },
-        {
-          "titre": "Thème 4 : le patrimoine, enjeux géopolitiques",
-          "url": "https://yann-bouvier.jimdofree.com/hggsp/terminales-eds/theme-4-le-patrimoine/",
-          "titrePage": "THÈME IV - IDENTIFIER, PROTÉGER ET VALORISER LE PATRIMOINE : ENJEUX GÉOPOLITIQUES - Cours d'Histoire Géographie et HGGSP en lycée"
-        },
-        {
-          "titre": "Thème 5 : l'environnement, entre exploitation et protection",
-          "url": "https://yann-bouvier.jimdofree.com/hggsp/terminales-eds/theme-5-environnement/",
-          "titrePage": "THÈME V - L’ENVIRONNEMENT, ENTRE EXPLOITATION ET PROTECTION - Cours d'Histoire Géographie et HGGSP en lycée"
-        },
-        {
-          "titre": "Thème 6 : l'enjeu de la connaissance",
-          "url": "https://yann-bouvier.jimdofree.com/hggsp/terminales-eds/theme-6-la-connaissance/",
-          "titrePage": "THÈME VI - L'ENJEU DE LA CONNAISSANCE - Cours d'Histoire Géographie et HGGSP en lycée"
-        }
-      ],
       "sourceFile": "Terminale/Histoire-Géographie/cours.json",
       "courseLabel": "cours.json"
     },
@@ -6053,6 +5534,19 @@
       "source": "Automaths (Les maths au quotidien)",
       "url": "https://maths-au-quotidien.fr/automaths/#/notions/term_pro",
       "titrePage": "Automaths",
+      "sourceFile": "Terminale/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Terminale",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Cours et exercices de maths Terminale technologique - Yvan Monka",
+      "type": "link",
+      "nature": "cours",
+      "source": "Maths et Tiques (Yvan Monka)",
+      "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminalet",
+      "titrePage": "Tale Techno",
       "sourceFile": "Terminale/Mathématiques/cours.json",
       "courseLabel": "cours.json"
     },

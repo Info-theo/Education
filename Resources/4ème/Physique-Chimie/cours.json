@@ -1,31 +1,11 @@
 [
   {
-    "titre": "Cours de chimie 4ème",
+    "titre": "Cours de physique-chimie 4ème",
     "type": "link",
     "nature": "cours",
     "source": "https://physique-chimie-college.fr/",
     "url": "https://physique-chimie-college.fr/",
-    "titrePage": "Physique Chimie Collège : Cours Gratuits 5e, 4e, 3e & Brevet",
-    "chapitre": [
-      {
-        "titre": "Chimie",
-        "type": "link",
-        "url": "https://physique-chimie-college.fr/cours-4eme-chimie/",
-        "titrePage": "Cours de Chimie 4ème : L'Air, Molécules, Atomes et Combustions"
-      },
-      {
-        "titre": "Electricité",
-        "type": "link",
-        "url": "https://physique-chimie-college.fr/cours-4eme-electricite/",
-        "titrePage": "Cours d'Électricité 4ème : Tension, Intensité et Loi d'Ohm"
-      },
-      {
-        "titre": "Lumière",
-        "type": "link",
-        "url": "https://physique-chimie-college.fr/cours-4eme-lumiere/",
-        "titrePage": "Cours de Lumière 4ème : Couleurs, Lentilles et Vitesse"
-      }
-    ]
+    "titrePage": "Physique Chimie Collège : Cours Gratuits 5e, 4e, 3e & Brevet"
   },
   {
     "titre": "Physique Chimie 4ème",

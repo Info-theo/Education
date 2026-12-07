@@ -13,27 +13,7 @@
     "nature": "cours",
     "source": "Cours de SVT 3eme Collège Francois d'Assise",
     "url": "https://svt.francois-d-assise.fr/troisieme.html",
-    "titrePage": "Cours et activités de SVT niveau 3ème",
-    "chapitre": [
-      {
-        "titre": "PARTIE A – CORPS HUMAIN ET SANTE",
-        "type": "link",
-        "url": "https://svt.francois-d-assise.fr/troisiemepartiea.html",
-        "titrePage": "SVT niveau 3ème partie A"
-      },
-      {
-        "titre": "PARTIE B – PLANETE TERRE, ENVIRONNEMENT ET ACTION HUMAINE",
-        "type": "link",
-        "url": "https://svt.francois-d-assise.fr/troisiemepartieb.html",
-        "titrePage": "SVT niveau 3ème partie B"
-      },
-      {
-        "titre": "PARTIE C – LE VIVANT ET SON EVOLUTION",
-        "type": "link",
-        "url": "https://svt.francois-d-assise.fr/troisiemepartiec.html",
-        "titrePage": "SVT niveau 3ème partie C"
-      }
-    ]
+    "titrePage": "Cours et activités de SVT niveau 3ème"
   },
   {
     "titre": "SVT en 3ème : vidéos et révisions",

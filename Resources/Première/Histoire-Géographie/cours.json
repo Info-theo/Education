@@ -77,33 +77,7 @@
     "nature": "cours",
     "source": "Yann Bouvier (professeur d'histoire-géographie)",
     "url": "https://yann-bouvier.jimdofree.com/premieres/histoire-stmg/",
-    "titrePage": "COURS D'HISTOIRE - 1re STMG - Cours d'Histoire Géographie et HGGSP en lycée",
-    "chapitre": [
-      {
-        "titre": "Thème 1 : la Révolution française et l'Europe (1789-1815)",
-        "type": "link",
-        "url": "https://yann-bouvier.jimdofree.com/premieres/histoire-stmg/theme-1-la-revolution-francaise/",
-        "titrePage": "Thème 1 - La Révolution française et l'Europe (1789-1815) - Cours d'Histoire Géographie et HGGSP en lycée"
-      },
-      {
-        "titre": "Thème 2 : la France de 1848 à 1870",
-        "type": "link",
-        "url": "https://yann-bouvier.jimdofree.com/premieres/histoire-stmg/theme-2-la-france-1848-1870/",
-        "titrePage": "Thème 2 - La France (1848 à 1870) - Cours d'Histoire Géographie et HGGSP en lycée"
-      },
-      {
-        "titre": "Thème 3 : la IIIe République, un régime, un empire colonial",
-        "type": "link",
-        "url": "https://yann-bouvier.jimdofree.com/premieres/histoire-stmg/theme-3-la-iiie-republique/",
-        "titrePage": "thème 3 - La IIIe République : un régime, un empire colonial - Cours d'Histoire Géographie et HGGSP en lycée"
-      },
-      {
-        "titre": "Thème 4 : la Première Guerre mondiale (1914-1918)",
-        "type": "link",
-        "url": "https://yann-bouvier.jimdofree.com/premieres/histoire-stmg/theme-4-la-premiere-guerre-mondiale/",
-        "titrePage": "Thème IV - La Première Guerre mondiale (1914-1918) - Cours d'Histoire Géographie et HGGSP en lycée"
-      }
-    ]
+    "titrePage": "COURS D'HISTOIRE - 1re STMG - Cours d'Histoire Géographie et HGGSP en lycée"
   },
   {
     "titre": "Géographie 1re STMG : cours et documents de M. Bouvier",
@@ -111,33 +85,7 @@
     "nature": "cours",
     "source": "Yann Bouvier (professeur d'histoire-géographie)",
     "url": "https://yann-bouvier.jimdofree.com/premieres/geographie-stmg/",
-    "titrePage": "COURS DE GÉOGRAPHIE - 1re STMG - Cours d'Histoire Géographie et HGGSP en lycée",
-    "chapitre": [
-      {
-        "titre": "Thème 1 : urbanisation et métropolisation dans le monde",
-        "type": "link",
-        "url": "https://yann-bouvier.jimdofree.com/premieres/geographie-stmg/theme-1-urbanisation-et-metropolisation/",
-        "titrePage": "Thème 1 - Urbanisation et métropolisation dans le monde - Cours d'Histoire Géographie et HGGSP en lycée"
-      },
-      {
-        "titre": "Thème 2 : acteurs et espaces de production",
-        "type": "link",
-        "url": "https://yann-bouvier.jimdofree.com/premieres/geographie-stmg/theme-2-acteurs-et-espaces-de-production/",
-        "titrePage": "Thème II - Acteurs et espaces de production - Cours d'Histoire Géographie et HGGSP en lycée"
-      },
-      {
-        "titre": "Thème 3 : les espaces ruraux dans le monde",
-        "type": "link",
-        "url": "https://yann-bouvier.jimdofree.com/premieres/geographie-stmg/theme-3-espaces-ruraux/",
-        "titrePage": "Thème III - Les espaces ruraux dans le monde - Cours d'Histoire Géographie et HGGSP en lycée"
-      },
-      {
-        "titre": "Thème 4 : le territoire chinois et ses recompositions",
-        "type": "link",
-        "url": "https://yann-bouvier.jimdofree.com/premieres/geographie-stmg/theme-4-territoire-chinois/",
-        "titrePage": "Thème IV - Le territoire chinois et ses recompositions - Cours d'Histoire Géographie et HGGSP en lycée"
-      }
-    ]
+    "titrePage": "COURS DE GÉOGRAPHIE - 1re STMG - Cours d'Histoire Géographie et HGGSP en lycée"
   },
   {
     "titre": "Méthodologie de l'histoire-géographie en série technologique",

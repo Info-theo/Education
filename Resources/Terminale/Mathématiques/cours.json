@@ -101,5 +101,13 @@
     "source": "Automaths (Les maths au quotidien)",
     "url": "https://maths-au-quotidien.fr/automaths/#/notions/term_pro",
     "titrePage": "Automaths"
+  },
+  {
+    "titre": "Cours et exercices de maths Terminale technologique - Yvan Monka",
+    "type": "link",
+    "nature": "cours",
+    "source": "Maths et Tiques (Yvan Monka)",
+    "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminalet",
+    "titrePage": "Tale Techno"
   }
 ]

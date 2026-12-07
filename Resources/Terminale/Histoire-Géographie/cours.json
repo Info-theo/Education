@@ -85,33 +85,7 @@
     "nature": "cours",
     "source": "Yann Bouvier (professeur d'histoire-géographie)",
     "url": "https://yann-bouvier.jimdofree.com/hggsp/terminales-eds/",
-    "titrePage": "Cours de Terminale HGGSP - Cours d'Histoire Géographie et HGGSP en lycée",
-    "chapitre": [
-      {
-        "titre": "Thème 2 : faire la guerre, faire la paix",
-        "type": "link",
-        "url": "https://yann-bouvier.jimdofree.com/hggsp/terminales-eds/theme-2-guerres-et-paix/",
-        "titrePage": "THÈME II - Faire la guerre, faire la paix : formes de conflits et modes de résolution - Cours d'Histoire Géographie et HGGSP en lycée"
-      },
-      {
-        "titre": "Thème 4 : le patrimoine, enjeux géopolitiques",
-        "type": "link",
-        "url": "https://yann-bouvier.jimdofree.com/hggsp/terminales-eds/theme-4-le-patrimoine/",
-        "titrePage": "THÈME IV - IDENTIFIER, PROTÉGER ET VALORISER LE PATRIMOINE : ENJEUX GÉOPOLITIQUES - Cours d'Histoire Géographie et HGGSP en lycée"
-      },
-      {
-        "titre": "Thème 5 : l'environnement, entre exploitation et protection",
-        "type": "link",
-        "url": "https://yann-bouvier.jimdofree.com/hggsp/terminales-eds/theme-5-environnement/",
-        "titrePage": "THÈME V - L’ENVIRONNEMENT, ENTRE EXPLOITATION ET PROTECTION - Cours d'Histoire Géographie et HGGSP en lycée"
-      },
-      {
-        "titre": "Thème 6 : l'enjeu de la connaissance",
-        "type": "link",
-        "url": "https://yann-bouvier.jimdofree.com/hggsp/terminales-eds/theme-6-la-connaissance/",
-        "titrePage": "THÈME VI - L'ENJEU DE LA CONNAISSANCE - Cours d'Histoire Géographie et HGGSP en lycée"
-      }
-    ]
+    "titrePage": "Cours de Terminale HGGSP - Cours d'Histoire Géographie et HGGSP en lycée"
   },
   {
     "titre": "HGGSP : méthodes et méthodologie (dissertation, étude critique)",

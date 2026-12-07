@@ -92,39 +92,14 @@
     "nature": "exercices",
     "source": "automaths.com",
     "url": "https://www.automaths.com/index.php?rub=13",
-    "titrePage": "Automaths : mathématiques pour le collège",
-    "chapitre": [
-      {
-        "titre": "Second degré",
-        "type": "link",
-        "url": "https://www.automaths.com/1/Second%20Degr%C3%A9/2021%202022%20Test%201%20Second%20degr%C3%A9.pdf"
-      },
-      {
-        "titre": "Suites numériques",
-        "type": "link",
-        "url": "https://www.automaths.com/1/Suites%20num%C3%A9riques/2020%202021%20Test%201%20-%20Suites%20num%C3%A9riques.pdf"
-      },
-      {
-        "titre": "Dérivation (Partie 1)",
-        "type": "link",
-        "url": "https://www.automaths.com/1/D%C3%A9rivation%20%28Partie%201%29/2019%202020%20Test%20-%20Calculs%20de%20D%C3%A9riv%C3%A9es.pdf"
-      },
-      {
-        "titre": "Dérivation (Partie 2)",
-        "type": "link",
-        "url": "https://www.automaths.com/1/D%C3%A9rivation%20%28Partie%202%29/2021%202022%20Test%201%20Etudes%20de%20variations.pdf"
-      },
-      {
-        "titre": "Produit scalaire",
-        "type": "link",
-        "url": "https://www.automaths.com/1/Produit%20Scalaire/2020%202021%20Test%20-%20Produit%20scalaire.pdf"
-      },
-      {
-        "titre": "Primitives",
-        "type": "link",
-        "url": "https://www.automaths.com/index.php?rub=1111",
-        "titrePage": "Automaths : mathématiques pour le collège"
-      }
-    ]
+    "titrePage": "Automaths : mathématiques pour le collège"
+  },
+  {
+    "titre": "Cours et exercices de maths 1re technologique - Yvan Monka",
+    "type": "link",
+    "nature": "cours",
+    "source": "Maths et Tiques (Yvan Monka)",
+    "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere-tech",
+    "titrePage": "1ère Techno"
   }
 ]

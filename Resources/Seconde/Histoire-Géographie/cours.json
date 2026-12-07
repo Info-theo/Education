@@ -13,15 +13,7 @@
     "nature": "cours",
     "source": "histoiregeographie.net",
     "url": "https://www.histoiregeographie.net/2de/géographie",
-    "titrePage": "Histoire – Géographie - Géographie 🌍",
-    "chapitre": [
-      {
-        "titre": "Méthodologie",
-        "type": "link",
-        "url": "https://www.histoiregeographie.net/2de/g%C3%A9ographie/m%C3%A9thodologie",
-        "titrePage": "Histoire – Géographie - Méthodologie 📝"
-      }
-    ]
+    "titrePage": "Histoire – Géographie - Géographie 🌍"
   },
   {
     "titre": "Cours d'Histoire-Géographie seconde",
@@ -77,39 +69,7 @@
     "nature": "cours",
     "source": "Yann Bouvier (professeur d'histoire-géographie)",
     "url": "https://yann-bouvier.jimdofree.com/2nde/histoire/",
-    "titrePage": "COURS D'HISTOIRE - SECONDE - Cours d'Histoire Géographie et HGGSP en lycée",
-    "chapitre": [
-      {
-        "titre": "Introduction : la périodisation",
-        "type": "link",
-        "url": "https://yann-bouvier.jimdofree.com/2nde/histoire/intro-la-periodisation/",
-        "titrePage": "THÈME INTRODUCTIF - LA PÉRIODISATION - Cours d'Histoire Géographie et HGGSP en lycée"
-      },
-      {
-        "titre": "Thème 1 : le monde méditerranéen, empreintes antiques et médiévales",
-        "type": "link",
-        "url": "https://yann-bouvier.jimdofree.com/2nde/histoire/theme-i-monde-mediterraneen/",
-        "titrePage": "THÈME I - LE MONDE MÉDITERRANÉEN : EMPREINTES ANTIQUES ET MÉDIÉVALES - Cours d'Histoire Géographie et HGGSP en lycée"
-      },
-      {
-        "titre": "Thème 2 : le temps des mutations (XVe-XVIe siècles)",
-        "type": "link",
-        "url": "https://yann-bouvier.jimdofree.com/2nde/histoire/theme-ii-xve-xvie-siecle/",
-        "titrePage": "Thème II - le temps des mutations (XV°-XVI° siècles) - Cours d'Histoire Géographie et HGGSP en lycée"
-      },
-      {
-        "titre": "Thème 3 : l'État à l'époque moderne (France, Angleterre)",
-        "type": "link",
-        "url": "https://yann-bouvier.jimdofree.com/2nde/histoire/theme-iii-l-etat-a-l-epoque-moderne/",
-        "titrePage": "Thème III - L'Etat à l'époque moderne (France, Angleterre) - Cours d'Histoire Géographie et HGGSP en lycée"
-      },
-      {
-        "titre": "Thème 4 : dynamiques et ruptures (XVIIe-XVIIIe siècles)",
-        "type": "link",
-        "url": "https://yann-bouvier.jimdofree.com/2nde/histoire/theme-iv-xviie-et-xviiie-siecles/",
-        "titrePage": "Thème IV - Le temps des dynamiques et des ruptures (XVII° - XVIII° siècles) - Cours d'Histoire Géographie et HGGSP en lycée"
-      }
-    ]
+    "titrePage": "COURS D'HISTOIRE - SECONDE - Cours d'Histoire Géographie et HGGSP en lycée"
   },
   {
     "titre": "Géographie 2nde : cours et documents de M. Bouvier",
@@ -117,32 +77,6 @@
     "nature": "cours",
     "source": "Yann Bouvier (professeur d'histoire-géographie)",
     "url": "https://yann-bouvier.jimdofree.com/2nde/geographie/",
-    "titrePage": "COURS DE GÉOGRAPHIE - SECONDE - Cours d'Histoire Géographie et HGGSP en lycée",
-    "chapitre": [
-      {
-        "titre": "Thème 1 : sociétés et environnements, des équilibres fragiles",
-        "type": "link",
-        "url": "https://yann-bouvier.jimdofree.com/2nde/geographie/theme-i-societes-et-environnements/",
-        "titrePage": "THÈME 1 - SOCIÉTÉS ET ENVIRONNEMENTS : DES ÉQUILIBRES FRAGILES - Cours d'Histoire Géographie et HGGSP en lycée"
-      },
-      {
-        "titre": "Thème 2 : territoires, populations et développement",
-        "type": "link",
-        "url": "https://yann-bouvier.jimdofree.com/2nde/geographie/theme-ii-territoires-populations-developpement/",
-        "titrePage": "THÈME 2 - Territoires, populations et développement : quels défis ? - Cours d'Histoire Géographie et HGGSP en lycée"
-      },
-      {
-        "titre": "Thème 3 : des mobilités généralisées",
-        "type": "link",
-        "url": "https://yann-bouvier.jimdofree.com/2nde/geographie/theme-iii-mobilites/",
-        "titrePage": "thème III - Des mobilités généralisées - Cours d'Histoire Géographie et HGGSP en lycée"
-      },
-      {
-        "titre": "Thème 4 : l'Afrique australe, un espace en mutation",
-        "type": "link",
-        "url": "https://yann-bouvier.jimdofree.com/2nde/geographie/theme-iv-afrique-australe/",
-        "titrePage": "Thème IV - L'Afrique australe : un espace en profonde mutation - Cours d'Histoire Géographie et HGGSP en lycée"
-      }
-    ]
+    "titrePage": "COURS DE GÉOGRAPHIE - SECONDE - Cours d'Histoire Géographie et HGGSP en lycée"
   }
 ]
