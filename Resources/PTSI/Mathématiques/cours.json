@@ -1,0 +1,18 @@
+[
+  {
+    "titre": "Cours de maths de maths sup (Maths-France, J.-L. Rouget)",
+    "type": "link",
+    "nature": "cours",
+    "source": "Maths-France (Jean-Louis Rouget)",
+    "url": "https://maths-france.fr/math-sup/cours/",
+    "titrePage": "MATHEMATIQUES : PROBLEMES ET SOLUTIONS - Cours - Maths-France"
+  },
+  {
+    "titre": "Bibm@th : cours, exercices corrigés et ressources de maths",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Bibm@th",
+    "url": "https://www.bibmath.net/ressources/index.php",
+    "titrePage": "Ressources mathématiques"
+  }
+]

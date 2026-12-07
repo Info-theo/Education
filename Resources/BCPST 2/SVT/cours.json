@@ -1,0 +1,26 @@
+[
+  {
+    "titre": "Planet-Vie : ressources de biologie (ENS)",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Planet-Vie (ENS)",
+    "url": "https://planet-vie.ens.fr/thematiques",
+    "titrePage": "Tous les contenus | Planet-Vie"
+  },
+  {
+    "titre": "Planet-Terre : ressources de géologie (ENS de Lyon)",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Planet-Terre (ENS de Lyon)",
+    "url": "https://planet-terre.ens-lyon.fr/",
+    "titrePage": "Accueil : ressources scientifiques pour l'enseignement des sciences de la Terre — Planet-Terre"
+  },
+  {
+    "titre": "Sujets et rapports des concours agro-véto (BCPST)",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Service des concours agronomiques et vétérinaires",
+    "url": "https://www.concours-agro-veto.fr/index%2ephp/archives-bilans-statistiques/archives-sujets-rapports",
+    "titrePage": "Archives sujets et rapports | Service des Concours Agronomiques et Vétérinaires"
+  }
+]

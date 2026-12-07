@@ -1,0 +1,26 @@
+[
+  {
+    "titre": "Cours d'informatique en MP2I : OCaml, C, SQL",
+    "type": "link",
+    "nature": "cours",
+    "source": "mp2i-info.github.io",
+    "url": "https://mp2i-info.github.io/",
+    "titrePage": "Cours d'informatique en MP2I"
+  },
+  {
+    "titre": "Cours, TD, TP et projets d'informatique MP2I / MPI (Lilian Besson)",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Info Prépas MP2I (Lilian Besson)",
+    "url": "https://github.com/Info-Prepas-MP2I",
+    "titrePage": "Info Prépas MP2I (Lilian Besson) · GitHub"
+  },
+  {
+    "titre": "Devoirs d'informatique MP2I corrigés (Florian Bourse, ENS)",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Florian Bourse (ENS)",
+    "url": "https://www.di.ens.fr/~fbourse/enseignement/index.html",
+    "titrePage": "Florian Bourse's Awesome Webpage"
+  }
+]

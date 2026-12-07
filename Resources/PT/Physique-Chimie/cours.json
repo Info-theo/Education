@@ -1,0 +1,18 @@
+[
+  {
+    "titre": "Cours, exercices et cartes mémoires de physique-chimie (CPGE Physique)",
+    "type": "link",
+    "nature": "cours",
+    "source": "pt.physique.free.fr",
+    "url": "http://pt.physique.free.fr/cours.php",
+    "titrePage": "Cours et supports de cours | CPGE Physique"
+  },
+  {
+    "titre": "Annales de la Banque PT",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Banque filière PT",
+    "url": "https://www.banquept.fr/rubrique38.html",
+    "titrePage": ".: BANQUE FILIERE PT :."
+  }
+]

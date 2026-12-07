@@ -31,6 +31,8 @@ const CYCLES: Cycle[] = [
   { id: "primaire", label: "Primaire", icon: "🎒", hint: "Du CP au CM2", levels: ["CP", "CE1", "CE2", "CM1", "CM2"] },
   { id: "college", label: "Collège", icon: "🏫", hint: "De la 6ème à la 3ème", levels: ["6ème", "5ème", "4ème", "3ème"] },
   { id: "lycee", label: "Lycée", icon: "🎓", hint: "De la Seconde à la Terminale", levels: ["Seconde", "Première", "Terminale"] },
+  { id: "prepa-sci", label: "Prépa scientifique", icon: "📐", hint: "MPSI, PCSI, PTSI, BCPST… (CPGE)", levels: ["MPSI", "MP2I", "PCSI", "PTSI", "BCPST 1", "MP", "MPI", "PC", "PSI", "PT", "BCPST 2"] },
+  { id: "prepa-eco-lettres", label: "Prépa éco et lettres", icon: "🏛️", hint: "ECG, hypokhâgne, khâgne (CPGE)", levels: ["ECG 1", "ECG 2", "Hypokhâgne", "Khâgne"] },
   { id: "superieur", label: "Supérieur", icon: "🔬", hint: "Licence et master", levels: ["L1", "L2", "L3", "M1", "M2"] },
 ];
 

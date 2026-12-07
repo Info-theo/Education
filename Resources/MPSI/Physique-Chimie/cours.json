@@ -1,0 +1,18 @@
+[
+  {
+    "titre": "Cours, exercices et cartes mémoires de physique-chimie (CPGE Physique)",
+    "type": "link",
+    "nature": "cours",
+    "source": "pt.physique.free.fr",
+    "url": "http://pt.physique.free.fr/cours.php",
+    "titrePage": "Cours et supports de cours | CPGE Physique"
+  },
+  {
+    "titre": "Sillages : ressources de première année labellisées (Unisciel)",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Unisciel (Sillages)",
+    "url": "https://sillages.info/",
+    "titrePage": "sillages.info – Ressources pédagogiques labellisées de niveau licence"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "titre": "Cours, TD et TP de SII en PSI (Xavier Pessoles, La Martinière Monplaisir)",
+    "type": "link",
+    "nature": "cours",
+    "source": "Xavier Pessoles (Lycée La Martinière Monplaisir)",
+    "url": "https://xpessoles.github.io/PSI/",
+    "titrePage": "PSI - SII et Informatique - Lycée La Martinière Monplaisir - Lyon"
+  },
+  {
+    "titre": "UPSTI : ressources et sujets de sciences industrielles",
+    "type": "link",
+    "nature": "ressource",
+    "source": "UPSTI (Union des professeurs de sciences et techniques industrielles)",
+    "url": "https://www.upsti.fr/",
+    "titrePage": "UPSTI - Union des Professeurs de Sciences et Techniques Industrielles"
+  }
+]

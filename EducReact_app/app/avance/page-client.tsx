@@ -47,6 +47,8 @@ export default function PageClient({
       { label: "Primaire", values: niveaux.filter((item) => ["CP", "CE1", "CE2", "CM1", "CM2"].includes(item)) },
       { label: "Collège", values: niveaux.filter((item) => ["6ème", "5ème", "4ème", "3ème"].includes(item)) },
       { label: "Lycée", values: niveaux.filter((item) => ["Seconde", "Première", "Terminale"].includes(item)) },
+      { label: "Prépa scientifique", values: niveaux.filter((item) => ["MPSI", "MP2I", "PCSI", "PTSI", "BCPST 1", "MP", "MPI", "PC", "PSI", "PT", "BCPST 2"].includes(item)) },
+      { label: "Prépa éco et lettres", values: niveaux.filter((item) => ["ECG 1", "ECG 2", "Hypokhâgne", "Khâgne"].includes(item)) },
       { label: "Supérieur", values: niveaux.filter((item) => ["L1", "L2", "L3", "M1", "M2"].includes(item)) },
     ],
     [niveaux]

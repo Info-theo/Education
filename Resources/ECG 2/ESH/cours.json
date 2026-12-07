@@ -1,0 +1,26 @@
+[
+  {
+    "titre": "Melchior : cours et dossiers d'économie et de sociologie",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Melchior",
+    "url": "https://www.melchior.fr/",
+    "titrePage": "La plateforme pédagogique qui éclaire l'économie | Melchior"
+  },
+  {
+    "titre": "Ressources en économie et sociologie (ENS de Lyon)",
+    "type": "link",
+    "nature": "ressource",
+    "source": "SES ENS de Lyon",
+    "url": "https://ses.ens-lyon.fr/",
+    "titrePage": "Accueil — Sciences économiques et sociales"
+  },
+  {
+    "titre": "Annales du concours BCE (écoles de commerce)",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Concours BCE",
+    "url": "https://www.concours-bce.com/annales",
+    "titrePage": "Annales | Concours BCE"
+  }
+]

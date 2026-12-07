@@ -21,6 +21,8 @@ const CYCLES = [
   { label: "Primaire", levels: ["CP", "CE1", "CE2", "CM1", "CM2"] },
   { label: "Collège", levels: ["6ème", "5ème", "4ème", "3ème"] },
   { label: "Lycée", levels: ["Seconde", "Première", "Terminale"] },
+  { label: "Prépa scientifique", levels: ["MPSI", "MP2I", "PCSI", "PTSI", "BCPST 1", "MP", "MPI", "PC", "PSI", "PT", "BCPST 2"] },
+  { label: "Prépa éco et lettres", levels: ["ECG 1", "ECG 2", "Hypokhâgne", "Khâgne"] },
   { label: "Supérieur", levels: ["L1", "L2", "L3", "M1", "M2"] },
 ];
 

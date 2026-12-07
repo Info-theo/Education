@@ -12,6 +12,21 @@
     "Seconde",
     "Première",
     "Terminale",
+    "MPSI",
+    "MP2I",
+    "PCSI",
+    "PTSI",
+    "BCPST 1",
+    "MP",
+    "MPI",
+    "PC",
+    "PSI",
+    "PT",
+    "BCPST 2",
+    "ECG 1",
+    "ECG 2",
+    "Hypokhâgne",
+    "Khâgne",
     "L1",
     "L2",
     "L3",
@@ -40,7 +55,23 @@
       "L3": { "base": "#ecfdf5", "selected": "#10b981", "border": "#6ee7b7", "text": "#065f46", "card": "#f5fff9" },
 
       "M1": { "base": "#f0fdf4", "selected": "#22c55e", "border": "#86efac", "text": "#166534", "card": "#f8fff9" },
-      "M2": { "base": "#f0fdf4", "selected": "#16a34a", "border": "#86efac", "text": "#14532d", "card": "#f8fff9" }
+      "M2": { "base": "#f0fdf4", "selected": "#16a34a", "border": "#86efac", "text": "#14532d", "card": "#f8fff9" },
+
+      "MPSI": { "base": "#f0f9ff", "selected": "#0284c7", "border": "#7dd3fc", "text": "#075985", "card": "#f7fcff" },
+      "MP2I": { "base": "#f0f9ff", "selected": "#0284c7", "border": "#7dd3fc", "text": "#075985", "card": "#f7fcff" },
+      "PCSI": { "base": "#f0f9ff", "selected": "#0284c7", "border": "#7dd3fc", "text": "#075985", "card": "#f7fcff" },
+      "PTSI": { "base": "#f0f9ff", "selected": "#0284c7", "border": "#7dd3fc", "text": "#075985", "card": "#f7fcff" },
+      "BCPST 1": { "base": "#f0f9ff", "selected": "#0284c7", "border": "#7dd3fc", "text": "#075985", "card": "#f7fcff" },
+      "MP": { "base": "#f0f9ff", "selected": "#0369a1", "border": "#7dd3fc", "text": "#0c4a6e", "card": "#f7fcff" },
+      "MPI": { "base": "#f0f9ff", "selected": "#0369a1", "border": "#7dd3fc", "text": "#0c4a6e", "card": "#f7fcff" },
+      "PC": { "base": "#f0f9ff", "selected": "#0369a1", "border": "#7dd3fc", "text": "#0c4a6e", "card": "#f7fcff" },
+      "PSI": { "base": "#f0f9ff", "selected": "#0369a1", "border": "#7dd3fc", "text": "#0c4a6e", "card": "#f7fcff" },
+      "PT": { "base": "#f0f9ff", "selected": "#0369a1", "border": "#7dd3fc", "text": "#0c4a6e", "card": "#f7fcff" },
+      "BCPST 2": { "base": "#f0f9ff", "selected": "#0369a1", "border": "#7dd3fc", "text": "#0c4a6e", "card": "#f7fcff" },
+      "ECG 1": { "base": "#fff7ed", "selected": "#ea580c", "border": "#fdba74", "text": "#9a3412", "card": "#fffaf5" },
+      "ECG 2": { "base": "#fff7ed", "selected": "#c2410c", "border": "#fdba74", "text": "#7c2d12", "card": "#fffaf5" },
+      "Hypokhâgne": { "base": "#fff7ed", "selected": "#ea580c", "border": "#fdba74", "text": "#9a3412", "card": "#fffaf5" },
+      "Khâgne": { "base": "#fff7ed", "selected": "#c2410c", "border": "#fdba74", "text": "#7c2d12", "card": "#fffaf5" }
     },
 
     "matieres": {
@@ -125,7 +156,8 @@
       "Technologie": { "base": "#f1f5f9", "selected": "#64748b", "border": "#cbd5e1", "text": "#334155", "card": "#fafbfc" },
       "Informatique": { "base": "#ecfeff", "selected": "#0e7490", "border": "#67e8f9", "text": "#164e63", "card": "#f4feff" },
       "Économie-Gestion": { "base": "#fefce8", "selected": "#a16207", "border": "#fde047", "text": "#713f12", "card": "#fffef5" },
-      "Lettres et sciences humaines": { "base": "#fdf4ff", "selected": "#a21caf", "border": "#f0abfc", "text": "#701a75", "card": "#fffaff" }
+      "Lettres et sciences humaines": { "base": "#fdf4ff", "selected": "#a21caf", "border": "#f0abfc", "text": "#701a75", "card": "#fffaff" },
+      "ESH": { "base": "#fef2f2", "selected": "#b91c1c", "border": "#fca5a5", "text": "#7f1d1d", "card": "#fff8f8" }
     },
     "icons": {
       "niveaux": {
@@ -145,7 +177,22 @@
         "L2": "📘",
         "L3": "🧭",
         "M1": "🔬",
-        "M2": "🚀"
+        "M2": "🚀",
+        "MPSI": "📐",
+        "MP2I": "💾",
+        "PCSI": "⚗️",
+        "PTSI": "🛠️",
+        "BCPST 1": "🧬",
+        "MP": "∑",
+        "MPI": "🧮",
+        "PC": "🔭",
+        "PSI": "⚙️",
+        "PT": "🏗️",
+        "BCPST 2": "🌿",
+        "ECG 1": "📈",
+        "ECG 2": "💹",
+        "Hypokhâgne": "🖋️",
+        "Khâgne": "🏛️"
       },
       "matieres": {
         "Mathématiques": "➗",
@@ -173,7 +220,8 @@
         "Technologie": "🔧",
         "Informatique": "⌨️",
         "Économie-Gestion": "💼",
-        "Lettres et sciences humaines": "📚"
+        "Lettres et sciences humaines": "📚",
+        "ESH": "🏦"
       }
     }
   }

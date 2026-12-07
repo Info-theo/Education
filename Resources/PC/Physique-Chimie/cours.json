@@ -1,0 +1,33 @@
+[
+  {
+    "titre": "Cours, TD et TP de physique PCSI / PC* (La physique animée)",
+    "type": "link",
+    "nature": "cours",
+    "source": "physique-en-prepas.fr",
+    "url": "https://physique-en-prepas.fr/cours-TD-TP/",
+    "titrePage": "COURS – TD – TP (PCSI / PC*) – La physique animée"
+  },
+  {
+    "titre": "Cours, exercices et cartes mémoires de physique-chimie (CPGE Physique)",
+    "type": "link",
+    "nature": "cours",
+    "source": "pt.physique.free.fr",
+    "url": "http://pt.physique.free.fr/cours.php",
+    "titrePage": "Cours et supports de cours | CPGE Physique"
+  },
+  {
+    "titre": "Cours, TD et TP de physique (Olivier Granier)",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Olivier Granier",
+    "url": "http://olivier.granier.free.fr/"
+  },
+  {
+    "titre": "Sujets et rapports du concours Centrale-Supélec",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Concours Centrale-Supélec",
+    "url": "https://www.concours-centrale-supelec.fr/sujets-rapports",
+    "titrePage": "Sujets & rapports | Concours CentraleSupélec"
+  }
+]

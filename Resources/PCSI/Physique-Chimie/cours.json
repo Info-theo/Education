@@ -1,0 +1,33 @@
+[
+  {
+    "titre": "Cours, TD et TP de physique PCSI / PC* (La physique animée)",
+    "type": "link",
+    "nature": "cours",
+    "source": "physique-en-prepas.fr",
+    "url": "https://physique-en-prepas.fr/cours-TD-TP/",
+    "titrePage": "COURS – TD – TP (PCSI / PC*) – La physique animée"
+  },
+  {
+    "titre": "Cours, exercices et cartes mémoires de physique-chimie (CPGE Physique)",
+    "type": "link",
+    "nature": "cours",
+    "source": "pt.physique.free.fr",
+    "url": "http://pt.physique.free.fr/cours.php",
+    "titrePage": "Cours et supports de cours | CPGE Physique"
+  },
+  {
+    "titre": "Cours, TD et TP de physique (Olivier Granier)",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Olivier Granier",
+    "url": "http://olivier.granier.free.fr/"
+  },
+  {
+    "titre": "Sillages : ressources de première année labellisées (Unisciel)",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Unisciel (Sillages)",
+    "url": "https://sillages.info/",
+    "titrePage": "sillages.info – Ressources pédagogiques labellisées de niveau licence"
+  }
+]

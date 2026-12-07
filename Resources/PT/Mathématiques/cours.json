@@ -1,0 +1,42 @@
+[
+  {
+    "titre": "Cours de maths de maths spé (Maths-France, J.-L. Rouget)",
+    "type": "link",
+    "nature": "cours",
+    "source": "Maths-France (Jean-Louis Rouget)",
+    "url": "https://maths-france.fr/math-spe/cours/",
+    "titrePage": "MATHEMATIQUES : PROBLEMES ET SOLUTIONS - Cours - Maths-France"
+  },
+  {
+    "titre": "Problèmes de concours de maths corrigés (Maths-France)",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Maths-France (Jean-Louis Rouget)",
+    "url": "https://maths-france.fr/math-spe/problemes-de-concours-en-classes-preparatoires-enonces-et-corriges/",
+    "titrePage": "MATHEMATIQUES : PROBLEMES ET SOLUTIONS - Corrigés de concours - Maths-France"
+  },
+  {
+    "titre": "Bibm@th : cours, exercices corrigés et ressources de maths",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Bibm@th",
+    "url": "https://www.bibmath.net/ressources/index.php",
+    "titrePage": "Ressources mathématiques"
+  },
+  {
+    "titre": "Sujets de concours toutes filières (CPGE Paradise)",
+    "type": "link",
+    "nature": "exercices",
+    "source": "CPGE Paradise",
+    "url": "https://www.cpge-paradise.com/Concours2020.php",
+    "titrePage": "Sujets de concours"
+  },
+  {
+    "titre": "Annales de la Banque PT",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Banque filière PT",
+    "url": "https://www.banquept.fr/rubrique38.html",
+    "titrePage": ".: BANQUE FILIERE PT :."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "titre": "Cours de maths de première année MPSI, MP2I, PCSI (Mathprepa)",
+    "type": "link",
+    "nature": "cours",
+    "source": "Mathprepa (Jean-Michel Ferrard)",
+    "url": "https://www.mathprepa.fr/cours-mpsi-pcsi/",
+    "titrePage": "Cours de mathématiques en MPSI, MP2I, et PCSI | Mathprepa"
+  },
+  {
+    "titre": "1 300 exercices corrigés de maths MPSI, MP2I, PCSI (Mathprepa)",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Mathprepa (Jean-Michel Ferrard)",
+    "url": "https://www.mathprepa.fr/exercices-corriges-mpsi-pcsi/",
+    "titrePage": "1300 exercices MPSI, MP2I, PCSI | Mathprepa"
+  },
+  {
+    "titre": "Cours de maths de maths sup (Maths-France, J.-L. Rouget)",
+    "type": "link",
+    "nature": "cours",
+    "source": "Maths-France (Jean-Louis Rouget)",
+    "url": "https://maths-france.fr/math-sup/cours/",
+    "titrePage": "MATHEMATIQUES : PROBLEMES ET SOLUTIONS - Cours - Maths-France"
+  },
+  {
+    "titre": "Cours et exercices de maths en MPSI (Christophe Bertault)",
+    "type": "link",
+    "nature": "cours",
+    "source": "Christophe Bertault",
+    "url": "https://christophebertault.fr/cours-et-exercices/",
+    "titrePage": "Cours et exercices – Christophe Bertault"
+  },
+  {
+    "titre": "Bibm@th : cours, exercices corrigés et ressources de maths",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Bibm@th",
+    "url": "https://www.bibmath.net/ressources/index.php",
+    "titrePage": "Ressources mathématiques"
+  }
+]

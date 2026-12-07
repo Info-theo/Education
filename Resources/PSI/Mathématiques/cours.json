@@ -1,0 +1,58 @@
+[
+  {
+    "titre": "Cours de maths de deuxième année MP, MPI, PC, PSI (Mathprepa)",
+    "type": "link",
+    "nature": "cours",
+    "source": "Mathprepa (Jean-Michel Ferrard)",
+    "url": "https://www.mathprepa.fr/cours-mp-pc-psi/",
+    "titrePage": "Le cours de maths en 2ème année MP, MPI, PC, PSI | Mathprepa"
+  },
+  {
+    "titre": "1 650 exercices corrigés de maths MP, MPI, PC, PSI (Mathprepa)",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Mathprepa (Jean-Michel Ferrard)",
+    "url": "https://www.mathprepa.fr/exercices-corriges-mp-pc-psi/",
+    "titrePage": "1650 exercices corrigés MP(I), PC, PSI - Mathprepa"
+  },
+  {
+    "titre": "Cours de maths de maths spé (Maths-France, J.-L. Rouget)",
+    "type": "link",
+    "nature": "cours",
+    "source": "Maths-France (Jean-Louis Rouget)",
+    "url": "https://maths-france.fr/math-spe/cours/",
+    "titrePage": "MATHEMATIQUES : PROBLEMES ET SOLUTIONS - Cours - Maths-France"
+  },
+  {
+    "titre": "Problèmes de concours de maths corrigés (Maths-France)",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Maths-France (Jean-Louis Rouget)",
+    "url": "https://maths-france.fr/math-spe/problemes-de-concours-en-classes-preparatoires-enonces-et-corriges/",
+    "titrePage": "MATHEMATIQUES : PROBLEMES ET SOLUTIONS - Corrigés de concours - Maths-France"
+  },
+  {
+    "titre": "Bibm@th : cours, exercices corrigés et ressources de maths",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Bibm@th",
+    "url": "https://www.bibmath.net/ressources/index.php",
+    "titrePage": "Ressources mathématiques"
+  },
+  {
+    "titre": "Sujets de concours toutes filières (CPGE Paradise)",
+    "type": "link",
+    "nature": "exercices",
+    "source": "CPGE Paradise",
+    "url": "https://www.cpge-paradise.com/Concours2020.php",
+    "titrePage": "Sujets de concours"
+  },
+  {
+    "titre": "Sujets et rapports du concours Centrale-Supélec",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Concours Centrale-Supélec",
+    "url": "https://www.concours-centrale-supelec.fr/sujets-rapports",
+    "titrePage": "Sujets & rapports | Concours CentraleSupélec"
+  }
+]
