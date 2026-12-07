@@ -45,5 +45,13 @@
     "source": "Automaths (Les maths au quotidien)",
     "url": "https://maths-au-quotidien.fr/automaths/#/notions/2de_pro",
     "titrePage": "Automaths"
+  },
+  {
+    "titre": "Cours et exercices corrigés de maths, Seconde (Maths-cours.fr)",
+    "type": "link",
+    "nature": "cours",
+    "source": "Maths-cours.fr",
+    "url": "https://www.maths-cours.fr/classe/seconde/",
+    "titrePage": "Seconde – Maths-cours.fr"
   }
 ]

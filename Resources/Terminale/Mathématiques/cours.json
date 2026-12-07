@@ -109,5 +109,29 @@
     "source": "Maths et Tiques (Yvan Monka)",
     "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminalet",
     "titrePage": "Tale Techno"
+  },
+  {
+    "titre": "Cours et exercices corrigés de maths, spécialité Terminale (Maths-cours.fr)",
+    "type": "link",
+    "nature": "cours",
+    "source": "Maths-cours.fr",
+    "url": "https://www.maths-cours.fr/classe/terminale/",
+    "titrePage": "Terminale Spécialité – Maths-cours.fr"
+  },
+  {
+    "titre": "Cours et exercices corrigés de maths, maths complémentaires Terminale (Maths-cours.fr)",
+    "type": "link",
+    "nature": "cours",
+    "source": "Maths-cours.fr",
+    "url": "https://www.maths-cours.fr/classe/terminale-complementaires/",
+    "titrePage": "Terminale Complémentaire – Maths-cours.fr"
+  },
+  {
+    "titre": "Cours et exercices corrigés de maths, maths expertes Terminale (Maths-cours.fr)",
+    "type": "link",
+    "nature": "cours",
+    "source": "Maths-cours.fr",
+    "url": "https://www.maths-cours.fr/classe/terminale-expertes/",
+    "titrePage": "Terminale Expert – Maths-cours.fr"
   }
 ]

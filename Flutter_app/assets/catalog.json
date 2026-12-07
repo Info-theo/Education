@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T13:20:07.645Z",
+  "generatedAt": "2026-12-07T13:22:08.123Z",
   "ordreNiveaux": [
     "CP",
     "CE1",
@@ -784,6 +784,19 @@
     },
     {
       "niveau": "3ème",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Cours et exercices corrigés de maths, 3e (Maths-cours.fr)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Maths-cours.fr",
+      "url": "https://www.maths-cours.fr/classe/troisieme/",
+      "titrePage": "Troisième – Maths-cours.fr",
+      "sourceFile": "3ème/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "3ème",
       "matiere": "Physique-Chimie",
       "chapitre": "",
       "titre": "Cours de physique-chimie 3ème",
@@ -1304,6 +1317,19 @@
     },
     {
       "niveau": "4ème",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Cours et exercices corrigés de maths, 4e (Maths-cours.fr)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Maths-cours.fr",
+      "url": "https://www.maths-cours.fr/classe/quatrieme/",
+      "titrePage": "Quatrième – Maths-cours.fr",
+      "sourceFile": "4ème/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "4ème",
       "matiere": "Physique-Chimie",
       "chapitre": "",
       "titre": "Cours de physique-chimie 4ème",
@@ -1819,6 +1845,19 @@
       "source": "automaths.com",
       "url": "https://www.automaths.com/index.php?rub=13",
       "titrePage": "Automaths : mathématiques pour le collège",
+      "sourceFile": "5ème/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "5ème",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Cours et exercices corrigés de maths, 5e (Maths-cours.fr)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Maths-cours.fr",
+      "url": "https://www.maths-cours.fr/classe/cinquieme/",
+      "titrePage": "Cinquième – Maths-cours.fr",
       "sourceFile": "5ème/Mathématiques/cours.json",
       "courseLabel": "cours.json"
     },
@@ -4046,6 +4085,19 @@
     },
     {
       "niveau": "Première",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Cours et exercices corrigés de maths, spécialité 1re (Maths-cours.fr)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Maths-cours.fr",
+      "url": "https://www.maths-cours.fr/classe/premiere/",
+      "titrePage": "Première Spécialité – Maths-cours.fr",
+      "sourceFile": "Première/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Première",
       "matiere": "NSI (option)",
       "chapitre": "",
       "titre": "NSI Saint-Aspais Première",
@@ -4742,6 +4794,19 @@
       "source": "Automaths (Les maths au quotidien)",
       "url": "https://maths-au-quotidien.fr/automaths/#/notions/2de_pro",
       "titrePage": "Automaths",
+      "sourceFile": "Seconde/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Seconde",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Cours et exercices corrigés de maths, Seconde (Maths-cours.fr)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Maths-cours.fr",
+      "url": "https://www.maths-cours.fr/classe/seconde/",
+      "titrePage": "Seconde – Maths-cours.fr",
       "sourceFile": "Seconde/Mathématiques/cours.json",
       "courseLabel": "cours.json"
     },
@@ -5547,6 +5612,45 @@
       "source": "Maths et Tiques (Yvan Monka)",
       "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminalet",
       "titrePage": "Tale Techno",
+      "sourceFile": "Terminale/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Terminale",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Cours et exercices corrigés de maths, spécialité Terminale (Maths-cours.fr)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Maths-cours.fr",
+      "url": "https://www.maths-cours.fr/classe/terminale/",
+      "titrePage": "Terminale Spécialité – Maths-cours.fr",
+      "sourceFile": "Terminale/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Terminale",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Cours et exercices corrigés de maths, maths complémentaires Terminale (Maths-cours.fr)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Maths-cours.fr",
+      "url": "https://www.maths-cours.fr/classe/terminale-complementaires/",
+      "titrePage": "Terminale Complémentaire – Maths-cours.fr",
+      "sourceFile": "Terminale/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Terminale",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Cours et exercices corrigés de maths, maths expertes Terminale (Maths-cours.fr)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Maths-cours.fr",
+      "url": "https://www.maths-cours.fr/classe/terminale-expertes/",
+      "titrePage": "Terminale Expert – Maths-cours.fr",
       "sourceFile": "Terminale/Mathématiques/cours.json",
       "courseLabel": "cours.json"
     },

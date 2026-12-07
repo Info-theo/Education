@@ -62,5 +62,13 @@
     "source": "automaths.com",
     "url": "https://www.automaths.com/index.php?rub=13",
     "titrePage": "Automaths : mathématiques pour le collège"
+  },
+  {
+    "titre": "Cours et exercices corrigés de maths, 3e (Maths-cours.fr)",
+    "type": "link",
+    "nature": "cours",
+    "source": "Maths-cours.fr",
+    "url": "https://www.maths-cours.fr/classe/troisieme/",
+    "titrePage": "Troisième – Maths-cours.fr"
   }
 ]
