@@ -1,77 +1,278 @@
 COURS MANQUANTS
-Généré le 16/11/2026 à partir de Resources/ (après suppression des exemples monsite.fr).
-Matières attendues : programme officiel simplifié (tronc commun + spécialités les plus courantes).
-Entre parenthèses : nombre de ressources déjà présentes.
+Généré le 09/12/2026 par tools/missing-courses.mjs à partir de Resources/.
+
+Une matière n'est couverte que si elle a au moins un vrai cours (nature « cours », page ou
+document, hors vidéo). Les exercices seuls, les vidéos et les ressources générales (Lumni…)
+ne comptent pas comme un cours. « ressource » = vidéos ou site général (Lumni, BBC, simulations…).
+Matières attendues : programme simplifié (tronc commun + spécialités les plus courantes).
 Pour ajouter un cours : Resources/<Niveau>/<Matière>/cours.json
 
 CP
-  Présent : Histoire-Géographie (1)
-  ✗ Manquant : Français, Mathématiques, Anglais, Sciences
+  ✓ Avec cours : Histoire-Géographie (1)
+  ✗ Pas de vrai cours (seulement exercices ou vidéos) :
+      - Français : 1 ressource
+      - Mathématiques : 1 exercice, 1 ressource
+      - Anglais : 2 ressources
+      - EMC : 2 ressources
+  · Hors programme attendu, sans cours : Arts : 1 ressource ; EPS : 1 ressource
 
 CE1
-  Présent : Histoire-Géographie (1)
-  ✗ Manquant : Français, Mathématiques, Anglais, Sciences
+  ✓ Avec cours : Histoire-Géographie (1)
+  ✗ Pas de vrai cours (seulement exercices ou vidéos) :
+      - Français : 1 exercice, 1 ressource
+      - Mathématiques : 1 exercice, 1 ressource
+      - Anglais : 2 ressources
+      - Sciences : 1 ressource
+      - EMC : 2 ressources
+  · Hors programme attendu, sans cours : Arts : 1 ressource ; EPS : 1 ressource
 
 CE2
-  Présent : Histoire-Géographie (1)
-  ✗ Manquant : Français, Mathématiques, Anglais, Sciences
+  ✓ Avec cours : Histoire-Géographie (1)
+  ✗ Pas de vrai cours (seulement exercices ou vidéos) :
+      - Français : 1 exercice, 1 ressource
+      - Mathématiques : 1 exercice, 1 ressource
+      - Anglais : 2 ressources
+      - Sciences : 1 ressource
+      - EMC : 2 ressources
+  · Hors programme attendu, sans cours : Arts : 1 ressource ; EPS : 1 ressource
 
 CM1
-  Présent : Histoire-Géographie (1)
-  ✗ Manquant : Français, Mathématiques, Anglais, Sciences
+  ✓ Avec cours : Histoire-Géographie (1)
+  ✗ Pas de vrai cours (seulement exercices ou vidéos) :
+      - Français : 1 exercice, 1 ressource
+      - Mathématiques : 1 exercice, 1 ressource
+      - Anglais : 3 ressources
+      - Sciences : 2 ressources
+      - EMC : 2 ressources
+  · Hors programme attendu, sans cours : Arts : 1 ressource ; EPS : 1 ressource
 
 CM2
-  Présent : Histoire-Géographie (1)
-  ✗ Manquant : Français, Mathématiques, Anglais, Sciences
+  ✓ Avec cours : Histoire-Géographie (1)
+  ✗ Pas de vrai cours (seulement exercices ou vidéos) :
+      - Français : 1 exercice, 1 ressource
+      - Mathématiques : 2 exercices, 1 ressource
+      - Anglais : 3 ressources
+      - Sciences : 2 ressources
+      - EMC : 2 ressources
+  · Hors programme attendu, sans cours : Arts : 1 ressource ; EPS : 1 ressource
 
 6ème
-  Présent : Histoire-Géographie (3), Physique-Chimie (1), SVT (2)
-  ✗ Manquant : Français, Mathématiques, Anglais, Technologie
+  ✓ Avec cours : Mathématiques (2), Histoire-Géographie (3), SVT (2), Physique-Chimie (1)
+  ✗ Pas de vrai cours (seulement exercices ou vidéos) :
+      - Français : 1 exercice, 3 ressources
+      - Anglais : 4 ressources
+      - EMC : 2 ressources
+  ✗ Aucune ressource : Technologie
+  · Hors programme attendu, sans cours : Arts : 1 ressource ; EPS : 1 ressource
 
 5ème
-  Présent : Histoire-Géographie (3), Physique-Chimie (2), SVT (2)
-  ✗ Manquant : Français, Mathématiques, Anglais, Technologie
+  ✓ Avec cours : Mathématiques (4), Histoire-Géographie (3), SVT (1), Physique-Chimie (2)
+  ✗ Pas de vrai cours (seulement exercices ou vidéos) :
+      - Français : 1 exercice, 3 ressources
+      - Anglais : 4 ressources
+      - Technologie : 1 ressource
+      - EMC : 2 ressources
+      - Espagnol : 3 ressources
+      - Allemand : 1 ressource
+  · Hors programme attendu, sans cours : Arts : 1 ressource ; EPS : 1 ressource
 
 4ème
-  Présent : Histoire-Géographie (3), Physique-Chimie (2), SVT (2)
-  ✗ Manquant : Français, Mathématiques, Anglais, Technologie
+  ✓ Avec cours : Mathématiques (4), Histoire-Géographie (3), SVT (1), Physique-Chimie (2)
+  ✗ Pas de vrai cours (seulement exercices ou vidéos) :
+      - Français : 1 exercice, 3 ressources
+      - Anglais : 4 ressources
+      - Technologie : 1 ressource
+      - EMC : 2 ressources
+      - Espagnol : 3 ressources
+      - Allemand : 1 ressource
+  · Hors programme attendu, sans cours : Arts : 1 ressource ; EPS : 1 ressource
 
 3ème
-  Présent : Histoire-Géographie (3), Physique-Chimie (2), SVT (2)
-  ✗ Manquant : Français, Mathématiques, Anglais, Technologie
+  ✓ Avec cours : Mathématiques (4), Histoire-Géographie (3), SVT (1), Physique-Chimie (2)
+  ✗ Pas de vrai cours (seulement exercices ou vidéos) :
+      - Français : 1 exercice, 3 ressources
+      - Anglais : 4 ressources
+      - Technologie : 1 ressource
+      - EMC : 2 ressources
+      - Espagnol : 1 exercice, 3 ressources
+      - Allemand : 1 ressource
+  · Hors programme attendu, sans cours : Arts : 1 ressource ; EPS : 1 ressource
 
 Seconde
-  Présent : Histoire-Géographie (3), Physique-Chimie (1), SVT (1)
-  ✗ Manquant : Français, Mathématiques, Anglais, SES, SNT
+  ✓ Avec cours : Mathématiques (3), Histoire-Géographie (5), EMC (1), Physique-Chimie (1)
+  ✗ Pas de vrai cours (seulement exercices ou vidéos) :
+      - Français : 4 ressources
+      - Anglais : 5 ressources
+      - Espagnol : 1 exercice, 3 ressources
+      - SVT : 1 vidéo, 3 ressources
+      - SES : 1 ressource
+      - SNT : 1 ressource
+  · Hors programme attendu, sans cours : Arts : 1 ressource ; Enseignements technologiques : 4 ressources ; EPS : 1 ressource ; Langues anciennes : 1 ressource
 
 Première
-  Présent : Histoire-Géographie (4), NSI (option) (1), Physique-Chimie (1), SVT (2)
-  ✗ Manquant : Français, Mathématiques, Anglais
-  ~ Partiel : Enseignement scientifique (en partie via SVT, Physique-Chimie)
+  ✓ Avec cours : Mathématiques (5), Histoire-Géographie (6), EMC (2), Physique-Chimie (1), NSI (option) (1)
+  ✗ Pas de vrai cours (seulement exercices ou vidéos) :
+      - Français : 4 ressources
+      - Anglais : 5 ressources
+      - Espagnol : 1 exercice, 3 ressources
+      - Enseignement scientifique : 1 ressource
+      - SVT : 2 vidéos, 3 ressources
+      - SES : 1 ressource
+      - HLP : 1 ressource
+  · Hors programme attendu, sans cours : Allemand : 1 ressource ; Arts : 1 ressource ; Enseignements technologiques : 4 ressources ; EPS : 2 ressources ; Langues anciennes : 1 ressource ; LLCER : 1 ressource ; Sciences de l'ingénieur : 1 ressource
 
 Terminale
-  Présent : Histoire-Géographie (5), Philosophie (1), Physique-Chimie (1), SVT (2)
-  ✗ Manquant : Mathématiques, Anglais, NSI (option)
-  ~ Partiel : Enseignement scientifique (en partie via SVT, Physique-Chimie)
+  ✓ Avec cours : Mathématiques (9), Histoire-Géographie (4), Philosophie (2), Physique-Chimie (1)
+  ✗ Pas de vrai cours (seulement exercices ou vidéos) :
+      - Anglais : 5 ressources
+      - Espagnol : 1 exercice, 3 ressources
+      - EMC : 1 ressource
+      - Enseignement scientifique : 1 ressource
+      - SVT : 1 vidéo, 3 ressources
+      - SES : 1 ressource
+      - NSI (option) : 1 ressource
+      - HLP : 1 ressource
+  · Hors programme attendu, sans cours : Allemand : 1 ressource ; Arts : 1 ressource ; Enseignements technologiques : 5 ressources ; EPS : 2 ressources ; Langues anciennes : 1 ressource ; LLCER : 1 ressource ; Sciences de l'ingénieur : 1 ressource
+
+MPSI
+  ✓ Avec cours : Mathématiques (4), Physique-Chimie (1), Informatique (1)
+  ✗ Aucune ressource : Sciences de l'ingénieur
+
+MP2I
+  ✓ Avec cours : Mathématiques (3), Informatique (1)
+  ✗ Pas de vrai cours (seulement exercices ou vidéos) :
+      - Physique-Chimie : 1 ressource
+  ✗ Aucune ressource : Sciences de l'ingénieur
+
+PCSI
+  ✓ Avec cours : Mathématiques (2), Physique-Chimie (2)
+  ✗ Aucune ressource : Informatique, Sciences de l'ingénieur
+
+PTSI
+  ✓ Avec cours : Mathématiques (1), Physique-Chimie (1), Sciences de l'ingénieur (1)
+  ✗ Aucune ressource : Informatique
+
+BCPST 1
+  ✓ Avec cours : aucun
+  ✗ Pas de vrai cours (seulement exercices ou vidéos) :
+      - Mathématiques : 1 ressource
+      - Physique-Chimie : 1 ressource
+      - SVT : 2 ressources
+  ✗ Aucune ressource : Informatique
+
+MP
+  ✓ Avec cours : Mathématiques (3), Physique-Chimie (2), Informatique (1)
+  Rien ne manque.
+
+MPI
+  ✓ Avec cours : Mathématiques (3)
+  ✗ Pas de vrai cours (seulement exercices ou vidéos) :
+      - Physique-Chimie : 1 exercice
+      - Informatique : 1 ressource
+
+PC
+  ✓ Avec cours : Mathématiques (2), Physique-Chimie (2)
+  ✗ Aucune ressource : Informatique
+
+PSI
+  ✓ Avec cours : Mathématiques (2), Physique-Chimie (1), Sciences de l'ingénieur (1)
+  ✗ Aucune ressource : Informatique
+
+PT
+  ✓ Avec cours : Mathématiques (1), Physique-Chimie (1), Sciences de l'ingénieur (1)
+  ✗ Aucune ressource : Informatique
+
+BCPST 2
+  ✓ Avec cours : aucun
+  ✗ Pas de vrai cours (seulement exercices ou vidéos) :
+      - Mathématiques : 2 exercices, 1 ressource
+      - SVT : 1 exercice, 2 ressources
+  ✗ Aucune ressource : Physique-Chimie, Informatique
+
+ECG 1
+  ✓ Avec cours : aucun
+  ✗ Pas de vrai cours (seulement exercices ou vidéos) :
+      - Mathématiques : 1 ressource
+      - ESH : 2 ressources
+  ✗ Aucune ressource : Histoire-Géographie, Anglais, Philosophie
+
+ECG 2
+  ✓ Avec cours : aucun
+  ✗ Pas de vrai cours (seulement exercices ou vidéos) :
+      - Mathématiques : 2 exercices, 1 ressource
+      - ESH : 1 exercice, 2 ressources
+  ✗ Aucune ressource : Histoire-Géographie, Anglais, Philosophie
+
+Hypokhâgne
+  ✓ Avec cours : aucun
+  ✗ Pas de vrai cours (seulement exercices ou vidéos) :
+      - Français : 1 ressource
+      - Philosophie : 1 ressource
+      - Histoire-Géographie : 1 ressource
+  ✗ Aucune ressource : Anglais, Langues anciennes
+
+Khâgne
+  ✓ Avec cours : aucun
+  ✗ Pas de vrai cours (seulement exercices ou vidéos) :
+      - Français : 1 ressource
+      - Philosophie : 1 ressource
+      - Histoire-Géographie : 1 ressource
+  ✗ Aucune ressource : Anglais, Langues anciennes
 
 L1
-  Présent : Physique (1)
-  (pas de programme fixe : à compléter selon les filières visées)
+  ✓ Avec cours : Mathématiques (4), Physique-Chimie (2), Informatique (1), Économie-Gestion (1)
+  ✗ Pas de vrai cours (seulement exercices ou vidéos) :
+      - Sciences de l'ingénieur : 1 ressource
+      - Lettres et sciences humaines : 1 ressource
 
 L2
-  Présent : aucune
-  ✗ Aucune ressource
+  ✓ Avec cours : Mathématiques (3), Informatique (1), Économie-Gestion (1)
+  ✗ Pas de vrai cours (seulement exercices ou vidéos) :
+      - Physique-Chimie : 1 ressource
+      - Sciences de l'ingénieur : 1 ressource
+      - Lettres et sciences humaines : 1 ressource
 
 L3
-  Présent : aucune
-  ✗ Aucune ressource
+  ✓ Avec cours : Mathématiques (2), Physique-Chimie (1), Informatique (1)
+  ✗ Pas de vrai cours (seulement exercices ou vidéos) :
+      - Économie-Gestion : 1 ressource
+      - Sciences de l'ingénieur : 1 ressource
+      - Lettres et sciences humaines : 1 ressource
 
 M1
-  Présent : aucune
-  ✗ Aucune ressource
+  ✓ Avec cours : Mathématiques (3), Physique-Chimie (1), Informatique (4), Économie-Gestion (1)
+  ✗ Pas de vrai cours (seulement exercices ou vidéos) :
+      - Sciences de l'ingénieur : 1 ressource
 
 M2
-  Présent : aucune
-  ✗ Aucune ressource
+  ✓ Avec cours : Mathématiques (1), Physique-Chimie (1), Informatique (2)
+  ✗ Pas de vrai cours (seulement exercices ou vidéos) :
+      - Économie-Gestion : 1 ressource
+      - Sciences de l'ingénieur : 1 ressource
 
-Total : 51 cours manquants.
+RÉCAPITULATIF PAR MATIÈRE (niveaux sans vrai cours)
+  Anglais (16) : CP, CE1, CE2, CM1, CM2, 6ème, 5ème, 4ème, 3ème, Seconde, Première, Terminale, ECG 1, ECG 2, Hypokhâgne, Khâgne
+  Français (13) : CP, CE1, CE2, CM1, CM2, 6ème, 5ème, 4ème, 3ème, Seconde, Première, Hypokhâgne, Khâgne
+  EMC (10) : CP, CE1, CE2, CM1, CM2, 6ème, 5ème, 4ème, 3ème, Terminale
+  Mathématiques (9) : CP, CE1, CE2, CM1, CM2, BCPST 1, BCPST 2, ECG 1, ECG 2
+  Informatique (8) : PCSI, PTSI, BCPST 1, MPI, PC, PSI, PT, BCPST 2
+  Sciences de l'ingénieur (8) : MPSI, MP2I, PCSI, L1, L2, L3, M1, M2
+  Espagnol (6) : 5ème, 4ème, 3ème, Seconde, Première, Terminale
+  Physique-Chimie (5) : MP2I, BCPST 1, MPI, BCPST 2, L2
+  SVT (5) : Seconde, Première, Terminale, BCPST 1, BCPST 2
+  Histoire-Géographie (4) : ECG 1, ECG 2, Hypokhâgne, Khâgne
+  Philosophie (4) : ECG 1, ECG 2, Hypokhâgne, Khâgne
+  Sciences (4) : CE1, CE2, CM1, CM2
+  Technologie (4) : 6ème, 5ème, 4ème, 3ème
+  Allemand (3) : 5ème, 4ème, 3ème
+  Lettres et sciences humaines (3) : L1, L2, L3
+  SES (3) : Seconde, Première, Terminale
+  Économie-Gestion (2) : L3, M2
+  Enseignement scientifique (2) : Première, Terminale
+  ESH (2) : ECG 1, ECG 2
+  HLP (2) : Première, Terminale
+  Langues anciennes (2) : Hypokhâgne, Khâgne
+  NSI (option) (1) : Terminale
+  SNT (1) : Seconde
+
+Total : 117 cours manquants (95 avec seulement exercices ou vidéos, 22 sans aucune ressource).

@@ -63,6 +63,15 @@ mais n'apparaît plus dans les applications et ses erreurs ne bloquent plus la g
 - Pour la republier, retire le statut (ou mets `"actif"`).
 - `node tools/build-catalog.mjs --check --archives` liste toutes les ressources archivées.
 
+### Lister les cours manquants
+
+```bash
+node tools/missing-courses.mjs   # régénère cours-manquants.txt
+```
+
+Niveau par niveau, les matières du programme sans **vrai cours** (nature `cours`, page ou document, hors vidéo) :
+celles qui n'ont que des exercices ou des vidéos, et celles qui n'ont rien. Le programme attendu est dans le script.
+
 ### Vérifier les liens
 
 ```bash
