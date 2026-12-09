@@ -1017,118 +1017,39 @@ button {
   color: var(--seal);
 }
 
-.thanks-ornament {
-  margin: 34px 0 26px;
-  text-align: center;
-  color: var(--sepia-soft);
-  font-size: 1.3rem;
-  letter-spacing: 0.6em;
-}
-
-.thanks-ornament::before,
-.thanks-ornament::after {
-  content: "";
-  display: inline-block;
-  width: 22%;
-  height: 1px;
-  margin: 0 14px;
-  vertical-align: middle;
-  background: var(--paper-line);
-}
-
-.thanks-toc {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 2px 26px;
-  font-style: italic;
-  line-height: 2;
-}
-
-.thanks-toc a {
-  color: var(--sepia);
-  text-decoration: none;
-  border-bottom: 1px solid transparent;
-  white-space: nowrap;
-}
-
-.thanks-toc a:hover {
-  color: var(--seal);
-  border-bottom-color: currentColor;
-}
-
-.thanks-section {
-  margin-top: 40px;
-  scroll-margin-top: 20px;
-}
-
-.thanks-section h2 {
-  margin: 0 0 6px;
-  font-family: var(--serif);
-  font-weight: 400;
-  font-size: 1.55rem;
-  font-variant: small-caps;
-  letter-spacing: 0.04em;
-  color: var(--sepia);
-}
-
-.thanks-section h2 small {
-  margin-left: 10px;
-  font-size: 0.85rem;
-  font-variant: normal;
-  font-style: italic;
-  letter-spacing: 0;
-  color: var(--sepia-soft);
-}
-
 .thanks-list {
-  margin: 0;
+  margin: 26px 0 0;
   padding: 0;
   list-style: none;
-  columns: 2 300px;
-  column-gap: 44px;
 }
 
 .thanks-list li {
-  break-inside: avoid;
-  padding: 7px 0;
+  position: relative;
+  padding: 12px 0 12px 30px;
+  border-bottom: 1px dotted var(--paper-line);
 }
 
-.thanks-line {
-  display: flex;
-  align-items: baseline;
-  gap: 6px;
+.thanks-list li:last-child {
+  border-bottom: 0;
 }
 
-.thanks-line::after {
-  content: "";
-  order: 1;
-  flex: 1;
-  min-width: 16px;
-  border-bottom: 1px dotted var(--sepia-soft);
-  transform: translateY(-4px);
+.thanks-list li::before {
+  content: "❧";
+  position: absolute;
+  left: 0;
+  top: 12px;
+  color: var(--seal);
 }
 
 .thanks-name {
-  flex: 0 1 auto;
-  max-width: 68%;
-  color: var(--sepia);
+  color: var(--seal);
+  font-weight: 700;
   text-decoration: none;
 }
 
 .thanks-name:hover {
-  color: var(--seal);
   text-decoration: underline;
   text-underline-offset: 3px;
-}
-
-.thanks-levels {
-  order: 2;
-  font-style: italic;
-  font-size: 0.92rem;
-  min-width: 0;
-  text-align: right;
-  color: var(--sepia-soft);
 }
 
 .thanks-meta {
