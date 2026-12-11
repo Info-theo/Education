@@ -5,3 +5,8 @@ out/
 
 # Généré par tools/export-supabase.mjs
 supabase/seed.sql
+
+# Clés et variables locales (Supabase…) : jamais commitées
+.env
+.env.local
+.env.*.local

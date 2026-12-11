@@ -62,5 +62,21 @@
     "source": "ARTE",
     "url": "https://www.arte.tv/fr/videos/RC-014036/le-dessous-des-cartes/",
     "titrePage": "Le dessous des cartes - Info et société | ARTE"
+  },
+  {
+    "titre": "Jeux d'histoire-géographie : quiz et cartes en ligne",
+    "type": "link",
+    "nature": "exercices",
+    "source": "jeuxpedago.com",
+    "url": "https://www.jeuxpedago.com/jeux-HISTOIRE-GeO-_pageid232.html",
+    "titrePage": "Jeux d'histoire-géo en ligne : quiz et cartes | jeuxpedago.com"
+  },
+  {
+    "titre": "Afterclasse : fiches de révision et quiz d'histoire-géographie",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Afterclasse (Lelivrescolaire.fr)",
+    "url": "https://www.afterclasse.fr/",
+    "titrePage": "Soutien scolaire: Exercices et fiches de révision pour collège / lycée"
   }
 ]

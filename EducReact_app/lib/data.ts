@@ -1,6 +1,6 @@
 import path from "path";
 import { loadCatalog as loadSharedCatalog, printIssues } from "../../tools/catalog.mjs";
-import type { Etablissement, Resource, StyleCatalog } from "../types/resources";
+import type { ColorPalette, Etablissement, Resource, ResourceNature, StyleCatalog } from "../types/resources";
 
 /**
  * Dossier des ressources (JSON des cours), partagé avec l'app Flutter.
@@ -10,16 +10,40 @@ export const resourcesDir = process.env.RESOURCES_DIR
   ? path.resolve(process.env.RESOURCES_DIR)
   : path.join(process.cwd(), "..", "Resources");
 
-/**
- * Charge le catalogue via le module partagé tools/catalog.mjs (même logique que l'app Flutter).
- * Les ressources invalides sont écartées ; les erreurs sont affichées dans la console du serveur.
- */
-export function loadCatalog(): {
+export interface CatalogData {
   resources: Resource[];
   levelOrder: string[];
   styleData: StyleCatalog;
   etablissements: Etablissement[];
-} {
+}
+
+const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL;
+const SUPABASE_KEY = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY ?? process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+
+/** Supabase si l'URL et la clé publique sont définies (sauf DATA_SOURCE=json), sinon les JSON de Resources/. */
+export const dataSource: "supabase" | "json" =
+  SUPABASE_URL && SUPABASE_KEY && process.env.DATA_SOURCE !== "json" ? "supabase" : "json";
+
+/** Ordre d'affichage des types d'établissement (comme dans etablissements.json). */
+const ORDRE_TYPES = ["Grandes écoles", "Universités", "Universités numériques", "Lycées et collèges", "Académies", "Autres"];
+
+/** Durée de cache des lectures Supabase côté serveur (ISR si le site n'est pas exporté en statique). */
+const REVALIDATE_SECONDS = 3600;
+
+let cache: Promise<CatalogData> | null = null;
+
+/**
+ * Charge le catalogue. Une seule lecture par build : les quatre pages partagent le résultat.
+ * Avec Supabase : la vue « catalogue » (une ligne par ressource × classe × matière) et les référentiels.
+ */
+export function loadCatalog(): Promise<CatalogData> {
+  cache ??= dataSource === "supabase" ? loadFromSupabase() : Promise.resolve(loadFromJson());
+  return cache;
+}
+
+/* ---------- JSON (Resources/) ---------- */
+
+function loadFromJson(): CatalogData {
   const { catalog, issues } = loadSharedCatalog(resourcesDir);
   printIssues(issues, { warnings: false });
 
@@ -28,5 +52,99 @@ export function loadCatalog(): {
     levelOrder: catalog.ordreNiveaux,
     styleData: { ...catalog.styles, ordreNiveaux: catalog.ordreNiveaux },
     etablissements: catalog.etablissements,
+  };
+}
+
+/* ---------- Supabase (API REST, lecture publique) ---------- */
+
+interface CatalogueRow {
+  id: number;
+  url: string;
+  titre: string;
+  type: Resource["type"];
+  nature: ResourceNature;
+  chapitre: string | null;
+  parties: { titre: string; url: string }[] | null;
+  niveau: string;
+  niveau_ordre: number;
+  matiere: string;
+  source: string | null;
+  etablissement: string | null;
+}
+
+interface RefRow {
+  nom: string;
+  icone: string | null;
+  couleurs: ColorPalette | null;
+}
+
+/** Lit toutes les lignes d'une table ou d'une vue, par pages de 1 000 (limite par défaut de l'API). */
+async function selectAll<T>(table: string, query: string): Promise<T[]> {
+  const rows: T[] = [];
+  const PAGE = 1000;
+  for (let from = 0; ; from += PAGE) {
+    const res = await fetch(`${SUPABASE_URL}/rest/v1/${table}?${query}`, {
+      headers: { apikey: SUPABASE_KEY!, Range: `${from}-${from + PAGE - 1}` },
+      next: { revalidate: REVALIDATE_SECONDS },
+    });
+    if (!res.ok) throw new Error(`Supabase : lecture de « ${table} » impossible (HTTP ${res.status}) : ${await res.text()}`);
+    const page = (await res.json()) as T[];
+    rows.push(...page);
+    if (page.length < PAGE) return rows;
+  }
+}
+
+async function loadFromSupabase(): Promise<CatalogData> {
+  const [lignes, niveaux, matieres, etablissements] = await Promise.all([
+    selectAll<CatalogueRow>(
+      "catalogue",
+      "select=id,url,titre,type,nature,chapitre,parties,niveau,niveau_ordre,matiere,source,etablissement&order=niveau_ordre,matiere,id"
+    ),
+    selectAll<RefRow & { ordre: number }>("niveaux", "select=nom,ordre,icone,couleurs&order=ordre"),
+    selectAll<RefRow>("matieres", "select=nom,icone,couleurs&order=nom"),
+    selectAll<Etablissement & { id: number }>("etablissements", "select=id,nom,type&order=id"),
+  ]);
+
+  const resources: Resource[] = lignes.map((r) => ({
+    niveau: r.niveau,
+    matiere: r.matiere,
+    chapitre: r.chapitre ?? "",
+    titre: r.titre,
+    type: r.type,
+    nature: r.nature,
+    source: r.source ?? "",
+    url: r.url,
+    ...(r.parties?.length ? { sousRessources: r.parties } : {}),
+    ...(r.etablissement ? { etablissements: [r.etablissement] } : {}),
+    // Un seul « cours » par classe et matière : garde le comportement des onglets de cours.
+    sourceFile: `${r.niveau}/${r.matiere}/cours.json`,
+    courseLabel: "cours.json",
+  }));
+
+  const toMap = (rows: RefRow[], key: "icone" | "couleurs") =>
+    Object.fromEntries(rows.filter((r) => r[key]).map((r) => [r.nom, r[key]]));
+
+  const levelOrder = niveaux.map((n) => n.nom);
+  const avecRessources = new Set(lignes.map((r) => r.etablissement).filter(Boolean));
+  const rang = (t: string) => (ORDRE_TYPES.includes(t) ? ORDRE_TYPES.indexOf(t) : ORDRE_TYPES.length);
+
+  console.log(`Catalogue lu depuis Supabase : ${resources.length} lignes, ${new Set(lignes.map((r) => r.id)).size} ressources.`);
+
+  return {
+    resources,
+    levelOrder,
+    styleData: {
+      ordreNiveaux: levelOrder,
+      niveaux: toMap(niveaux, "couleurs") as Record<string, ColorPalette>,
+      matieres: toMap(matieres, "couleurs") as Record<string, ColorPalette>,
+      icons: {
+        niveaux: toMap(niveaux, "icone") as Record<string, string>,
+        matieres: toMap(matieres, "icone") as Record<string, string>,
+      },
+    },
+    etablissements: etablissements
+      .filter((e) => avecRessources.has(e.nom))
+      .sort((a, b) => rang(a.type) - rang(b.type) || a.id - b.id)
+      .map(({ nom, type }) => ({ nom, type })),
   };
 }

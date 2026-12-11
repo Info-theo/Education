@@ -135,8 +135,8 @@ function description(s: Site) {
   return texte.charAt(0).toLocaleUpperCase("fr") + texte.slice(1);
 }
 
-export default function ThanksPage() {
-  const { resources, levelOrder } = loadCatalog();
+export default async function ThanksPage() {
+  const { resources, levelOrder } = await loadCatalog();
   const sites = groupSites(resources, levelOrder);
   const nbSites = new Set(sites.map((s) => s.hote)).size;
 

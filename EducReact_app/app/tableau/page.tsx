@@ -5,8 +5,8 @@ export const metadata = {
   title: "Tableau des ressources · Ressources pédagogiques",
 };
 
-export default function TablePage() {
-  const { resources, levelOrder, styleData } = loadCatalog();
+export default async function TablePage() {
+  const { resources, levelOrder, styleData } = await loadCatalog();
 
   return <TablePageClient resources={resources} levelOrder={levelOrder} styleData={styleData} />;
 }

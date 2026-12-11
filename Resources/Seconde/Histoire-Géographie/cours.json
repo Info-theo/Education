@@ -78,5 +78,36 @@
     "source": "Yann Bouvier (professeur d'histoire-géographie)",
     "url": "https://yann-bouvier.jimdofree.com/2nde/geographie/",
     "titrePage": "COURS DE GÉOGRAPHIE - SECONDE - Cours d'Histoire Géographie et HGGSP en lycée"
+  },
+  {
+    "titre": "Cours d'histoire-géographie de Seconde (Anton Manrubia)",
+    "type": "link",
+    "nature": "cours",
+    "source": "Anton Manrubia (professeur d'histoire-géographie)",
+    "url": "https://antonmanrubia.jimdofree.com/seconde/",
+    "titrePage": "Programme de Seconde générale en Histoire-géographie - Site de Anton Manrubia !"
+  },
+  {
+    "titre": "Cours d'histoire-géographie de Seconde : fiches, diaporamas, cours rédigés (Florian Nicolas)",
+    "type": "link",
+    "nature": "cours",
+    "source": "Florian Nicolas (professeur d'histoire-géographie)",
+    "url": "https://www.florian-nicolas.fr/seconde-7/",
+    "titrePage": "Seconde 7 | Cours d’Histoire Géographie de Florian Nicolas"
+  },
+  {
+    "titre": "Afterclasse : fiches de révision et quiz d'histoire-géographie",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Afterclasse (Lelivrescolaire.fr)",
+    "url": "https://www.afterclasse.fr/",
+    "titrePage": "Soutien scolaire: Exercices et fiches de révision pour collège / lycée"
+  },
+  {
+    "titre": "T'as qui en Histoire ? : podcast d'histoire",
+    "type": "link",
+    "nature": "ressource",
+    "source": "T'as qui en Histoire ? (Stéphane Genêt)",
+    "url": "https://podcast.ausha.co/t-as-qui-en-histoire"
   }
 ]

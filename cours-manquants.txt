@@ -1,5 +1,5 @@
 COURS MANQUANTS
-Généré le 09/12/2026 par tools/missing-courses.mjs à partir de Resources/.
+Généré le 11/12/2026 par tools/missing-courses.mjs à partir de Resources/.
 
 Une matière n'est couverte que si elle a au moins un vrai cours (nature « cours », page ou
 document, hors vidéo). Les exercices seuls, les vidéos et les ressources générales (Lumni…)
@@ -99,7 +99,7 @@ CM2
   · Hors programme attendu, sans cours : Arts : 1 ressource ; EPS : 1 ressource
 
 Seconde
-  ✓ Avec cours : Mathématiques (3), Histoire-Géographie (5), EMC (1), Physique-Chimie (1)
+  ✓ Avec cours : Mathématiques (3), Histoire-Géographie (7), EMC (1), Physique-Chimie (1)
   ✗ Pas de vrai cours (seulement exercices ou vidéos) :
       - Français : 4 ressources
       - Anglais : 5 ressources
@@ -110,7 +110,7 @@ Seconde
   · Hors programme attendu, sans cours : Arts : 1 ressource ; Enseignements technologiques : 4 ressources ; EPS : 1 ressource ; Langues anciennes : 1 ressource
 
 Première
-  ✓ Avec cours : Mathématiques (5), Histoire-Géographie (6), EMC (2), Physique-Chimie (1), NSI (option) (1)
+  ✓ Avec cours : Mathématiques (5), Histoire-Géographie (8), EMC (2), Physique-Chimie (1), NSI (option) (1)
   ✗ Pas de vrai cours (seulement exercices ou vidéos) :
       - Français : 4 ressources
       - Anglais : 5 ressources
@@ -122,7 +122,7 @@ Première
   · Hors programme attendu, sans cours : Allemand : 1 ressource ; Arts : 1 ressource ; Enseignements technologiques : 4 ressources ; EPS : 2 ressources ; Langues anciennes : 1 ressource ; LLCER : 1 ressource ; Sciences de l'ingénieur : 1 ressource
 
 Terminale
-  ✓ Avec cours : Mathématiques (9), Histoire-Géographie (4), Philosophie (2), Physique-Chimie (1)
+  ✓ Avec cours : Mathématiques (9), Histoire-Géographie (6), Philosophie (2), Physique-Chimie (1)
   ✗ Pas de vrai cours (seulement exercices ou vidéos) :
       - Anglais : 5 ressources
       - Espagnol : 1 exercice, 3 ressources

@@ -155,3 +155,15 @@ Ce qu'il fait des JSON :
   n'est pas une URL web.
 
 Tant que le site lit encore les JSON, ceux-ci restent la référence : modifier `Resources/`, puis relancer l'import.
+
+## Lecture par le site React
+
+`EducReact_app/lib/data.ts` lit Supabase quand `NEXT_PUBLIC_SUPABASE_URL` et
+`NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` sont définies (fichier `EducReact_app/.env.local`, jamais commité ;
+variables d'environnement du projet sur Vercel). Sinon, ou avec `DATA_SOURCE=json`, il lit `Resources/` comme avant.
+
+- Une seule lecture par build, partagée par les quatre pages : la vue `catalogue` et les référentiels
+  (niveaux, matières avec couleurs et icônes, établissements), par pages de 1 000 lignes.
+- Les lectures sont mises en cache une heure (`revalidate`) : utile dès que le site tourne sur Vercel sans
+  export statique ; avec l'export statique (GitHub Pages), les données sont figées au build.
+- Le build affiche « Catalogue lu depuis Supabase : … » quand la base est utilisée.

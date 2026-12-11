@@ -38,5 +38,13 @@
     "source": "Seterra",
     "url": "https://www.seterra.com/fr/",
     "titrePage": "Apprenez la géographie - Seterra"
+  },
+  {
+    "titre": "Jeux d'histoire-géographie : quiz et cartes en ligne",
+    "type": "link",
+    "nature": "exercices",
+    "source": "jeuxpedago.com",
+    "url": "https://www.jeuxpedago.com/jeux-HISTOIRE-GeO-_pageid232.html",
+    "titrePage": "Jeux d'histoire-géo en ligne : quiz et cartes | jeuxpedago.com"
   }
 ]
