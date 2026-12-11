@@ -1,7 +1,6 @@
-// Page « Remerciements » : une lettre qui remercie chaque site ou auteur dont
-// les ressources sont référencées (« Merci Lumni pour ses cours de… du CP au
-// lycée »). Générée à partir du catalogue : un nouveau site ajouté dans
-// Resources/ y apparaît automatiquement.
+// Page « Remerciements » : la liste sobre des sites et auteurs dont les ressources
+// sont référencées, chacun avec ses matières et ses niveaux. Générée à partir du
+// catalogue : un nouveau site ajouté dans Resources/ y apparaît automatiquement.
 import Link from "next/link";
 import { loadCatalog } from "../../lib/data";
 import type { Resource } from "../../types/resources";
@@ -130,6 +129,12 @@ function matieresPhrase(site: Site) {
   return `${quoi} ${joinFr(liste.map(de))}`;
 }
 
+/** « Cours de mathématiques, de la 6ème à la 3ème » */
+function description(s: Site) {
+  const texte = `${matieresPhrase(s).replace(/^ses /, "")}, ${niveauxPhrase(s.niveaux)}`;
+  return texte.charAt(0).toLocaleUpperCase("fr") + texte.slice(1);
+}
+
 export default function ThanksPage() {
   const { resources, levelOrder } = loadCatalog();
   const sites = groupSites(resources, levelOrder);
@@ -142,57 +147,34 @@ export default function ThanksPage() {
           ← Version guidée
         </Link>
         <Link href="/tableau" className="switch-link">
-          📋 Tableau
+          Tableau
         </Link>
       </nav>
 
-      <article className="thanks-letter">
-        <div className="thanks-stamp" aria-hidden="true">
-          <strong>{nbSites}</strong>
-          <span>sites</span>
-          <br />
-          <span>merci</span>
-        </div>
-
-        <p className="thanks-place">Ressources pédagogiques, du CP à la fac</p>
-        <h1 className="thanks-title">Lettre de remerciements</h1>
-
-        <p className="thanks-salutation">À toutes celles et ceux qui partagent leurs cours,</p>
-        <p className="thanks-dropcap">
-          Ce catalogue ne contient aucun cours. Il n&apos;existe que grâce à vous : professeurs qui publiez vos
-          fiches le soir, associations, universités, écoles et médias publics qui ouvrez vos ressources à tous. Les{" "}
-          {resources.length} ressources réunies ici, de {nbSites} sites, sont le fruit de votre travail.
-        </p>
+      <article className="thanks-page">
+        <h1>Remerciements</h1>
         <p>
-          Grâce à vous, un élève qui bloque sur un chapitre trouve une autre explication, une vidéo, un exercice
-          corrigé, sans payer ni créer de compte. Ce que vous partagez librement aide chaque jour des élèves que vous
-          ne rencontrerez jamais.
+          Ce catalogue ne contient aucun cours : il renvoie vers les ressources que des professeurs, des
+          associations, des universités et des médias publics partagent librement. Merci à eux pour les{" "}
+          {resources.length} ressources de {nbSites} sites référencées ici.
         </p>
-        <p>Alors, à chacun d&apos;entre vous :</p>
 
         <ul className="thanks-list">
           {sites.map((s) => (
             <li key={s.nom}>
-              Merci{" "}
               <a href={s.lien} target="_blank" rel="noreferrer" className="thanks-name">
                 {s.nom}
-              </a>{" "}
-              pour {matieresPhrase(s)}, {niveauxPhrase(s.niveaux)}.
+              </a>
               <span className="thanks-meta">
-                {s.hote} · {s.ressources} ressource{s.ressources > 1 ? "s" : ""}
+                {description(s)} · {s.hote} · {s.ressources} ressource{s.ressources > 1 ? "s" : ""}
               </span>
             </li>
           ))}
         </ul>
 
-        <p className="thanks-signature">
-          Avec toute notre reconnaissance,
-          <span>L&apos;équipe Ressources pédagogiques</span>
-        </p>
-
-        <p className="thanks-postscript">
-          P.-S. Les contenus restent la propriété de leurs auteurs : pour toute réutilisation, référez-vous aux
-          conditions de chaque site.
+        <p className="thanks-note">
+          Les contenus restent la propriété de leurs auteurs : pour toute réutilisation, référez-vous aux conditions
+          de chaque site.
         </p>
       </article>
     </main>

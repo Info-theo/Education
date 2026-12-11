@@ -939,176 +939,55 @@ button {
   opacity: 0.8;
 }
 
-/* ---------- Page « Remerciements » : une lettre ---------- */
+/* ---------- Page « Remerciements » ---------- */
 
 .thanks-shell {
-  --paper: #fffdf7;
-  --paper-line: #eadfc8;
-  --sepia: #5b4630;
-  --sepia-soft: #8a7358;
-  --seal: #b4432f;
-  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
-  max-width: 860px;
+  max-width: 760px;
 }
 
 .thanks-nav {
   display: flex;
   justify-content: space-between;
-  align-items: center;
   flex-wrap: wrap;
   gap: 10px;
+  margin-bottom: 24px;
 }
 
-.thanks-letter {
-  position: relative;
-  background: var(--paper);
-  border: 1px solid var(--paper-line);
-  border-radius: 6px;
-  box-shadow: 0 1px 0 #fff inset, 0 24px 48px rgba(91, 70, 48, 0.12), 0 2px 6px rgba(91, 70, 48, 0.08);
-  padding: clamp(28px, 6vw, 64px) clamp(22px, 7vw, 80px);
-  color: var(--sepia);
-  font-family: var(--serif);
-  font-size: 1.08rem;
-  line-height: 1.75;
+.thanks-page h1 {
+  margin: 0 0 12px;
+  font-size: 1.8rem;
 }
 
-.thanks-letter::before {
-  content: "";
-  position: absolute;
-  inset: 10px;
-  border: 1px solid var(--paper-line);
-  border-radius: 3px;
-  pointer-events: none;
-}
-
-.thanks-stamp {
-  position: absolute;
-  top: clamp(18px, 4vw, 34px);
-  right: clamp(18px, 4vw, 34px);
-  width: 92px;
-  padding: 10px 6px;
-  text-align: center;
-  background: #fff;
-  border: 2px dashed var(--seal);
-  outline: 4px solid #fff;
-  color: var(--seal);
-  transform: rotate(4deg);
-  font-family: var(--serif);
-  line-height: 1.15;
-}
-
-.thanks-stamp strong {
-  display: block;
-  font-size: 1.7rem;
-}
-
-.thanks-stamp span {
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.thanks-place {
-  margin: 0 0 28px;
-  font-style: italic;
-  color: var(--sepia-soft);
-}
-
-.thanks-title {
-  margin: 0 0 22px;
-  padding-right: 110px;
-  font-family: var(--serif);
-  font-weight: 400;
-  font-size: clamp(2rem, 5vw, 2.8rem);
-  line-height: 1.15;
-  color: var(--sepia);
-}
-
-.thanks-letter p {
-  margin: 0 0 16px;
-}
-
-.thanks-letter .thanks-salutation {
-  font-style: italic;
-}
-
-.thanks-dropcap::first-letter {
-  float: left;
-  font-size: 3.4em;
-  line-height: 0.9;
-  padding: 6px 8px 0 0;
-  color: var(--seal);
-}
-
-.thanks-signature {
-  margin-top: 28px;
-  text-align: right;
-  font-style: italic;
-}
-
-.thanks-signature span {
-  display: block;
-  font-size: 1.5rem;
-  color: var(--seal);
+.thanks-page p {
+  margin: 0 0 12px;
+  line-height: 1.6;
 }
 
 .thanks-list {
-  margin: 26px 0 0;
+  margin: 24px 0;
   padding: 0;
   list-style: none;
+  border-top: 1px solid var(--line);
 }
 
 .thanks-list li {
-  position: relative;
-  padding: 12px 0 12px 30px;
-  border-bottom: 1px dotted var(--paper-line);
-}
-
-.thanks-list li:last-child {
-  border-bottom: 0;
-}
-
-.thanks-list li::before {
-  content: "❧";
-  position: absolute;
-  left: 0;
-  top: 12px;
-  color: var(--seal);
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+  line-height: 1.5;
 }
 
 .thanks-name {
-  color: var(--seal);
-  font-weight: 700;
-  text-decoration: none;
-}
-
-.thanks-name:hover {
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  font-weight: 600;
+  color: inherit;
 }
 
 .thanks-meta {
   display: block;
-  font-size: 0.8rem;
-  color: var(--sepia-soft);
+  font-size: 0.85rem;
+  color: var(--muted);
 }
 
-.thanks-postscript {
-  margin-top: 44px;
-  padding-top: 18px;
-  border-top: 1px solid var(--paper-line);
-  font-size: 0.95rem;
-  font-style: italic;
-  color: var(--sepia-soft);
-}
-
-@media (max-width: 560px) {
-  .thanks-stamp {
-    position: static;
-    margin: 0 0 18px auto;
-  }
-
-  .thanks-title {
-    padding-right: 0;
-  }
+.thanks-note {
+  font-size: 0.9rem;
+  color: var(--muted);
 }
