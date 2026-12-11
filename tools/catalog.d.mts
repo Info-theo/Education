@@ -26,6 +26,8 @@ export interface CatalogResource {
   /** Titre attendu de la page, vérifié par tools/check-links.mjs. */
   titrePage?: string;
   sousRessources?: CatalogSubResource[];
+  /** Établissements (écoles, universités, lycées…) d'après Resources/etablissements.json. */
+  etablissements?: string[];
   sourceFile: string;
   courseLabel: string;
 }
@@ -48,7 +50,15 @@ export interface Catalog {
     matieres?: Record<string, CatalogPalette>;
     icons?: { niveaux?: Record<string, string>; matieres?: Record<string, string> };
   };
+  /** Établissements ayant au moins une ressource, dans l'ordre d'affichage. */
+  etablissements: CatalogEtablissement[];
   resources: CatalogResource[];
+}
+
+export interface CatalogEtablissement {
+  nom: string;
+  /** « Grandes écoles », « Universités », « Lycées et collèges »… */
+  type: string;
 }
 
 export type CatalogNature = "cours" | "exercices" | "ressource";

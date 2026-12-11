@@ -38,4 +38,12 @@ export interface Resource {
   url: string;
   sourceFile?: string;
   courseLabel?: string;
+  /** Établissements (écoles, universités, lycées…) d'après Resources/etablissements.json. */
+  etablissements?: string[];
+}
+
+/** Établissement proposé dans le filtre, regroupé par type (« Grandes écoles »…). */
+export interface Etablissement {
+  nom: string;
+  type: string;
 }

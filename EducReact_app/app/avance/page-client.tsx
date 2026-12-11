@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState, type CSSProperties } from "react";
 import { rateUrl, suggestUrl } from "../../lib/feedback";
 import { KINDS, kindInfo, matchesKind, natureOf, type Kind } from "../../lib/kinds";
 import Link from "next/link";
-import type { ColorPalette, Resource, StyleCatalog } from "../../types/resources";
+import type { ColorPalette, Etablissement, Resource, StyleCatalog } from "../../types/resources";
 
 const fallbackPalette: Required<ColorPalette> = {
   base: "#fff5f5",
@@ -19,15 +19,39 @@ export default function PageClient({
   resources,
   levelOrder = [],
   styleData = {},
+  etablissements = [],
 }: {
   resources: Resource[];
   levelOrder?: string[];
   styleData?: StyleCatalog;
+  etablissements?: Etablissement[];
 }) {
   const [selectedNiveaux, setSelectedNiveaux] = useState<string[]>([]);
   const [selectedMatieres, setSelectedMatieres] = useState<string[]>([]);
   const [selectedCourseFiles, setSelectedCourseFiles] = useState<string[]>([]);
   const [selectedKinds, setSelectedKinds] = useState<Kind[]>([]);
+  const [selectedEtabs, setSelectedEtabs] = useState<string[]>([]);
+
+  /** Ressources de l'établissement choisi (toutes si aucun). */
+  const ressourcesEtab = useMemo(
+    () =>
+      selectedEtabs.length === 0
+        ? resources
+        : resources.filter((r) => r.etablissements?.some((e) => selectedEtabs.includes(e))),
+    [resources, selectedEtabs]
+  );
+
+  /** Établissements regroupés par type, avec leur nombre de ressources pour les classes choisies. */
+  const etabGroups = useMemo(() => {
+    const groups = new Map<string, { nom: string; count: number }[]>();
+    for (const e of etablissements) {
+      const count = resources.filter(
+        (r) => r.etablissements?.includes(e.nom) && (selectedNiveaux.length === 0 || selectedNiveaux.includes(r.niveau))
+      ).length;
+      groups.set(e.type, [...(groups.get(e.type) ?? []), { nom: e.nom, count }]);
+    }
+    return [...groups.entries()];
+  }, [etablissements, resources, selectedNiveaux]);
 
   const niveaux = useMemo(() => {
     const unique = [...new Set(resources.map((r) => r.niveau))];
@@ -57,11 +81,11 @@ export default function PageClient({
   const matieres = useMemo(
     () =>
       [...new Set(
-        resources
+        ressourcesEtab
           .filter((r) => selectedNiveaux.length === 0 || selectedNiveaux.includes(r.niveau))
           .map((r) => r.matiere)
       )].sort(),
-    [resources, selectedNiveaux]
+    [ressourcesEtab, selectedNiveaux]
   );
 
   const availableCourseFiles = useMemo(() => {
@@ -133,14 +157,14 @@ export default function PageClient({
 
   const resultats = useMemo(
     () =>
-      resources.filter((r) => {
+      ressourcesEtab.filter((r) => {
         const matchNiveau = selectedNiveaux.length === 0 || selectedNiveaux.includes(r.niveau);
         const matchMatiere = selectedMatieres.length === 0 || selectedMatieres.includes(r.matiere);
         const matchCourse = selectedCourseFiles.length === 0 || selectedCourseFiles.includes(r.sourceFile ?? "");
         const matchKind = selectedKinds.length === 0 || selectedKinds.some((k) => matchesKind(r, k));
         return matchNiveau && matchMatiere && matchCourse && matchKind;
       }),
-    [resources, selectedNiveaux, selectedMatieres, selectedCourseFiles, selectedKinds]
+    [ressourcesEtab, selectedNiveaux, selectedMatieres, selectedCourseFiles, selectedKinds]
   );
 
   return (
@@ -148,9 +172,10 @@ export default function PageClient({
       <section className="hero-card">
         <div className="hero-copy">
           <p className="eyebrow">Recherche avancée</p>
-          <h1>Combinez librement plusieurs niveaux, matières et cours pour trouver les ressources disponibles.</h1>
+          <h1>Combinez librement plusieurs niveaux, matières, établissements et cours pour trouver les ressources disponibles.</h1>
           <p className="lede">
-            Sélectionnez un ou plusieurs niveaux et matières. Le filtre « Cours » apparaît quand un seul niveau et une seule matière sont choisis.
+            Sélectionnez un ou plusieurs niveaux, matières ou établissements (l&apos;X, l&apos;ENS, un lycée…) : chaque filtre
+            peut s&apos;utiliser seul. Le filtre « Cours » apparaît quand un seul niveau et une seule matière sont choisis.
           </p>
         </div>
         <div className="hero-pills">
@@ -246,6 +271,46 @@ export default function PageClient({
           </div>
         </div>
 
+        {etabGroups.length ? (
+          <div className="field filter-card classes-field">
+            <label>Établissements</label>
+            <p className="helper-text">Écoles, universités, lycées… dont viennent les cours. Utilisable sans choisir de classe ni de matière.</p>
+            <div className="chip-grid compact-grid">
+              <button
+                type="button"
+                className={selectedEtabs.length === 0 ? "chip active" : "chip"}
+                onClick={() => setSelectedEtabs([])}
+              >
+                <span className="chip-icon">✨</span>
+                <span>Tous</span>
+              </button>
+            </div>
+            {etabGroups.map(([type, list]) => (
+              <div key={type} className="level-group">
+                <p className="level-group-title">{type}</p>
+                <div className="chip-grid">
+                  {list.map((e) => (
+                    <button
+                      key={e.nom}
+                      type="button"
+                      className={`${selectedEtabs.includes(e.nom) ? "chip active" : "chip"}${e.count === 0 ? " chip-empty" : ""}`}
+                      onClick={() =>
+                        setSelectedEtabs((prev) =>
+                          prev.includes(e.nom) ? prev.filter((item) => item !== e.nom) : [...prev, e.nom]
+                        )
+                      }
+                    >
+                      <span className="chip-icon">🏛️</span>
+                      <span>{e.nom}</span>
+                      <span className="chip-count">{e.count}</span>
+                    </button>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        ) : null}
+
         <div className="field filter-card">
           <label>Catégories</label>
           <p className="helper-text">Cours complets du niveau, exercices, ressources générales ou vidéos (cumulables).</p>
@@ -314,7 +379,7 @@ export default function PageClient({
           <p className="eyebrow">Résultats</p>
           <h2>{resultats.length} ressource{resultats.length > 1 ? "s" : ""} affichée{resultats.length > 1 ? "s" : ""}</h2>
         </div>
-        <p className="mini-note">Filtres actifs : {selectedNiveaux.length ? selectedNiveaux.join(", ") : "Tous les niveaux"} • {selectedMatieres.length ? selectedMatieres.join(", ") : "Toutes les matières"} • {selectedKinds.length ? selectedKinds.map((k) => kindInfo(k).label).join(", ") : "Toutes les catégories"}</p>
+        <p className="mini-note">Filtres actifs : {selectedNiveaux.length ? selectedNiveaux.join(", ") : "Tous les niveaux"} • {selectedMatieres.length ? selectedMatieres.join(", ") : "Toutes les matières"} • {selectedKinds.length ? selectedKinds.map((k) => kindInfo(k).label).join(", ") : "Toutes les catégories"}{selectedEtabs.length ? ` • ${selectedEtabs.join(", ")}` : ""}</p>
       </section>
 
       <section className="results-grid">
@@ -340,6 +405,7 @@ export default function PageClient({
             </div>
             <h2>{r.titre}</h2>
             {r.source ? <p className="resource-source">Source : {r.source}</p> : null}
+            {r.etablissements?.length ? <p className="resource-source">🏛️ {r.etablissements.join(", ")}</p> : null}
 
             {r.type === "iframe" ? (
               <iframe className="resource-frame" src={r.url} title={r.titre} loading="lazy" />
@@ -540,6 +606,17 @@ export default function PageClient({
           border-color: var(--chip-active-border, #dc2626);
           color: var(--chip-active-text, #fff);
           box-shadow: 0 12px 24px rgba(220, 38, 38, 0.22);
+        }
+
+        .chip-count {
+          padding: 1px 8px;
+          border-radius: 999px;
+          background: rgba(15, 23, 42, 0.08);
+          font-size: 0.8rem;
+        }
+
+        .chip-empty {
+          opacity: 0.5;
         }
 
         .chip-icon {

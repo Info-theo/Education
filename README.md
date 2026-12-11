@@ -23,6 +23,7 @@ Flutter_app/      application Flutter (mobile, web, Windows) — version guidée
 - `titrePage` (facultatif, aussi sur les sous-liens) : titre attendu de la page, pour détecter un contenu remplacé
   (voir « Vérifier les liens »).
 - `generic_data.json` : ordre des niveaux, couleurs et icônes des niveaux et des matières.
+- `etablissements.json` : écoles, universités, lycées… pour le filtre « Établissement ». Une ressource y est rattachée quand sa `source` contient l'un des `motifs` (sans tenir compte des majuscules).
 
 [`RESSOURCES.md`](RESSOURCES.md) : tableau de toutes les ressources (une ligne par matière, une colonne par niveau),
 avec la nature de chacune (cours complet, exercices, ressource, vidéo). Il est **généré** par

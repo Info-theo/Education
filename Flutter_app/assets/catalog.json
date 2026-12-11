@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T14:14:28.025Z",
+  "generatedAt": "2026-12-11T10:36:55.407Z",
   "ordreNiveaux": [
     "CP",
     "CE1",
@@ -519,6 +519,88 @@
       }
     }
   },
+  "etablissements": [
+    {
+      "nom": "École polytechnique (l'X)",
+      "type": "Grandes écoles"
+    },
+    {
+      "nom": "ENS (Paris)",
+      "type": "Grandes écoles"
+    },
+    {
+      "nom": "ENS de Lyon",
+      "type": "Grandes écoles"
+    },
+    {
+      "nom": "HEC Paris",
+      "type": "Grandes écoles"
+    },
+    {
+      "nom": "ESSEC",
+      "type": "Grandes écoles"
+    },
+    {
+      "nom": "Université Paris-Saclay",
+      "type": "Universités"
+    },
+    {
+      "nom": "Université de Lille",
+      "type": "Universités"
+    },
+    {
+      "nom": "Université Toulouse III",
+      "type": "Universités"
+    },
+    {
+      "nom": "MIT",
+      "type": "Universités"
+    },
+    {
+      "nom": "Stanford University",
+      "type": "Universités"
+    },
+    {
+      "nom": "Université du Colorado",
+      "type": "Universités"
+    },
+    {
+      "nom": "Unisciel",
+      "type": "Universités numériques"
+    },
+    {
+      "nom": "UNIT",
+      "type": "Universités numériques"
+    },
+    {
+      "nom": "AUNEGe",
+      "type": "Universités numériques"
+    },
+    {
+      "nom": "UOH",
+      "type": "Universités numériques"
+    },
+    {
+      "nom": "Lycée La Martinière Monplaisir (Lyon)",
+      "type": "Lycées et collèges"
+    },
+    {
+      "nom": "Lycée Saint-Aspais",
+      "type": "Lycées et collèges"
+    },
+    {
+      "nom": "Collège François d'Assise",
+      "type": "Lycées et collèges"
+    },
+    {
+      "nom": "Académie de Versailles",
+      "type": "Académies"
+    },
+    {
+      "nom": "Académie de Lille",
+      "type": "Académies"
+    }
+  ],
   "resources": [
     {
       "niveau": "3ème",
@@ -583,7 +665,10 @@
       "url": "https://audio-lingua.ac-versailles.fr/spip.php?rubrique2",
       "titrePage": "Audio Lingua - - mp3 en anglais, allemand, arabe, catalan, chinois, corse, créole, espagnol, hébreu, italien, russe, occitan, portugais et français",
       "sourceFile": "3ème/Anglais/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Académie de Versailles"
+      ]
     },
     {
       "niveau": "3ème",
@@ -687,7 +772,10 @@
       "url": "https://audio-lingua.ac-versailles.fr/spip.php?rubrique4",
       "titrePage": "Audio Lingua - - mp3 en anglais, allemand, arabe, catalan, chinois, corse, créole, espagnol, hébreu, italien, russe, occitan, portugais et français",
       "sourceFile": "3ème/Espagnol/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Académie de Versailles"
+      ]
     },
     {
       "niveau": "3ème",
@@ -908,7 +996,10 @@
       "url": "https://calculatice.ac-lille.fr/",
       "titrePage": "calcul@TICE",
       "sourceFile": "3ème/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Académie de Lille"
+      ]
     },
     {
       "niveau": "3ème",
@@ -1038,7 +1129,10 @@
       "url": "https://phet.colorado.edu/fr/",
       "titrePage": "PhET: Des simulations gratuites en physique, chimie, biologie, sciences de la Terre et mathématiques | PhET Simulations",
       "sourceFile": "3ème/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Université du Colorado"
+      ]
     },
     {
       "niveau": "3ème",
@@ -1077,7 +1171,10 @@
       "url": "https://svt.francois-d-assise.fr/troisieme.html",
       "titrePage": "Cours et activités de SVT niveau 3ème",
       "sourceFile": "3ème/SVT/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Collège François d'Assise"
+      ]
     },
     {
       "niveau": "3ème",
@@ -1168,7 +1265,10 @@
       "url": "https://audio-lingua.ac-versailles.fr/spip.php?rubrique2",
       "titrePage": "Audio Lingua - - mp3 en anglais, allemand, arabe, catalan, chinois, corse, créole, espagnol, hébreu, italien, russe, occitan, portugais et français",
       "sourceFile": "4ème/Anglais/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Académie de Versailles"
+      ]
     },
     {
       "niveau": "4ème",
@@ -1259,7 +1359,10 @@
       "url": "https://audio-lingua.ac-versailles.fr/spip.php?rubrique4",
       "titrePage": "Audio Lingua - - mp3 en anglais, allemand, arabe, catalan, chinois, corse, créole, espagnol, hébreu, italien, russe, occitan, portugais et français",
       "sourceFile": "4ème/Espagnol/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Académie de Versailles"
+      ]
     },
     {
       "niveau": "4ème",
@@ -1467,7 +1570,10 @@
       "url": "https://calculatice.ac-lille.fr/",
       "titrePage": "calcul@TICE",
       "sourceFile": "4ème/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Académie de Lille"
+      ]
     },
     {
       "niveau": "4ème",
@@ -1584,7 +1690,10 @@
       "url": "https://phet.colorado.edu/fr/",
       "titrePage": "PhET: Des simulations gratuites en physique, chimie, biologie, sciences de la Terre et mathématiques | PhET Simulations",
       "sourceFile": "4ème/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Université du Colorado"
+      ]
     },
     {
       "niveau": "4ème",
@@ -1623,7 +1732,10 @@
       "url": "https://svt.francois-d-assise.fr/quatrieme.html",
       "titrePage": "Cours et activités de SVT niveau 4ème",
       "sourceFile": "4ème/SVT/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Collège François d'Assise"
+      ]
     },
     {
       "niveau": "4ème",
@@ -1714,7 +1826,10 @@
       "url": "https://audio-lingua.ac-versailles.fr/spip.php?rubrique2",
       "titrePage": "Audio Lingua - - mp3 en anglais, allemand, arabe, catalan, chinois, corse, créole, espagnol, hébreu, italien, russe, occitan, portugais et français",
       "sourceFile": "5ème/Anglais/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Académie de Versailles"
+      ]
     },
     {
       "niveau": "5ème",
@@ -1805,7 +1920,10 @@
       "url": "https://audio-lingua.ac-versailles.fr/spip.php?rubrique4",
       "titrePage": "Audio Lingua - - mp3 en anglais, allemand, arabe, catalan, chinois, corse, créole, espagnol, hébreu, italien, russe, occitan, portugais et français",
       "sourceFile": "5ème/Espagnol/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Académie de Versailles"
+      ]
     },
     {
       "niveau": "5ème",
@@ -2013,7 +2131,10 @@
       "url": "https://calculatice.ac-lille.fr/",
       "titrePage": "calcul@TICE",
       "sourceFile": "5ème/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Académie de Lille"
+      ]
     },
     {
       "niveau": "5ème",
@@ -2130,7 +2251,10 @@
       "url": "https://phet.colorado.edu/fr/",
       "titrePage": "PhET: Des simulations gratuites en physique, chimie, biologie, sciences de la Terre et mathématiques | PhET Simulations",
       "sourceFile": "5ème/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Université du Colorado"
+      ]
     },
     {
       "niveau": "5ème",
@@ -2156,7 +2280,10 @@
       "url": "https://svt.francois-d-assise.fr/cinquieme.html",
       "titrePage": "Cours et activités de SVT niveau 5ème",
       "sourceFile": "5ème/SVT/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Collège François d'Assise"
+      ]
     },
     {
       "niveau": "5ème",
@@ -2234,7 +2361,10 @@
       "url": "https://audio-lingua.ac-versailles.fr/spip.php?rubrique2",
       "titrePage": "Audio Lingua - - mp3 en anglais, allemand, arabe, catalan, chinois, corse, créole, espagnol, hébreu, italien, russe, occitan, portugais et français",
       "sourceFile": "6ème/Anglais/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Académie de Versailles"
+      ]
     },
     {
       "niveau": "6ème",
@@ -2494,7 +2624,10 @@
       "url": "https://calculatice.ac-lille.fr/",
       "titrePage": "calcul@TICE",
       "sourceFile": "6ème/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Académie de Lille"
+      ]
     },
     {
       "niveau": "6ème",
@@ -2559,7 +2692,10 @@
       "url": "https://phet.colorado.edu/fr/",
       "titrePage": "PhET: Des simulations gratuites en physique, chimie, biologie, sciences de la Terre et mathématiques | PhET Simulations",
       "sourceFile": "6ème/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Université du Colorado"
+      ]
     },
     {
       "niveau": "6ème",
@@ -2598,7 +2734,10 @@
       "url": "https://svt.francois-d-assise.fr/3.html",
       "titrePage": "Cours et activités de SVT niveau 6ème",
       "sourceFile": "6ème/SVT/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Collège François d'Assise"
+      ]
     },
     {
       "niveau": "6ème",
@@ -2637,7 +2776,10 @@
       "url": "https://sillages.info/",
       "titrePage": "sillages.info – Ressources pédagogiques labellisées de niveau licence",
       "sourceFile": "BCPST 1/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Unisciel"
+      ]
     },
     {
       "niveau": "BCPST 1",
@@ -2650,7 +2792,10 @@
       "url": "https://planet-vie.ens.fr/thematiques",
       "titrePage": "Tous les contenus | Planet-Vie",
       "sourceFile": "BCPST 1/SVT/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS (Paris)"
+      ]
     },
     {
       "niveau": "BCPST 1",
@@ -2663,7 +2808,10 @@
       "url": "https://planet-terre.ens-lyon.fr/",
       "titrePage": "Accueil : ressources scientifiques pour l'enseignement des sciences de la Terre — Planet-Terre",
       "sourceFile": "BCPST 1/SVT/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS de Lyon"
+      ]
     },
     {
       "niveau": "BCPST 2",
@@ -2715,7 +2863,10 @@
       "url": "https://planet-vie.ens.fr/thematiques",
       "titrePage": "Tous les contenus | Planet-Vie",
       "sourceFile": "BCPST 2/SVT/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS (Paris)"
+      ]
     },
     {
       "niveau": "BCPST 2",
@@ -2728,7 +2879,10 @@
       "url": "https://planet-terre.ens-lyon.fr/",
       "titrePage": "Accueil : ressources scientifiques pour l'enseignement des sciences de la Terre — Planet-Terre",
       "sourceFile": "BCPST 2/SVT/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS de Lyon"
+      ]
     },
     {
       "niveau": "BCPST 2",
@@ -2897,7 +3051,10 @@
       "url": "https://calculatice.ac-lille.fr/",
       "titrePage": "calcul@TICE",
       "sourceFile": "CE1/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Académie de Lille"
+      ]
     },
     {
       "niveau": "CE1",
@@ -3066,7 +3223,10 @@
       "url": "https://calculatice.ac-lille.fr/",
       "titrePage": "calcul@TICE",
       "sourceFile": "CE2/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Académie de Lille"
+      ]
     },
     {
       "niveau": "CE2",
@@ -3118,7 +3278,10 @@
       "url": "https://audio-lingua.ac-versailles.fr/spip.php?rubrique2",
       "titrePage": "Audio Lingua - - mp3 en anglais, allemand, arabe, catalan, chinois, corse, créole, espagnol, hébreu, italien, russe, occitan, portugais et français",
       "sourceFile": "CM1/Anglais/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Académie de Versailles"
+      ]
     },
     {
       "niveau": "CM1",
@@ -3287,7 +3450,10 @@
       "url": "https://calculatice.ac-lille.fr/",
       "titrePage": "calcul@TICE",
       "sourceFile": "CM1/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Académie de Lille"
+      ]
     },
     {
       "niveau": "CM1",
@@ -3352,7 +3518,10 @@
       "url": "https://audio-lingua.ac-versailles.fr/spip.php?rubrique2",
       "titrePage": "Audio Lingua - - mp3 en anglais, allemand, arabe, catalan, chinois, corse, créole, espagnol, hébreu, italien, russe, occitan, portugais et français",
       "sourceFile": "CM2/Anglais/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Académie de Versailles"
+      ]
     },
     {
       "niveau": "CM2",
@@ -3521,7 +3690,10 @@
       "url": "https://calculatice.ac-lille.fr/",
       "titrePage": "calcul@TICE",
       "sourceFile": "CM2/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Académie de Lille"
+      ]
     },
     {
       "niveau": "CM2",
@@ -3703,7 +3875,10 @@
       "url": "https://calculatice.ac-lille.fr/",
       "titrePage": "calcul@TICE",
       "sourceFile": "CP/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Académie de Lille"
+      ]
     },
     {
       "niveau": "ECG 1",
@@ -3729,7 +3904,10 @@
       "url": "https://ses.ens-lyon.fr/",
       "titrePage": "Accueil — Sciences économiques et sociales",
       "sourceFile": "ECG 1/ESH/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS de Lyon"
+      ]
     },
     {
       "niveau": "ECG 1",
@@ -3768,7 +3946,10 @@
       "url": "https://ses.ens-lyon.fr/",
       "titrePage": "Accueil — Sciences économiques et sociales",
       "sourceFile": "ECG 2/ESH/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS de Lyon"
+      ]
     },
     {
       "niveau": "ECG 2",
@@ -3846,7 +4027,10 @@
       "url": "https://geoconfluences.ens-lyon.fr/",
       "titrePage": "accueil-geoconfluences — Géoconfluences",
       "sourceFile": "Hypokhâgne/Histoire-Géographie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS de Lyon"
+      ]
     },
     {
       "niveau": "Hypokhâgne",
@@ -3885,7 +4069,10 @@
       "url": "https://geoconfluences.ens-lyon.fr/",
       "titrePage": "accueil-geoconfluences — Géoconfluences",
       "sourceFile": "Khâgne/Histoire-Géographie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS de Lyon"
+      ]
     },
     {
       "niveau": "Khâgne",
@@ -3911,7 +4098,10 @@
       "url": "https://aunege.fr/",
       "titrePage": "Page d'accueil | AUNEGe",
       "sourceFile": "L1/Économie-Gestion/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "AUNEGe"
+      ]
     },
     {
       "niveau": "L1",
@@ -3924,7 +4114,10 @@
       "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/",
       "titrePage": "Principles of Microeconomics | Economics | MIT OpenCourseWare",
       "sourceFile": "L1/Économie-Gestion/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "MIT"
+      ]
     },
     {
       "niveau": "L1",
@@ -3937,7 +4130,10 @@
       "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/",
       "titrePage": "Introduction to Computer Science and Programming in Python | Electrical Engineering and Computer Science | MIT OpenCourseWare",
       "sourceFile": "L1/Informatique/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "MIT"
+      ]
     },
     {
       "niveau": "L1",
@@ -3950,7 +4146,10 @@
       "url": "https://uoh.fr/ressources/",
       "titrePage": "Ressources - UOH - Université Ouverte des Humanités",
       "sourceFile": "L1/Lettres et sciences humaines/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "UOH"
+      ]
     },
     {
       "niveau": "L1",
@@ -4015,7 +4214,10 @@
       "url": "https://exo7.emath.fr/un.html",
       "titrePage": "Exo7 : Cours et exercices de mathématiques — Première année",
       "sourceFile": "L1/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Université de Lille"
+      ]
     },
     {
       "niveau": "L1",
@@ -4027,7 +4229,10 @@
       "source": "Université Toulouse III (Xavier Buff)",
       "url": "https://www.math.univ-toulouse.fr/~buff/Enseignement/Enseignement.html",
       "sourceFile": "L1/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Université Toulouse III"
+      ]
     },
     {
       "niveau": "L1",
@@ -4040,7 +4245,10 @@
       "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
       "titrePage": "Single Variable Calculus | Mathematics | MIT OpenCourseWare",
       "sourceFile": "L1/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "MIT"
+      ]
     },
     {
       "niveau": "L1",
@@ -4053,7 +4261,10 @@
       "url": "https://uel.unisciel.fr/",
       "titrePage": "Université en Ligne",
       "sourceFile": "L1/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Unisciel"
+      ]
     },
     {
       "niveau": "L1",
@@ -4079,7 +4290,10 @@
       "url": "https://uel.unisciel.fr/",
       "titrePage": "Université en Ligne",
       "sourceFile": "L1/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Unisciel"
+      ]
     },
     {
       "niveau": "L1",
@@ -4092,7 +4306,10 @@
       "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
       "titrePage": "Classical Mechanics | Physics | MIT OpenCourseWare",
       "sourceFile": "L1/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "MIT"
+      ]
     },
     {
       "niveau": "L1",
@@ -4105,7 +4322,10 @@
       "url": "https://culturesciencesphysique.ens-lyon.fr/",
       "titrePage": "Accueil — Culture Sciences Physique",
       "sourceFile": "L1/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS de Lyon"
+      ]
     },
     {
       "niveau": "L1",
@@ -4118,7 +4338,10 @@
       "url": "https://unit.eu/",
       "titrePage": "Page d'accueil | UNIT",
       "sourceFile": "L1/Sciences de l'ingénieur/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "UNIT"
+      ]
     },
     {
       "niveau": "L2",
@@ -4131,7 +4354,10 @@
       "url": "https://aunege.fr/",
       "titrePage": "Page d'accueil | AUNEGe",
       "sourceFile": "L2/Économie-Gestion/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "AUNEGe"
+      ]
     },
     {
       "niveau": "L2",
@@ -4144,7 +4370,10 @@
       "url": "https://ocw.mit.edu/courses/14-02-principles-of-macroeconomics-spring-2023/",
       "titrePage": "Principles of Macroeconomics | Economics | MIT OpenCourseWare",
       "sourceFile": "L2/Économie-Gestion/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "MIT"
+      ]
     },
     {
       "niveau": "L2",
@@ -4157,7 +4386,10 @@
       "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
       "titrePage": "Introduction to Algorithms | Electrical Engineering and Computer Science | MIT OpenCourseWare",
       "sourceFile": "L2/Informatique/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "MIT"
+      ]
     },
     {
       "niveau": "L2",
@@ -4170,7 +4402,10 @@
       "url": "https://uoh.fr/ressources/",
       "titrePage": "Ressources - UOH - Université Ouverte des Humanités",
       "sourceFile": "L2/Lettres et sciences humaines/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "UOH"
+      ]
     },
     {
       "niveau": "L2",
@@ -4196,7 +4431,10 @@
       "url": "https://exo7.emath.fr/deux.html",
       "titrePage": "Exo7 : Cours et exercices de mathématiques — Deuxième année",
       "sourceFile": "L2/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Université de Lille"
+      ]
     },
     {
       "niveau": "L2",
@@ -4208,7 +4446,10 @@
       "source": "Université Toulouse III (Xavier Buff)",
       "url": "https://www.math.univ-toulouse.fr/~buff/Enseignement/Enseignement.html",
       "sourceFile": "L2/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Université Toulouse III"
+      ]
     },
     {
       "niveau": "L2",
@@ -4221,7 +4462,10 @@
       "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/",
       "titrePage": "Linear Algebra | Mathematics | MIT OpenCourseWare",
       "sourceFile": "L2/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "MIT"
+      ]
     },
     {
       "niveau": "L2",
@@ -4234,7 +4478,10 @@
       "url": "https://culturesciencesphysique.ens-lyon.fr/",
       "titrePage": "Accueil — Culture Sciences Physique",
       "sourceFile": "L2/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS de Lyon"
+      ]
     },
     {
       "niveau": "L2",
@@ -4247,7 +4494,10 @@
       "url": "https://unit.eu/",
       "titrePage": "Page d'accueil | UNIT",
       "sourceFile": "L2/Sciences de l'ingénieur/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "UNIT"
+      ]
     },
     {
       "niveau": "L3",
@@ -4260,7 +4510,10 @@
       "url": "https://aunege.fr/",
       "titrePage": "Page d'accueil | AUNEGe",
       "sourceFile": "L3/Économie-Gestion/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "AUNEGe"
+      ]
     },
     {
       "niveau": "L3",
@@ -4273,7 +4526,10 @@
       "url": "https://www.enseignement.polytechnique.fr/informatique/INF411/",
       "titrePage": "CSC_41011 : Les bases de la programmation et de l'algorithmique",
       "sourceFile": "L3/Informatique/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "École polytechnique (l'X)"
+      ]
     },
     {
       "niveau": "L3",
@@ -4286,7 +4542,10 @@
       "url": "https://uoh.fr/ressources/",
       "titrePage": "Ressources - UOH - Université Ouverte des Humanités",
       "sourceFile": "L3/Lettres et sciences humaines/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "UOH"
+      ]
     },
     {
       "niveau": "L3",
@@ -4299,7 +4558,10 @@
       "url": "https://exo7.emath.fr/trois.html",
       "titrePage": "Exo7 : Cours et exercices de mathématiques — Troisième année",
       "sourceFile": "L3/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Université de Lille"
+      ]
     },
     {
       "niveau": "L3",
@@ -4311,7 +4573,10 @@
       "source": "Université Toulouse III (Xavier Buff)",
       "url": "https://www.math.univ-toulouse.fr/~buff/Enseignement/Enseignement.html",
       "sourceFile": "L3/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Université Toulouse III"
+      ]
     },
     {
       "niveau": "L3",
@@ -4324,7 +4589,10 @@
       "url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/",
       "titrePage": "Real Analysis | Mathematics | MIT OpenCourseWare",
       "sourceFile": "L3/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "MIT"
+      ]
     },
     {
       "niveau": "L3",
@@ -4337,7 +4605,10 @@
       "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/",
       "titrePage": "Quantum Physics I | Physics | MIT OpenCourseWare",
       "sourceFile": "L3/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "MIT"
+      ]
     },
     {
       "niveau": "L3",
@@ -4349,7 +4620,10 @@
       "source": "ENS de Lyon (Sébastien Manneville)",
       "url": "https://perso.ens-lyon.fr/sebastien.manneville/",
       "sourceFile": "L3/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS de Lyon"
+      ]
     },
     {
       "niveau": "L3",
@@ -4362,7 +4636,10 @@
       "url": "https://unit.eu/",
       "titrePage": "Page d'accueil | UNIT",
       "sourceFile": "L3/Sciences de l'ingénieur/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "UNIT"
+      ]
     },
     {
       "niveau": "M1",
@@ -4375,7 +4652,10 @@
       "url": "https://aunege.fr/",
       "titrePage": "Page d'accueil | AUNEGe",
       "sourceFile": "M1/Économie-Gestion/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "AUNEGe"
+      ]
     },
     {
       "niveau": "M1",
@@ -4388,7 +4668,10 @@
       "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/",
       "titrePage": "Finance Theory I | Sloan School of Management | MIT OpenCourseWare",
       "sourceFile": "M1/Économie-Gestion/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "MIT"
+      ]
     },
     {
       "niveau": "M1",
@@ -4401,7 +4684,10 @@
       "url": "https://www.coursera.org/partners/hec",
       "titrePage": "HEC Paris Online Courses | Coursera",
       "sourceFile": "M1/Économie-Gestion/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "HEC Paris"
+      ]
     },
     {
       "niveau": "M1",
@@ -4414,7 +4700,10 @@
       "url": "https://www.coursera.org/partners/essec",
       "titrePage": "ESSEC Business School Online Courses | Coursera",
       "sourceFile": "M1/Économie-Gestion/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ESSEC"
+      ]
     },
     {
       "niveau": "M1",
@@ -4427,7 +4716,10 @@
       "url": "https://www.enseignement.polytechnique.fr/informatique/INF564/",
       "titrePage": "CSC_52064 : Compilation",
       "sourceFile": "M1/Informatique/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "École polytechnique (l'X)"
+      ]
     },
     {
       "niveau": "M1",
@@ -4440,7 +4732,10 @@
       "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/",
       "titrePage": "Design and Analysis of Algorithms | Electrical Engineering and Computer Science | MIT OpenCourseWare",
       "sourceFile": "M1/Informatique/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "MIT"
+      ]
     },
     {
       "niveau": "M1",
@@ -4453,7 +4748,10 @@
       "url": "https://ocw.mit.edu/courses/6-036-introduction-to-machine-learning-fall-2020/",
       "titrePage": "Introduction to Machine Learning | Electrical Engineering and Computer Science | MIT OpenCourseWare",
       "sourceFile": "M1/Informatique/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "MIT"
+      ]
     },
     {
       "niveau": "M1",
@@ -4466,7 +4764,10 @@
       "url": "https://cs229.stanford.edu/",
       "titrePage": "CS229: Machine Learning",
       "sourceFile": "M1/Informatique/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Stanford University"
+      ]
     },
     {
       "niveau": "M1",
@@ -4478,7 +4779,11 @@
       "source": "ENS / Université Paris-Saclay (Jean-François Le Gall)",
       "url": "https://www.imo.universite-paris-saclay.fr/~jean-francois.le-gall/IPPA2.pdf",
       "sourceFile": "M1/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS (Paris)",
+        "Université Paris-Saclay"
+      ]
     },
     {
       "niveau": "M1",
@@ -4491,7 +4796,10 @@
       "url": "https://ocw.mit.edu/courses/18-125-measure-and-integration-fall-2003/",
       "titrePage": "Measure and Integration | Mathematics | MIT OpenCourseWare",
       "sourceFile": "M1/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "MIT"
+      ]
     },
     {
       "niveau": "M1",
@@ -4504,7 +4812,10 @@
       "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/",
       "titrePage": "Matrix Methods in Data Analysis, Signal Processing, and Machine Learning | Mathematics | MIT OpenCourseWare",
       "sourceFile": "M1/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "MIT"
+      ]
     },
     {
       "niveau": "M1",
@@ -4517,7 +4828,10 @@
       "url": "https://ocw.mit.edu/courses/8-05-quantum-physics-ii-fall-2013/",
       "titrePage": "Quantum Physics II | Physics | MIT OpenCourseWare",
       "sourceFile": "M1/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "MIT"
+      ]
     },
     {
       "niveau": "M1",
@@ -4530,7 +4844,10 @@
       "url": "https://unit.eu/",
       "titrePage": "Page d'accueil | UNIT",
       "sourceFile": "M1/Sciences de l'ingénieur/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "UNIT"
+      ]
     },
     {
       "niveau": "M2",
@@ -4543,7 +4860,10 @@
       "url": "https://aunege.fr/",
       "titrePage": "Page d'accueil | AUNEGe",
       "sourceFile": "M2/Économie-Gestion/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "AUNEGe"
+      ]
     },
     {
       "niveau": "M2",
@@ -4556,7 +4876,10 @@
       "url": "https://cs231n.stanford.edu/",
       "titrePage": "Stanford University CS231n: Deep Learning for Computer Vision",
       "sourceFile": "M2/Informatique/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Stanford University"
+      ]
     },
     {
       "niveau": "M2",
@@ -4569,7 +4892,10 @@
       "url": "https://web.stanford.edu/class/cs224n/",
       "titrePage": "Stanford CS 224N | Natural Language Processing with Deep Learning",
       "sourceFile": "M2/Informatique/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Stanford University"
+      ]
     },
     {
       "niveau": "M2",
@@ -4582,7 +4908,10 @@
       "url": "https://ocw.mit.edu/courses/18-175-theory-of-probability-spring-2014/",
       "titrePage": "Theory of Probability | Mathematics | MIT OpenCourseWare",
       "sourceFile": "M2/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "MIT"
+      ]
     },
     {
       "niveau": "M2",
@@ -4595,7 +4924,10 @@
       "url": "https://ocw.mit.edu/courses/8-333-statistical-mechanics-i-statistical-mechanics-of-particles-fall-2013/",
       "titrePage": "Statistical Mechanics I: Statistical Mechanics of Particles | Physics | MIT OpenCourseWare",
       "sourceFile": "M2/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "MIT"
+      ]
     },
     {
       "niveau": "M2",
@@ -4608,7 +4940,10 @@
       "url": "https://unit.eu/",
       "titrePage": "Page d'accueil | UNIT",
       "sourceFile": "M2/Sciences de l'ingénieur/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "UNIT"
+      ]
     },
     {
       "niveau": "MP",
@@ -4815,7 +5150,10 @@
       "url": "https://www.di.ens.fr/~fbourse/enseignement/index.html",
       "titrePage": "Florian Bourse's Awesome Webpage",
       "sourceFile": "MP2I/Informatique/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS (Paris)"
+      ]
     },
     {
       "niveau": "MP2I",
@@ -4893,7 +5231,10 @@
       "url": "https://sillages.info/",
       "titrePage": "sillages.info – Ressources pédagogiques labellisées de niveau licence",
       "sourceFile": "MP2I/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Unisciel"
+      ]
     },
     {
       "niveau": "MPI",
@@ -5152,7 +5493,10 @@
       "url": "https://sillages.info/",
       "titrePage": "sillages.info – Ressources pédagogiques labellisées de niveau licence",
       "sourceFile": "MPSI/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Unisciel"
+      ]
     },
     {
       "niveau": "PC",
@@ -5397,7 +5741,10 @@
       "url": "https://sillages.info/",
       "titrePage": "sillages.info – Ressources pédagogiques labellisées de niveau licence",
       "sourceFile": "PCSI/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Unisciel"
+      ]
     },
     {
       "niveau": "Première",
@@ -5475,7 +5822,10 @@
       "url": "https://audio-lingua.ac-versailles.fr/spip.php?rubrique2",
       "titrePage": "Audio Lingua - - mp3 en anglais, allemand, arabe, catalan, chinois, corse, créole, espagnol, hébreu, italien, russe, occitan, portugais et français",
       "sourceFile": "Première/Anglais/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Académie de Versailles"
+      ]
     },
     {
       "niveau": "Première",
@@ -5670,7 +6020,10 @@
       "url": "https://audio-lingua.ac-versailles.fr/spip.php?rubrique4",
       "titrePage": "Audio Lingua - - mp3 en anglais, allemand, arabe, catalan, chinois, corse, créole, espagnol, hébreu, italien, russe, occitan, portugais et français",
       "sourceFile": "Première/Espagnol/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Académie de Versailles"
+      ]
     },
     {
       "niveau": "Première",
@@ -5826,7 +6179,10 @@
       "url": "https://geoconfluences.ens-lyon.fr/",
       "titrePage": "accueil-geoconfluences — Géoconfluences",
       "sourceFile": "Première/Histoire-Géographie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS de Lyon"
+      ]
     },
     {
       "niveau": "Première",
@@ -6163,7 +6519,10 @@
       "url": "https://mcoilhac.forge.apps.education.fr/site-nsi/",
       "titrePage": "🏡 Accueil - NSI Saint-Aspais Première",
       "sourceFile": "Première/NSI (option)/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Lycée Saint-Aspais"
+      ]
     },
     {
       "niveau": "Première",
@@ -6215,7 +6574,10 @@
       "url": "https://phet.colorado.edu/fr/",
       "titrePage": "PhET: Des simulations gratuites en physique, chimie, biologie, sciences de la Terre et mathématiques | PhET Simulations",
       "sourceFile": "Première/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Université du Colorado"
+      ]
     },
     {
       "niveau": "Première",
@@ -6241,7 +6603,10 @@
       "url": "https://culturesciencesphysique.ens-lyon.fr/",
       "titrePage": "Accueil — Culture Sciences Physique",
       "sourceFile": "Première/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS de Lyon"
+      ]
     },
     {
       "niveau": "Première",
@@ -6254,7 +6619,10 @@
       "url": "https://culturesciences.chimie.ens.fr/",
       "titrePage": "Accueil | CultureSciences-Chimie",
       "sourceFile": "Première/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS (Paris)"
+      ]
     },
     {
       "niveau": "Première",
@@ -6345,7 +6713,10 @@
       "url": "https://planet-vie.ens.fr/",
       "titrePage": "Accueil | Planet-Vie",
       "sourceFile": "Première/SVT/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS (Paris)"
+      ]
     },
     {
       "niveau": "Première",
@@ -6358,7 +6729,10 @@
       "url": "https://planet-terre.ens-lyon.fr/",
       "titrePage": "Accueil : ressources scientifiques pour l'enseignement des sciences de la Terre — Planet-Terre",
       "sourceFile": "Première/SVT/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS de Lyon"
+      ]
     },
     {
       "niveau": "PSI",
@@ -6488,7 +6862,10 @@
       "url": "https://xpessoles.github.io/PSI/",
       "titrePage": "PSI - SII et Informatique - Lycée La Martinière Monplaisir - Lyon",
       "sourceFile": "PSI/Sciences de l'ingénieur/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Lycée La Martinière Monplaisir (Lyon)"
+      ]
     },
     {
       "niveau": "PSI",
@@ -6605,7 +6982,10 @@
       "url": "https://xpessoles.github.io/old-ptsi/",
       "titrePage": "Index - SII et Informatique - Lycée La Martinière Monplaisir - Lyon",
       "sourceFile": "PT/Sciences de l'ingénieur/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Lycée La Martinière Monplaisir (Lyon)"
+      ]
     },
     {
       "niveau": "PT",
@@ -6683,7 +7063,10 @@
       "url": "https://sillages.info/",
       "titrePage": "sillages.info – Ressources pédagogiques labellisées de niveau licence",
       "sourceFile": "PTSI/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Unisciel"
+      ]
     },
     {
       "niveau": "PTSI",
@@ -6696,7 +7079,10 @@
       "url": "https://xpessoles.github.io/old-ptsi/",
       "titrePage": "Index - SII et Informatique - Lycée La Martinière Monplaisir - Lyon",
       "sourceFile": "PTSI/Sciences de l'ingénieur/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Lycée La Martinière Monplaisir (Lyon)"
+      ]
     },
     {
       "niveau": "PTSI",
@@ -6774,7 +7160,10 @@
       "url": "https://audio-lingua.ac-versailles.fr/spip.php?rubrique2",
       "titrePage": "Audio Lingua - - mp3 en anglais, allemand, arabe, catalan, chinois, corse, créole, espagnol, hébreu, italien, russe, occitan, portugais et français",
       "sourceFile": "Seconde/Anglais/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Académie de Versailles"
+      ]
     },
     {
       "niveau": "Seconde",
@@ -6930,7 +7319,10 @@
       "url": "https://audio-lingua.ac-versailles.fr/spip.php?rubrique4",
       "titrePage": "Audio Lingua - - mp3 en anglais, allemand, arabe, catalan, chinois, corse, créole, espagnol, hébreu, italien, russe, occitan, portugais et français",
       "sourceFile": "Seconde/Espagnol/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Académie de Versailles"
+      ]
     },
     {
       "niveau": "Seconde",
@@ -7073,7 +7465,10 @@
       "url": "https://geoconfluences.ens-lyon.fr/",
       "titrePage": "accueil-geoconfluences — Géoconfluences",
       "sourceFile": "Seconde/Histoire-Géographie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS de Lyon"
+      ]
     },
     {
       "niveau": "Seconde",
@@ -7267,7 +7662,10 @@
       "url": "https://phet.colorado.edu/fr/",
       "titrePage": "PhET: Des simulations gratuites en physique, chimie, biologie, sciences de la Terre et mathématiques | PhET Simulations",
       "sourceFile": "Seconde/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Université du Colorado"
+      ]
     },
     {
       "niveau": "Seconde",
@@ -7358,7 +7756,10 @@
       "url": "https://planet-vie.ens.fr/",
       "titrePage": "Accueil | Planet-Vie",
       "sourceFile": "Seconde/SVT/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS (Paris)"
+      ]
     },
     {
       "niveau": "Seconde",
@@ -7371,7 +7772,10 @@
       "url": "https://planet-terre.ens-lyon.fr/",
       "titrePage": "Accueil : ressources scientifiques pour l'enseignement des sciences de la Terre — Planet-Terre",
       "sourceFile": "Seconde/SVT/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS de Lyon"
+      ]
     },
     {
       "niveau": "Terminale",
@@ -7449,7 +7853,10 @@
       "url": "https://audio-lingua.ac-versailles.fr/spip.php?rubrique2",
       "titrePage": "Audio Lingua - - mp3 en anglais, allemand, arabe, catalan, chinois, corse, créole, espagnol, hébreu, italien, russe, occitan, portugais et français",
       "sourceFile": "Terminale/Anglais/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Académie de Versailles"
+      ]
     },
     {
       "niveau": "Terminale",
@@ -7631,7 +8038,10 @@
       "url": "https://audio-lingua.ac-versailles.fr/spip.php?rubrique4",
       "titrePage": "Audio Lingua - - mp3 en anglais, allemand, arabe, catalan, chinois, corse, créole, espagnol, hébreu, italien, russe, occitan, portugais et français",
       "sourceFile": "Terminale/Espagnol/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Académie de Versailles"
+      ]
     },
     {
       "niveau": "Terminale",
@@ -7748,7 +8158,10 @@
       "url": "https://geoconfluences.ens-lyon.fr/",
       "titrePage": "accueil-geoconfluences — Géoconfluences",
       "sourceFile": "Terminale/Histoire-Géographie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS de Lyon"
+      ]
     },
     {
       "niveau": "Terminale",
@@ -8241,7 +8654,10 @@
       "url": "https://phet.colorado.edu/fr/",
       "titrePage": "PhET: Des simulations gratuites en physique, chimie, biologie, sciences de la Terre et mathématiques | PhET Simulations",
       "sourceFile": "Terminale/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "Université du Colorado"
+      ]
     },
     {
       "niveau": "Terminale",
@@ -8267,7 +8683,10 @@
       "url": "https://culturesciencesphysique.ens-lyon.fr/",
       "titrePage": "Accueil — Culture Sciences Physique",
       "sourceFile": "Terminale/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS de Lyon"
+      ]
     },
     {
       "niveau": "Terminale",
@@ -8280,7 +8699,10 @@
       "url": "https://culturesciences.chimie.ens.fr/",
       "titrePage": "Accueil | CultureSciences-Chimie",
       "sourceFile": "Terminale/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS (Paris)"
+      ]
     },
     {
       "niveau": "Terminale",
@@ -8358,7 +8780,10 @@
       "url": "https://planet-vie.ens.fr/",
       "titrePage": "Accueil | Planet-Vie",
       "sourceFile": "Terminale/SVT/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS (Paris)"
+      ]
     },
     {
       "niveau": "Terminale",
@@ -8371,7 +8796,10 @@
       "url": "https://planet-terre.ens-lyon.fr/",
       "titrePage": "Accueil : ressources scientifiques pour l'enseignement des sciences de la Terre — Planet-Terre",
       "sourceFile": "Terminale/SVT/cours.json",
-      "courseLabel": "cours.json"
+      "courseLabel": "cours.json",
+      "etablissements": [
+        "ENS de Lyon"
+      ]
     }
   ]
 }

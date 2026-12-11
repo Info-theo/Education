@@ -6,7 +6,7 @@ export const metadata = {
 };
 
 export default function AdvancedPage() {
-  const { resources, levelOrder, styleData } = loadCatalog();
+  const { resources, levelOrder, styleData, etablissements } = loadCatalog();
 
-  return <AdvancedPageClient resources={resources} levelOrder={levelOrder} styleData={styleData} />;
+  return <AdvancedPageClient resources={resources} levelOrder={levelOrder} styleData={styleData} etablissements={etablissements} />;
 }

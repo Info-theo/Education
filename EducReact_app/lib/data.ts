@@ -1,6 +1,6 @@
 import path from "path";
 import { loadCatalog as loadSharedCatalog, printIssues } from "../../tools/catalog.mjs";
-import type { Resource, StyleCatalog } from "../types/resources";
+import type { Etablissement, Resource, StyleCatalog } from "../types/resources";
 
 /**
  * Dossier des ressources (JSON des cours), partagé avec l'app Flutter.
@@ -14,7 +14,12 @@ export const resourcesDir = process.env.RESOURCES_DIR
  * Charge le catalogue via le module partagé tools/catalog.mjs (même logique que l'app Flutter).
  * Les ressources invalides sont écartées ; les erreurs sont affichées dans la console du serveur.
  */
-export function loadCatalog(): { resources: Resource[]; levelOrder: string[]; styleData: StyleCatalog } {
+export function loadCatalog(): {
+  resources: Resource[];
+  levelOrder: string[];
+  styleData: StyleCatalog;
+  etablissements: Etablissement[];
+} {
   const { catalog, issues } = loadSharedCatalog(resourcesDir);
   printIssues(issues, { warnings: false });
 
@@ -22,5 +27,6 @@ export function loadCatalog(): { resources: Resource[]; levelOrder: string[]; st
     resources: catalog.resources,
     levelOrder: catalog.ordreNiveaux,
     styleData: { ...catalog.styles, ordreNiveaux: catalog.ordreNiveaux },
+    etablissements: catalog.etablissements,
   };
 }

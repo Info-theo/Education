@@ -238,6 +238,45 @@ export function loadCatalog(resourcesDir) {
     }
   }
 
+  /* ---------- etablissements.json : écoles, universités, lycées… ---------- */
+
+  // Une ressource est rattachée à un établissement quand sa « source » contient
+  // l'un de ses motifs. Sert au filtre « Établissement » du site.
+  let etablissements = [];
+  const etabFile = path.join(resourcesDir, "etablissements.json");
+  if (fs.existsSync(etabFile)) {
+    try {
+      const data = readJson(etabFile);
+      const types = Array.isArray(data.types) ? data.types.map(nfc) : [];
+      const liste = (Array.isArray(data.etablissements) ? data.etablissements : [])
+        .map((e, i) => {
+          const nom = nfc(e?.nom);
+          const motifs = (Array.isArray(e?.motifs) ? e.motifs : []).map(nfc).filter(Boolean);
+          if (!nom || !motifs.length) {
+            report("error", "etablissements.json", `établissement n°${i + 1} : « nom » et « motifs » sont obligatoires`);
+            return null;
+          }
+          return { nom, type: nfc(e.type) || "Autres", motifs: motifs.map((m) => m.toLocaleLowerCase("fr")) };
+        })
+        .filter(Boolean);
+      const rang = (t) => (types.includes(t) ? types.indexOf(t) : types.length);
+      liste.sort((a, b) => rang(a.type) - rang(b.type));
+
+      for (const r of resources) {
+        const source = r.source.toLocaleLowerCase("fr");
+        const noms = liste.filter((e) => e.motifs.some((m) => source.includes(m))).map((e) => e.nom);
+        if (noms.length) r.etablissements = noms;
+      }
+      for (const e of liste) {
+        const n = resources.filter((r) => r.etablissements?.includes(e.nom)).length;
+        if (n === 0) report("warning", "etablissements.json", `« ${e.nom} » : aucune ressource ne correspond à ses motifs`);
+        else etablissements.push({ nom: e.nom, type: e.type });
+      }
+    } catch (e) {
+      report("error", "etablissements.json", `JSON invalide : ${e.message}`);
+    }
+  }
+
   /* ---------- Cohérence avec generic_data.json ---------- */
 
   const niveaux = new Set(resources.map((r) => r.niveau));
@@ -260,6 +299,7 @@ export function loadCatalog(resourcesDir) {
       generatedAt: new Date().toISOString(),
       ordreNiveaux,
       styles,
+      etablissements,
       resources,
     },
     issues,

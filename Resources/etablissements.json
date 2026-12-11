@@ -1,0 +1,30 @@
+{
+  "_comment": "Établissements (écoles, universités, lycées…) dont viennent certaines ressources. Une ressource est rattachée à un établissement quand son champ « source » contient l'un des « motifs » (sans tenir compte des majuscules). Sert au filtre « Établissement » du site. Ordre d'affichage : celui des types, puis celui de la liste.",
+  "types": ["Grandes écoles", "Universités", "Universités numériques", "Lycées et collèges", "Académies"],
+  "etablissements": [
+    { "nom": "École polytechnique (l'X)", "type": "Grandes écoles", "motifs": ["École polytechnique"] },
+    { "nom": "ENS (Paris)", "type": "Grandes écoles", "motifs": ["ENS (Paris)", "(ENS)", "ENS / Université Paris-Saclay"] },
+    { "nom": "ENS de Lyon", "type": "Grandes écoles", "motifs": ["ENS de Lyon"] },
+    { "nom": "HEC Paris", "type": "Grandes écoles", "motifs": ["HEC Paris"] },
+    { "nom": "ESSEC", "type": "Grandes écoles", "motifs": ["ESSEC"] },
+
+    { "nom": "Université Paris-Saclay", "type": "Universités", "motifs": ["Université Paris-Saclay"] },
+    { "nom": "Université de Lille", "type": "Universités", "motifs": ["Université de Lille"] },
+    { "nom": "Université Toulouse III", "type": "Universités", "motifs": ["Université Toulouse III"] },
+    { "nom": "MIT", "type": "Universités", "motifs": ["MIT OpenCourseWare", "MIT Sloan"] },
+    { "nom": "Stanford University", "type": "Universités", "motifs": ["Stanford University"] },
+    { "nom": "Université du Colorado", "type": "Universités", "motifs": ["Université du Colorado"] },
+
+    { "nom": "Unisciel", "type": "Universités numériques", "motifs": ["Unisciel"] },
+    { "nom": "UNIT", "type": "Universités numériques", "motifs": ["UNIT (Université numérique"] },
+    { "nom": "AUNEGe", "type": "Universités numériques", "motifs": ["AUNEGe"] },
+    { "nom": "UOH", "type": "Universités numériques", "motifs": ["UOH (Université ouverte"] },
+
+    { "nom": "Lycée La Martinière Monplaisir (Lyon)", "type": "Lycées et collèges", "motifs": ["La Martinière Monplaisir"] },
+    { "nom": "Lycée Saint-Aspais", "type": "Lycées et collèges", "motifs": ["Saint-Aspais"] },
+    { "nom": "Collège François d'Assise", "type": "Lycées et collèges", "motifs": ["Collège François d'Assise"] },
+
+    { "nom": "Académie de Versailles", "type": "Académies", "motifs": ["Académie de Versailles"] },
+    { "nom": "Académie de Lille", "type": "Académies", "motifs": ["Académie de Lille"] }
+  ]
+}

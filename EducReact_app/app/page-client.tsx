@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState, type CSSProperties } from "react";
-import type { ColorPalette, Resource, StyleCatalog } from "../types/resources";
+import type { ColorPalette, Etablissement, Resource, StyleCatalog } from "../types/resources";
 import { rateUrl, readRatings, saveRating, suggestUrl } from "../lib/feedback";
 import { KINDS, byNature, kindInfo, matchesKind, natureOf, type Kind } from "../lib/kinds";
 
@@ -106,10 +106,12 @@ export default function PageClient({
   resources,
   levelOrder = [],
   styleData = {},
+  etablissements = [],
 }: {
   resources: Resource[];
   levelOrder?: string[];
   styleData?: StyleCatalog;
+  etablissements?: Etablissement[];
 }) {
   const [openCycle, setOpenCycle] = useState<string | null>(null);
   const [niveau, setNiveau] = useState<string | null>(null);
@@ -118,6 +120,8 @@ export default function PageClient({
   /** Filtre par catégorie (cours complets, exercices…) ; conservé quand on change de matière. */
   const [kind, setKind] = useState<Kind | null>(null);
   const [lastNiveau, setLastNiveau] = useState<string | null>(null);
+  /** Établissement choisi depuis l'accueil : toutes ses ressources, sans passer par la classe ni la matière. */
+  const [etab, setEtab] = useState<string | null>(null);
 
   const step = !niveau ? 1 : !matiere ? 2 : 3;
 
@@ -127,7 +131,7 @@ export default function PageClient({
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "smooth" });
-  }, [step]);
+  }, [step, etab]);
 
   /* ---------- Données dérivées ---------- */
 
@@ -211,9 +215,52 @@ export default function PageClient({
     return [...map.entries()];
   }, [resultats, matiere]);
 
+  /* ---------- Établissements ---------- */
+
+  const levelRank = (n: string) => {
+    const i = niveauxDisponibles.indexOf(n);
+    return i < 0 ? 999 : i;
+  };
+
+  /** Accueil : établissements regroupés par type, avec leur nombre de ressources. */
+  const etabGroups = useMemo(() => {
+    const groups = new Map<string, { nom: string; count: number }[]>();
+    for (const e of etablissements) {
+      const count = resources.filter((r) => r.etablissements?.includes(e.nom)).length;
+      if (count) groups.set(e.type, [...(groups.get(e.type) ?? []), { nom: e.nom, count }]);
+    }
+    return [...groups.entries()];
+  }, [etablissements, resources]);
+
+  const ressourcesEtab = useMemo(
+    () => (etab ? resources.filter((r) => r.etablissements?.includes(etab)) : []),
+    [resources, etab]
+  );
+  const kindCountsEtab = useMemo(
+    () => KINDS.map((k) => ({ ...k, count: ressourcesEtab.filter((r) => matchesKind(r, k.id)).length })),
+    [ressourcesEtab]
+  );
+  const resultatsEtab = useMemo(
+    () => (kind ? ressourcesEtab.filter((r) => matchesKind(r, kind)) : ressourcesEtab),
+    [ressourcesEtab, kind]
+  );
+  /** Groupes « classe · matière », dans l'ordre des classes. */
+  const groupesEtab = useMemo(() => {
+    const sorted = resultatsEtab
+      .slice()
+      .sort((a, b) => levelRank(a.niveau) - levelRank(b.niveau) || a.matiere.localeCompare(b.matiere, "fr") || byNature(a, b));
+    const map = new Map<string, Resource[]>();
+    sorted.forEach((r) => {
+      const key = `${r.niveau} · ${r.matiere}`;
+      map.set(key, [...(map.get(key) ?? []), r]);
+    });
+    return [...map.entries()];
+  }, [resultatsEtab, niveauxDisponibles]);
+
   /* ---------- Actions ---------- */
 
   const goHome = () => {
+    setEtab(null);
     setNiveau(null);
     setMatiere(null);
     setCourse(null);
@@ -270,12 +317,12 @@ export default function PageClient({
             </span>
           </div>
           <h1>
-            {step === 1 && "Trouve des cours et des vidéos pour réviser, du CP à la fac."}
+            {step === 1 && (etab ? `🏛️ ${etab}` : "Trouve des cours et des vidéos pour réviser, du CP à la fac.")}
             {step === 2 && `En ${niveau}, qu'est-ce que tu veux réviser ?`}
             {step === 3 && `${matiereLabel} · ${niveau}`}
           </h1>
         </div>
-        <ol className="steps" aria-label="Étapes">
+        <ol className="steps" aria-label="Étapes" style={etab ? { display: "none" } : undefined}>
           {["Ta classe", "Ta matière", "Les ressources"].map((label, i) => {
             const n = i + 1;
             const state = n < step ? "done" : n === step ? "current" : "";
@@ -321,8 +368,82 @@ export default function PageClient({
         </nav>
       ) : null}
 
+      {/* ---------------- Ressources d'un établissement ---------------- */}
+      {etab ? (
+        <>
+          <nav className="breadcrumb" aria-label="Fil d'Ariane">
+            <ol>
+              <li>
+                <button type="button" className="crumb" onClick={goHome}>
+                  🏠 Accueil
+                </button>
+              </li>
+              <li>
+                <button type="button" className="crumb" aria-current="page">
+                  🏛️ {etab}
+                </button>
+              </li>
+            </ol>
+          </nav>
+
+          <section className="section-head">
+            <div>
+              <p className="eyebrow">Établissement</p>
+              <h2>
+                {kind ? `${kindInfo(kind).icon} ${kindCount(resultatsEtab.length, kind)}` : plural(resultatsEtab.length, "ressource")}
+              </h2>
+            </div>
+            <p className="section-note">
+              {plural(new Set(ressourcesEtab.map((r) => r.niveau)).size, "classe")} ·{" "}
+              {plural(new Set(ressourcesEtab.map((r) => r.matiere)).size, "matière")}
+            </p>
+          </section>
+
+          <div className="kind-filter" role="group" aria-label="Filtrer par catégorie">
+            <button type="button" className="kind-chip" aria-pressed={kind === null} onClick={() => setKind(null)}>
+              Tout <span className="kind-count">{ressourcesEtab.length}</span>
+            </button>
+            {kindCountsEtab
+              .filter((k) => k.count > 0 || k.id === kind)
+              .map((k) => (
+                <button
+                  key={k.id}
+                  type="button"
+                  className="kind-chip"
+                  title={k.hint}
+                  aria-pressed={kind === k.id}
+                  onClick={() => setKind((prev) => (prev === k.id ? null : k.id))}
+                >
+                  {k.icon} {k.label} <span className="kind-count">{k.count}</span>
+                </button>
+              ))}
+          </div>
+
+          {groupesEtab.length === 0 ? <EmptyState onBack={() => setKind(null)} /> : null}
+
+          {groupesEtab.map(([titre, items]) => (
+            <section key={titre} className="group">
+              <h3 className="group-title">
+                {styleData.icons?.matieres?.[items[0].matiere] ?? "📘"} {titre}
+                <span className="group-count">{items.length}</span>
+              </h3>
+              <div className="results-grid">
+                {items.map((r, i) => (
+                  <ResourceCard
+                    key={`${r.sourceFile}-${r.titre}-${r.url}`}
+                    resource={r}
+                    palette={palette(r.matiere, "matiere")}
+                    delay={i * 40}
+                  />
+                ))}
+              </div>
+            </section>
+          ))}
+        </>
+      ) : null}
+
       {/* ---------------- Étape 1 : la classe ---------------- */}
-      {step === 1 ? (
+      {step === 1 && !etab ? (
         <>
           {lastNiveau && niveauxDisponibles.includes(lastNiveau) ? (
             <div className="resume">
@@ -395,6 +516,27 @@ export default function PageClient({
                 </div>
               </section>
             ))}
+
+          {etabGroups.length ? (
+            <section className="etab-panel card-surface">
+              <h3>🏛️ Ou cherche par établissement</h3>
+              <p className="etab-hint">
+                Tous les cours d&apos;une école, d&apos;une université ou d&apos;un lycée, sans choisir de classe ni de matière.
+              </p>
+              {etabGroups.map(([type, list]) => (
+                <div key={type} className="etab-group">
+                  <p className="etab-type">{type}</p>
+                  <div className="kind-filter">
+                    {list.map((e) => (
+                      <button key={e.nom} type="button" className="kind-chip" onClick={() => setEtab(e.nom)}>
+                        {e.nom} <span className="kind-count">{e.count}</span>
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </section>
+          ) : null}
         </>
       ) : null}
 
