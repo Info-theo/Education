@@ -135,6 +135,9 @@ function description(s: Site) {
   return texte.charAt(0).toLocaleUpperCase("fr") + texte.slice(1);
 }
 
+// Régénérée au plus toutes les heures sur Vercel (ISR) ; ignoré pour l'export statique.
+export const revalidate = 3600;
+
 export default async function ThanksPage() {
   const { resources, levelOrder } = await loadCatalog();
   const sites = groupSites(resources, levelOrder);

@@ -1,4 +1,5 @@
 import path from "path";
+import { cache } from "react";
 import { loadCatalog as loadSharedCatalog, printIssues } from "../../tools/catalog.mjs";
 import type { ColorPalette, Etablissement, Resource, ResourceNature, StyleCatalog } from "../types/resources";
 
@@ -27,19 +28,22 @@ export const dataSource: "supabase" | "json" =
 /** Ordre d'affichage des types d'établissement (comme dans etablissements.json). */
 const ORDRE_TYPES = ["Grandes écoles", "Universités", "Universités numériques", "Lycées et collèges", "Académies", "Autres"];
 
-/** Durée de cache des lectures Supabase côté serveur (ISR si le site n'est pas exporté en statique). */
+/**
+ * Durée de cache des lectures Supabase (en secondes). Doit valoir la même chose que
+ * « export const revalidate » des pages (Next.js exige une valeur littérale là-bas).
+ */
 const REVALIDATE_SECONDS = 3600;
 
-let cache: Promise<CatalogData> | null = null;
-
 /**
- * Charge le catalogue. Une seule lecture par build : les quatre pages partagent le résultat.
- * Avec Supabase : la vue « catalogue » (une ligne par ressource × classe × matière) et les référentiels.
+ * Charge le catalogue. Avec Supabase : la vue « catalogue » (une ligne par ressource × classe ×
+ * matière) et les référentiels. Les requêtes passent par le cache de données de Next.js
+ * (fetch + revalidate) : identiques d'une page à l'autre, elles ne sont faites qu'une fois par
+ * période, au build comme lors des régénérations ISR sur Vercel. « cache » de React évite en plus
+ * de refaire le travail plusieurs fois pendant le rendu d'une même page.
  */
-export function loadCatalog(): Promise<CatalogData> {
-  cache ??= dataSource === "supabase" ? loadFromSupabase() : Promise.resolve(loadFromJson());
-  return cache;
-}
+export const loadCatalog = cache(
+  (): Promise<CatalogData> => (dataSource === "supabase" ? loadFromSupabase() : Promise.resolve(loadFromJson()))
+);
 
 /* ---------- JSON (Resources/) ---------- */
 
