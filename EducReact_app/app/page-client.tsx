@@ -288,53 +288,110 @@ export default function PageClient({
 
   const matiereLabel = matiere === ALL_SUBJECTS ? "Toutes les matières" : matiere;
 
+  /** Chiffres de l'introduction : ressources (liens uniques), sites, classes et matières couvertes. */
+  const stats = useMemo(
+    () => [
+      { value: new Set(resources.map((r) => r.url)).size, label: "ressources" },
+      { value: new Set(resources.map((r) => r.source.trim().toLocaleLowerCase("fr")).filter(Boolean)).size, label: "sites sources" },
+      { value: new Set(resources.map((r) => r.niveau)).size, label: "classes" },
+      { value: new Set(resources.map((r) => r.matiere)).size, label: "matières" },
+    ],
+    [resources]
+  );
+
+  const suggestHref = suggestUrl(niveau, matiere && matiere !== ALL_SUBJECTS ? matiere : null);
+
   /* ---------- Rendu ---------- */
 
   return (
     <main className="page-shell" style={shellStyle}>
-      <header className="hero card-surface">
-        <div>
-          <div className="hero-top">
-            <p className="eyebrow">Ressources pédagogiques</p>
-            <span className="hero-links">
-              <a
-                href={suggestUrl(niveau, matiere && matiere !== ALL_SUBJECTS ? matiere : null)}
-                target="_blank"
-                rel="noreferrer"
-                className="switch-link"
-              >
-                💡 Suggérer une ressource
+      <header className="topbar">
+        <button type="button" className="brand" onClick={goHome} aria-label="Accueil">
+          <span className="brand-mark" aria-hidden="true">R</span>
+          <span className="brand-name">Ressources pédagogiques</span>
+        </button>
+        <nav className="topnav" aria-label="Navigation principale">
+          <Link href="/avance">Recherche avancée</Link>
+          <Link href="/tableau">Tableau</Link>
+          <Link href="/remerciements">Remerciements</Link>
+          <a href={suggestHref} target="_blank" rel="noreferrer" className="topnav-cta">
+            Suggérer une ressource
+          </a>
+        </nav>
+      </header>
+
+      {step === 1 && !etab ? (
+        <section className="intro" aria-labelledby="intro-title">
+          <div className="intro-main">
+            <p className="intro-kicker">Gratuit · sans inscription · du CP au master</p>
+            <h1 id="intro-title">Des cours gratuits de qualité, triés par classe et par matière.</h1>
+            <p className="intro-lead">
+              Enseignants, universités, grandes écoles et sites éducatifs publient en ligne d&apos;excellents cours,
+              exercices et vidéos. Nous les sélectionnons et les rangeons pour que tu trouves en quelques clics ceux
+              qui correspondent à ta classe et à ta matière.
+            </p>
+            <div className="intro-actions">
+              <a href="#classes" className="btn btn-primary">
+                Choisir ma classe
               </a>
-              <Link href="/tableau" className="switch-link">
-                📋 Tableau
+              <Link href="/avance" className="btn btn-ghost">
+                Recherche avancée
               </Link>
-              <Link href="/remerciements" className="switch-link">
-                💐 Remerciements
-              </Link>
-              <Link href="/avance" className="switch-link">
-                Recherche avancée →
-              </Link>
-            </span>
+            </div>
+            <dl className="intro-stats">
+              {stats.map((st) => (
+                <div key={st.label}>
+                  <dt>{st.label}</dt>
+                  <dd>{st.value.toLocaleString("fr-FR")}</dd>
+                </div>
+              ))}
+            </dl>
           </div>
+          <ol className="intro-how" aria-label="Comment ça marche">
+            <li>
+              <span className="how-num">1</span>
+              <div>
+                <strong>Choisis ta classe</strong>
+                <p>Primaire, collège, lycée, classes prépa ou université.</p>
+              </div>
+            </li>
+            <li>
+              <span className="how-num">2</span>
+              <div>
+                <strong>Choisis ta matière</strong>
+                <p>Et filtre selon ton besoin : cours complets, exercices ou vidéos.</p>
+              </div>
+            </li>
+            <li>
+              <span className="how-num">3</span>
+              <div>
+                <strong>Ouvre les ressources</strong>
+                <p>Des liens directs vers les sites d&apos;origine, vérifiés chaque semaine.</p>
+              </div>
+            </li>
+          </ol>
+        </section>
+      ) : (
+        <header className="hero card-surface">
           <h1>
-            {step === 1 && (etab ? `🏛️ ${etab}` : "Trouve des cours et des vidéos pour réviser, du CP à la fac.")}
+            {step === 1 && etab && `🏛️ ${etab}`}
             {step === 2 && `En ${niveau}, qu'est-ce que tu veux réviser ?`}
             {step === 3 && `${matiereLabel} · ${niveau}`}
           </h1>
-        </div>
-        <ol className="steps" aria-label="Étapes" style={etab ? { display: "none" } : undefined}>
-          {["Ta classe", "Ta matière", "Les ressources"].map((label, i) => {
-            const n = i + 1;
-            const state = n < step ? "done" : n === step ? "current" : "";
-            return (
-              <li key={label} className={`step ${state}`} aria-current={n === step ? "step" : undefined}>
-                <span className="step-num">{n < step ? "✓" : n}</span>
-                {label}
-              </li>
-            );
-          })}
-        </ol>
-      </header>
+          <ol className="steps" aria-label="Étapes" style={etab ? { display: "none" } : undefined}>
+            {["Ta classe", "Ta matière", "Les ressources"].map((label, i) => {
+              const n = i + 1;
+              const state = n < step ? "done" : n === step ? "current" : "";
+              return (
+                <li key={label} className={`step ${state}`} aria-current={n === step ? "step" : undefined}>
+                  <span className="step-num">{n < step ? "✓" : n}</span>
+                  {label}
+                </li>
+              );
+            })}
+          </ol>
+        </header>
+      )}
 
       {step > 1 ? (
         <nav className="breadcrumb" aria-label="Fil d'Ariane">
@@ -454,7 +511,7 @@ export default function PageClient({
             </div>
           ) : null}
 
-          <section className="section-head">
+          <section className="section-head" id="classes">
             <div>
               <p className="eyebrow">Étape 1</p>
               <h2>Tu es en quelle classe ?</h2>
@@ -734,6 +791,20 @@ export default function PageClient({
           </aside>
         </>
       ) : null}
+
+      <footer className="site-footer">
+        <p>
+          Ressources pédagogiques recense des liens vers des contenus publiés gratuitement par leurs auteurs, qui en
+          restent propriétaires. Les liens sont vérifiés automatiquement chaque semaine.
+        </p>
+        <nav aria-label="Liens du pied de page">
+          <Link href="/remerciements">Remerciements</Link>
+          <Link href="/tableau">Tableau des ressources</Link>
+          <a href={suggestHref} target="_blank" rel="noreferrer">
+            Suggérer une ressource
+          </a>
+        </nav>
+      </footer>
     </main>
   );
 }
