@@ -3,8 +3,10 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState, type CSSProperties } from "react";
 import type { ColorPalette, Etablissement, Resource, StyleCatalog } from "../types/resources";
-import { rateUrl, readRatings, saveRating, suggestUrl } from "../lib/feedback";
+import { suggestHref } from "../lib/feedback";
+import StarRating from "../components/StarRating";
 import { KINDS, byNature, kindInfo, matchesKind, natureOf, type Kind } from "../lib/kinds";
+import { codeLangue, langueOf, languesPresentes, nomLangue } from "../lib/langues";
 
 /* ------------------------------------------------------------------ */
 /* Constantes                                                          */
@@ -119,6 +121,8 @@ export default function PageClient({
   const [course, setCourse] = useState<string | null>(null);
   /** Filtre par catégorie (cours complets, exercices…) ; conservé quand on change de matière. */
   const [kind, setKind] = useState<Kind | null>(null);
+  /** Filtre par langue du contenu (null : toutes) ; conservé d'une matière à l'autre, comme la catégorie. */
+  const [langue, setLangue] = useState<string | null>(null);
   const [lastNiveau, setLastNiveau] = useState<string | null>(null);
   /** Établissement choisi depuis l'accueil : toutes ses ressources, sans passer par la classe ni la matière. */
   const [etab, setEtab] = useState<string | null>(null);
@@ -200,9 +204,13 @@ export default function PageClient({
     [ressourcesCours]
   );
 
+  const languesCours = useMemo(() => languesPresentes(ressourcesCours), [ressourcesCours]);
   const resultats = useMemo(
-    () => (kind ? ressourcesCours.filter((r) => matchesKind(r, kind)) : ressourcesCours).slice().sort(byNature),
-    [ressourcesCours, kind]
+    () =>
+      ressourcesCours
+        .filter((r) => (!kind || matchesKind(r, kind)) && (!langue || langueOf(r) === langue))
+        .sort(byNature),
+    [ressourcesCours, kind, langue]
   );
 
   // Regroupement : par matière en vue « toutes », sinon par chapitre.
@@ -240,9 +248,10 @@ export default function PageClient({
     () => KINDS.map((k) => ({ ...k, count: ressourcesEtab.filter((r) => matchesKind(r, k.id)).length })),
     [ressourcesEtab]
   );
+  const languesEtab = useMemo(() => languesPresentes(ressourcesEtab), [ressourcesEtab]);
   const resultatsEtab = useMemo(
-    () => (kind ? ressourcesEtab.filter((r) => matchesKind(r, kind)) : ressourcesEtab),
-    [ressourcesEtab, kind]
+    () => ressourcesEtab.filter((r) => (!kind || matchesKind(r, kind)) && (!langue || langueOf(r) === langue)),
+    [ressourcesEtab, kind, langue]
   );
   /** Groupes « classe · matière », dans l'ordre des classes. */
   const groupesEtab = useMemo(() => {
@@ -299,7 +308,7 @@ export default function PageClient({
     [resources]
   );
 
-  const suggestHref = suggestUrl(niveau, matiere && matiere !== ALL_SUBJECTS ? matiere : null);
+  const lienSuggestion = suggestHref(niveau, matiere && matiere !== ALL_SUBJECTS ? matiere : null);
 
   /* ---------- Rendu ---------- */
 
@@ -314,9 +323,9 @@ export default function PageClient({
           <Link href="/avance">Recherche avancée</Link>
           <Link href="/tableau">Tableau</Link>
           <Link href="/remerciements">Remerciements</Link>
-          <a href={suggestHref} target="_blank" rel="noreferrer" className="topnav-cta">
+          <Link href={lienSuggestion} className="topnav-cta">
             Suggérer une ressource
-          </a>
+          </Link>
         </nav>
       </header>
 
@@ -475,8 +484,16 @@ export default function PageClient({
                 </button>
               ))}
           </div>
+          <LangueFilter langues={languesEtab} value={langue} onChange={setLangue} />
 
-          {groupesEtab.length === 0 ? <EmptyState onBack={() => setKind(null)} /> : null}
+          {groupesEtab.length === 0 ? (
+            <EmptyState
+              onBack={() => {
+                setKind(null);
+                setLangue(null);
+              }}
+            />
+          ) : null}
 
           {groupesEtab.map(([titre, items]) => (
             <section key={titre} className="group">
@@ -742,15 +759,27 @@ export default function PageClient({
                 </button>
               ))}
           </div>
+          <LangueFilter langues={languesCours} value={langue} onChange={setLangue} />
           {kind ? <p className="kind-hint">{kindInfo(kind).hint}</p> : null}
 
-          {groupes.length === 0 && kind && ressourcesCours.length > 0 ? (
+          {groupes.length === 0 && (kind || langue) && ressourcesCours.length > 0 ? (
             <div className="empty card-surface">
-              <div className="empty-icon">{kindInfo(kind).icon}</div>
-              <h3>Pas encore de « {kindInfo(kind).label.toLowerCase()} » ici</h3>
+              <div className="empty-icon">{kind ? kindInfo(kind).icon : "🌐"}</div>
+              <h3>
+                {kind
+                  ? `Pas encore de « ${kindInfo(kind).label.toLowerCase()} »${langue ? ` en ${nomLangue(langue).toLocaleLowerCase("fr")}` : ""} ici`
+                  : `Pas de ressource en ${nomLangue(langue!).toLocaleLowerCase("fr")} ici`}
+              </h3>
               <p>D'autres ressources existent pour ce choix.</p>
               <p style={{ marginTop: 14 }}>
-                <button type="button" className="resume-btn" onClick={() => setKind(null)}>
+                <button
+                  type="button"
+                  className="resume-btn"
+                  onClick={() => {
+                    setKind(null);
+                    setLangue(null);
+                  }}
+                >
                   Tout afficher ({ressourcesCours.length})
                 </button>
               </p>
@@ -780,14 +809,9 @@ export default function PageClient({
 
           <aside className="suggest card-surface">
             <span>💡 Tu connais une bonne ressource pour {matiere === ALL_SUBJECTS ? `la ${niveau}` : `${matiereLabel} en ${niveau}`} ?</span>
-            <a
-              className="resume-btn"
-              href={suggestUrl(niveau, matiere !== ALL_SUBJECTS ? matiere : null)}
-              target="_blank"
-              rel="noreferrer"
-            >
-              Suggérer une ressource ↗
-            </a>
+            <Link className="resume-btn" href={lienSuggestion}>
+              Suggérer une ressource →
+            </Link>
           </aside>
         </>
       ) : null}
@@ -800,9 +824,7 @@ export default function PageClient({
         <nav aria-label="Liens du pied de page">
           <Link href="/remerciements">Remerciements</Link>
           <Link href="/tableau">Tableau des ressources</Link>
-          <a href={suggestHref} target="_blank" rel="noreferrer">
-            Suggérer une ressource
-          </a>
+          <Link href={lienSuggestion}>Suggérer une ressource</Link>
         </nav>
       </footer>
     </main>
@@ -858,6 +880,11 @@ function ResourceCard({
             {info.icon} {info.label}
           </span>
           {r.chapitre ? <span className="tag neutral">{r.chapitre}</span> : null}
+          {langueOf(r) !== "fr" ? (
+            <span className="tag neutral" title={`Contenu en ${nomLangue(langueOf(r)).toLocaleLowerCase("fr")}`}>
+              🌐 En {nomLangue(langueOf(r)).toLocaleLowerCase("fr")}
+            </span>
+          ) : null}
         </div>
 
         <h3>{r.titre}</h3>
@@ -892,55 +919,47 @@ function ResourceCard({
           {info.action} ↗
         </a>
 
-        <StarRating resource={r} />
+        <StarRating url={r.url} />
       </div>
     </article>
   );
 }
 
 /* ------------------------------------------------------------------ */
-/* Note d'une ressource (ouvre le formulaire GitHub pré-rempli)        */
+/* État vide                                                           */
 /* ------------------------------------------------------------------ */
 
-function StarRating({ resource: r }: { resource: Resource }) {
-  const [given, setGiven] = useState<number | null>(null);
-  const [hover, setHover] = useState(0);
-
-  useEffect(() => {
-    setGiven(readRatings()[r.url] ?? null);
-  }, [r.url]);
-
-  const shown = hover || given || 0;
-
+/** Puces « Toutes langues / Français / Anglais… », affichées seulement si plusieurs langues sont présentes. */
+function LangueFilter({
+  langues,
+  value,
+  onChange,
+}: {
+  langues: { code: string; count: number }[];
+  value: string | null;
+  onChange: (code: string | null) => void;
+}) {
+  if (langues.length < 2 && !value) return null;
   return (
-    <div className="rating" onMouseLeave={() => setHover(0)}>
-      <span className="rating-label">{given ? `Ta note : ${given}/5` : "Noter :"}</span>
-      {[1, 2, 3, 4, 5].map((n) => (
-        <a
-          key={n}
-          className={`star ${n <= shown ? "on" : ""}`}
-          href={rateUrl(r, n)}
-          target="_blank"
-          rel="noreferrer"
-          aria-label={`Noter ${n} sur 5`}
-          title={`${n}/5 : ouvre le formulaire de note`}
-          onMouseEnter={() => setHover(n)}
-          onFocus={() => setHover(n)}
-          onClick={() => {
-            saveRating(r.url, n);
-            setGiven(n);
-          }}
+    <div className="kind-filter langue-filter" role="group" aria-label="Filtrer par langue">
+      <span className="langue-label">Langue :</span>
+      <button type="button" className="kind-chip" aria-pressed={value === null} onClick={() => onChange(null)}>
+        Toutes
+      </button>
+      {langues.map((l) => (
+        <button
+          key={l.code}
+          type="button"
+          className="kind-chip"
+          aria-pressed={value === l.code}
+          onClick={() => onChange(value === l.code ? null : l.code)}
         >
-          ★
-        </a>
+          <span className="langue-code">{codeLangue(l.code)}</span> {nomLangue(l.code)} <span className="kind-count">{l.count}</span>
+        </button>
       ))}
     </div>
   );
 }
-
-/* ------------------------------------------------------------------ */
-/* État vide                                                           */
-/* ------------------------------------------------------------------ */
 
 function EmptyState({ onBack }: { onBack: () => void }) {
   return (

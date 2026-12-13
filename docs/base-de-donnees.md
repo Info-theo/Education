@@ -70,8 +70,7 @@ erDiagram
         text statut "actif | archive"
         text titre_page
         text lien_etat
-        int nb_notes "trigger"
-        numeric note_moyenne "trigger"
+        text langue "fr par défaut"
     }
     classements {
         bigint ressource_id PK,FK
@@ -89,6 +88,7 @@ erDiagram
         uuid user_id PK,FK
         smallint note "1 à 5"
         text commentaire
+        timestamptz maj_le
     }
     favoris {
         uuid user_id PK,FK
@@ -96,8 +96,10 @@ erDiagram
     }
     suggestions {
         bigint id PK
-        uuid user_id FK
+        uuid visiteur "navigateur, anti-abus"
         text url
+        text titre
+        text commentaire
         smallint niveau_id FK
         smallint matiere_id FK
         text statut "en_attente | acceptee | refusee"
@@ -113,10 +115,10 @@ erDiagram
 | **Référentiels en `smallint`** (cycles, niveaux, matières, établissements, sources) | Tables minuscules, jointures et index très compacts. Les cycles, ordres, couleurs et icônes, aujourd'hui codés en dur à 5 endroits et dans `generic_data.json`, deviennent des données. |
 | **Établissement porté par la source** | Plus de motifs à maintenir : « Géoconfluences (ENS de Lyon) » pointe vers « ENS de Lyon ». |
 | **Vue `catalogue`** | Tout ce qu'affiche le site en une requête, sans logique côté client. |
-| **Moyenne des notes par trigger** | Le site lit `note_moyenne` et `nb_notes` directement, sans `avg()` à chaque affichage. |
+| **Notes et suggestions privées** | Lisibles seulement par l'admin (RLS). Les visiteurs écrivent par deux fonctions, `suggerer()` (sans compte) et `noter()` (compte requis), qui valident les données. Les moyennes sont calculées dans la page `/admin`. |
 | **`parties` en `jsonb`** | Rare et toujours lu avec la ressource : pas de table ni de jointure en plus. |
 | **Index ciblés** | `(niveau_id, matiere_id)` pour le filtre principal, index partiels sur les ressources actives et les suggestions en attente. |
-| **RLS** | Lecture publique du catalogue ; écriture réservée aux admins ; chacun gère ses notes, favoris et suggestions. La connexion anonyme de Supabase permet de noter sans créer de compte. |
+| **RLS** | Lecture publique du catalogue ; écriture réservée aux admins ; chacun gère ses notes et favoris ; suggestions et notes de tous visibles par l'admin seulement. |
 
 ## Coût et rapidité
 
@@ -167,3 +169,24 @@ variables d'environnement du projet sur Vercel). Sinon, ou avec `DATA_SOURCE=jso
 - Les lectures sont mises en cache une heure (`revalidate`) : utile dès que le site tourne sur Vercel sans
   export statique ; avec l'export statique (GitHub Pages), les données sont figées au build.
 - Le build affiche « Catalogue lu depuis Supabase : … » quand la base est utilisée.
+
+## Notes, suggestions et compte administrateur
+
+Migrations à exécuter dans l'ordre (SQL Editor), puis relancer l'import (`supabase/seed.sql`) :
+
+1. `20261213000000_langue.sql` : colonne `langue` (filtre « Langue »).
+2. `20261213010000_notes_suggestions_privees.sql` : notes et suggestions lisibles par l'admin seulement,
+   fonctions `suggerer()` et `noter()`, moyennes retirées de la vue publique.
+
+Créer le compte administrateur :
+
+1. **Authentication → Users → Add user → Create new user** : e-mail et mot de passe, « Auto Confirm User » coché.
+2. Dans le SQL Editor, lui donner le rôle admin (remplacer l'adresse) :
+   ```sql
+   update profils set role = 'admin'
+   where id = (select id from auth.users where email = 'mon.adresse@exemple.fr');
+   ```
+3. Conseillé : **Authentication → Sign In / Providers**, désactiver « Allow new users to sign up » tant que la
+   connexion des élèves n'est pas ouverte.
+
+La page `/admin` du site permet alors de se connecter et de lire suggestions et notes.

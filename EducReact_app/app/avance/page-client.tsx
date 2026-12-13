@@ -1,8 +1,10 @@
 "use client";
 
 import { useEffect, useMemo, useState, type CSSProperties } from "react";
-import { rateUrl, suggestUrl } from "../../lib/feedback";
+import { suggestHref } from "../../lib/feedback";
+import StarRating from "../../components/StarRating";
 import { KINDS, kindInfo, matchesKind, natureOf, type Kind } from "../../lib/kinds";
+import { codeLangue, langueOf, languesPresentes, nomLangue } from "../../lib/langues";
 import Link from "next/link";
 import type { ColorPalette, Etablissement, Resource, StyleCatalog } from "../../types/resources";
 
@@ -31,6 +33,8 @@ export default function PageClient({
   const [selectedCourseFiles, setSelectedCourseFiles] = useState<string[]>([]);
   const [selectedKinds, setSelectedKinds] = useState<Kind[]>([]);
   const [selectedEtabs, setSelectedEtabs] = useState<string[]>([]);
+  const [selectedLangues, setSelectedLangues] = useState<string[]>([]);
+  const langues = useMemo(() => languesPresentes(resources), [resources]);
 
   /** Ressources de l'établissement choisi (toutes si aucun). */
   const ressourcesEtab = useMemo(
@@ -162,9 +166,10 @@ export default function PageClient({
         const matchMatiere = selectedMatieres.length === 0 || selectedMatieres.includes(r.matiere);
         const matchCourse = selectedCourseFiles.length === 0 || selectedCourseFiles.includes(r.sourceFile ?? "");
         const matchKind = selectedKinds.length === 0 || selectedKinds.some((k) => matchesKind(r, k));
-        return matchNiveau && matchMatiere && matchCourse && matchKind;
+        const matchLangue = selectedLangues.length === 0 || selectedLangues.includes(langueOf(r));
+        return matchNiveau && matchMatiere && matchCourse && matchKind && matchLangue;
       }),
-    [ressourcesEtab, selectedNiveaux, selectedMatieres, selectedCourseFiles, selectedKinds]
+    [ressourcesEtab, selectedNiveaux, selectedMatieres, selectedCourseFiles, selectedKinds, selectedLangues]
   );
 
   return (
@@ -188,17 +193,15 @@ export default function PageClient({
           <Link href="/remerciements" className="switch-link">
             💐 Remerciements
           </Link>
-          <a
-            href={suggestUrl(
+          <Link
+            href={suggestHref(
               selectedNiveaux.length === 1 ? selectedNiveaux[0] : null,
               selectedMatieres.length === 1 ? selectedMatieres[0] : null
             )}
-            target="_blank"
-            rel="noreferrer"
             className="switch-link"
           >
             💡 Suggérer une ressource
-          </a>
+          </Link>
         </div>
       </section>
 
@@ -340,6 +343,37 @@ export default function PageClient({
           </div>
         </div>
 
+        {langues.length > 1 ? (
+          <div className="field filter-card">
+            <label>Langue</label>
+            <p className="helper-text">Langue du contenu : par exemple, les cours du MIT ou de Stanford sont en anglais.</p>
+            <div className="chip-grid">
+              <button
+                type="button"
+                className={selectedLangues.length === 0 ? "chip active" : "chip"}
+                onClick={() => setSelectedLangues([])}
+              >
+                <span className="chip-icon">🌐</span>
+                <span>Toutes</span>
+              </button>
+              {langues.map((l) => (
+                <button
+                  key={l.code}
+                  type="button"
+                  className={selectedLangues.includes(l.code) ? "chip active" : "chip"}
+                  onClick={() =>
+                    setSelectedLangues((prev) => (prev.includes(l.code) ? prev.filter((c) => c !== l.code) : [...prev, l.code]))
+                  }
+                >
+                  <span className="chip-icon langue-code">{codeLangue(l.code)}</span>
+                  <span>{nomLangue(l.code)}</span>
+                  <span className="chip-count">{l.count}</span>
+                </button>
+              ))}
+            </div>
+          </div>
+        ) : null}
+
         {canShowCourseFilters ? (
           <div className="field filter-card">
             <label>Cours</label>
@@ -379,7 +413,7 @@ export default function PageClient({
           <p className="eyebrow">Résultats</p>
           <h2>{resultats.length} ressource{resultats.length > 1 ? "s" : ""} affichée{resultats.length > 1 ? "s" : ""}</h2>
         </div>
-        <p className="mini-note">Filtres actifs : {selectedNiveaux.length ? selectedNiveaux.join(", ") : "Tous les niveaux"} • {selectedMatieres.length ? selectedMatieres.join(", ") : "Toutes les matières"} • {selectedKinds.length ? selectedKinds.map((k) => kindInfo(k).label).join(", ") : "Toutes les catégories"}{selectedEtabs.length ? ` • ${selectedEtabs.join(", ")}` : ""}</p>
+        <p className="mini-note">Filtres actifs : {selectedNiveaux.length ? selectedNiveaux.join(", ") : "Tous les niveaux"} • {selectedMatieres.length ? selectedMatieres.join(", ") : "Toutes les matières"} • {selectedKinds.length ? selectedKinds.map((k) => kindInfo(k).label).join(", ") : "Toutes les catégories"}{selectedEtabs.length ? ` • ${selectedEtabs.join(", ")}` : ""}{selectedLangues.length ? ` • ${selectedLangues.map(nomLangue).join(", ")}` : ""}</p>
       </section>
 
       <section className="results-grid">
@@ -402,6 +436,11 @@ export default function PageClient({
                 {kindInfo(natureOf(r)).icon} {kindInfo(natureOf(r)).tag}
               </span>
               {r.chapitre ? <span className="badge">Chapitre : {r.chapitre}</span> : null}
+              {langueOf(r) !== "fr" ? (
+                <span className="badge">
+                  🌐 En {nomLangue(langueOf(r)).toLocaleLowerCase("fr")}
+                </span>
+              ) : null}
             </div>
             <h2>{r.titre}</h2>
             {r.source ? <p className="resource-source">Source : {r.source}</p> : null}
@@ -427,9 +466,7 @@ export default function PageClient({
               </ul>
             ) : null}
 
-            <a className="rate-link" href={rateUrl(r)} target="_blank" rel="noreferrer">
-              ⭐ Noter cette ressource
-            </a>
+            <StarRating url={r.url} />
           </article>
         ))}
       </section>

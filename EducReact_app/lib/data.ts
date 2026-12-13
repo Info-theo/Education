@@ -74,6 +74,7 @@ interface CatalogueRow {
   matiere: string;
   source: string | null;
   etablissement: string | null;
+  langue?: string;
 }
 
 interface RefRow {
@@ -99,11 +100,19 @@ async function selectAll<T>(table: string, query: string): Promise<T[]> {
 }
 
 async function loadFromSupabase(): Promise<CatalogData> {
+  const colonnes = "id,url,titre,type,nature,chapitre,parties,niveau,niveau_ordre,matiere,source,etablissement";
+  const ordre = "order=niveau_ordre,matiere,id";
+  // « langue » vient de la migration 20261213000000_langue.sql : si elle n'est pas encore appliquée,
+  // on lit le catalogue sans (tout en français) plutôt que de casser le build.
+  const lireCatalogue = () =>
+    selectAll<CatalogueRow>("catalogue", `select=${colonnes},langue&${ordre}`).catch((e: Error) => {
+      if (!/langue/.test(e.message)) throw e;
+      console.warn("Supabase : colonne « langue » absente (migration 20261213000000_langue.sql à appliquer).");
+      return selectAll<CatalogueRow>("catalogue", `select=${colonnes}&${ordre}`);
+    });
+
   const [lignes, niveaux, matieres, etablissements] = await Promise.all([
-    selectAll<CatalogueRow>(
-      "catalogue",
-      "select=id,url,titre,type,nature,chapitre,parties,niveau,niveau_ordre,matiere,source,etablissement&order=niveau_ordre,matiere,id"
-    ),
+    lireCatalogue(),
     selectAll<RefRow & { ordre: number }>("niveaux", "select=nom,ordre,icone,couleurs&order=ordre"),
     selectAll<RefRow>("matieres", "select=nom,icone,couleurs&order=nom"),
     selectAll<Etablissement & { id: number }>("etablissements", "select=id,nom,type&order=id"),
@@ -118,6 +127,7 @@ async function loadFromSupabase(): Promise<CatalogData> {
     nature: r.nature,
     source: r.source ?? "",
     url: r.url,
+    langue: r.langue || "fr",
     ...(r.parties?.length ? { sousRessources: r.parties } : {}),
     ...(r.etablissement ? { etablissements: [r.etablissement] } : {}),
     // Un seul « cours » par classe et matière : garde le comportement des onglets de cours.

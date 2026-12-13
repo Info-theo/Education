@@ -20,6 +20,8 @@ Flutter_app/      application Flutter (mobile, web, Windows) — version guidée
 - `nature` : `cours` (cours complet, propre au niveau et qui suit le programme), `exercices` (entraînement, quiz)
   ou `ressource` (outil, site de référence ou général ; valeur par défaut). Les applications proposent un filtre
   Cours complets / Exercices / Ressources / Vidéos (« Vidéos » vient du `type`).
+- `langue` (facultatif) : langue du contenu, code à deux lettres (`en`, `es`…). Par défaut `fr` : ne l'indiquer
+  que pour un contenu dans une autre langue (cours du MIT en anglais…). Sert au filtre « Langue ».
 - `titrePage` (facultatif, aussi sur les sous-liens) : titre attendu de la page, pour détecter un contenu remplacé
   (voir « Vérifier les liens »).
 - `generic_data.json` : ordre des niveaux, couleurs et icônes des niveaux et des matières.
@@ -142,22 +144,19 @@ Le déploiement échoue si `Resources/` contient des erreurs (`node tools/build-
 
 ## Notes et suggestions des utilisateurs
 
-Sur chaque carte, les étoiles ⭐ ouvrent le formulaire **« Noter une ressource »**, pré-rempli
-(ressource, niveau, matière, note). Le bouton **💡 Suggérer une ressource** ouvre le formulaire de suggestion.
-Ce sont des formulaires d'issue GitHub (`.github/ISSUE_TEMPLATE/`) : pas de serveur, pas de secret,
-les réponses arrivent dans l'onglet **Issues** du dépôt.
+Site React (avec Supabase) : tout est enregistré dans la base et **visible uniquement par l'administrateur**,
+sur la page `/admin` (non liée depuis le site, connexion par e-mail et mot de passe).
 
-Pour récupérer les résultats :
+- **Suggestions** : bouton **Suggérer une ressource** → page `/suggerer`, sans compte. La fonction SQL
+  `suggerer()` valide l'adresse et limite les envois (10 par heure et par navigateur, 200 par heure en tout).
+  Dans `/admin`, chaque suggestion peut être acceptée, refusée ou supprimée ; une suggestion retenue s'ajoute
+  ensuite à la main dans le bon `cours.json`.
+- **Notes** : réservées aux personnes connectées (une note par compte et par ressource, modifiable). Les étoiles
+  ne s'affichent qu'une fois connecté ; elles seront visibles par tous les élèves quand la connexion sera ouverte
+  sur le site. Les moyennes et le détail sont dans `/admin`.
+- Mise en place : migrations `supabase/migrations/2026121300*.sql`, puis créer son compte et lui donner le rôle
+  admin (voir `docs/base-de-donnees.md`).
 
-```bash
-node tools/feedback.mjs                       # notes moyennes (les plus basses d'abord) + suggestions ouvertes
-node tools/feedback.mjs --report retours.md   # rapport Markdown, avec le JSON de chaque suggestion prêt à coller
-```
+L'app Flutter et la version GitHub Pages (sans Supabase) utilisent encore les formulaires d'issue GitHub
+(`.github/ISSUE_TEMPLATE/`, publics), lisibles avec `node tools/feedback.mjs`.
 
-- Une suggestion retenue : colle son bloc JSON dans le bon `cours.json`, lance `node tools/check-links.mjs`,
-  puis ferme l'issue (elle disparaît du rapport ; `--all` l'y remet).
-- Pour filtrer dans l'onglet Issues, crée les labels `note` et `suggestion` (Issues → Labels) : les formulaires
-  les appliquent automatiquement. Le script, lui, reconnaît aussi les issues par leur titre.
-- Limite : il faut un compte GitHub pour envoyer une note ou une suggestion, et les messages sont publics.
-- Autre dépôt : `NEXT_PUBLIC_FEEDBACK_REPO=compte/depot` au build React, `--dart-define=FEEDBACK_REPO=compte/depot`
-  pour Flutter, `--repo compte/depot` pour le script.

@@ -5,6 +5,7 @@
     "nature": "cours",
     "source": "Stanford University",
     "url": "https://cs231n.stanford.edu/",
+    "langue": "en",
     "titrePage": "Stanford University CS231n: Deep Learning for Computer Vision"
   },
   {
@@ -13,6 +14,7 @@
     "nature": "cours",
     "source": "Stanford University",
     "url": "https://web.stanford.edu/class/cs224n/",
+    "langue": "en",
     "titrePage": "Stanford CS 224N | Natural Language Processing with Deep Learning"
   }
 ]

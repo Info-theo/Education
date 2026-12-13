@@ -120,6 +120,7 @@ for (const [url, entrees] of parUrl) {
     chapitre: plusFrequent(entrees.map((r) => r.chapitre || "")) || null,
     parties: parties.map(({ titre: t, url: u }) => ({ titre: t, url: u })),
     titrePage: entrees.find((r) => r.titrePage)?.titrePage ?? null,
+    langue: entrees.find((r) => r.langue && r.langue !== "fr")?.langue ?? "fr",
     statut: "actif",
     motif: null,
   });
@@ -140,7 +141,7 @@ for (const a of archived) {
     continue;
   }
   const [niveau, matiere] = a.sourceFile.split("/");
-  ressources.push({ url: a.url, titre: a.titre, type: "link", nature: "ressource", source: null, chapitre: null, parties: [], titrePage: a.titrePage ?? null, statut: "archive", motif: a.motif || null });
+  ressources.push({ url: a.url, titre: a.titre, type: "link", nature: "ressource", source: null, chapitre: null, parties: [], titrePage: a.titrePage ?? null, langue: "fr", statut: "archive", motif: a.motif || null });
   classements.push({ url: a.url, niveau, matiere, titre: null });
   parUrl.set(a.url, []);
 }
@@ -196,15 +197,15 @@ left join etablissements e on e.nom = v.etablissement
 on conflict (nom) do update set url = excluded.url, etablissement_id = excluded.etablissement_id;`, "");
 
 sql.push("-- Ressources (l'état des liens et les notes déjà en base sont conservés)");
-sql.push(`insert into ressources (url, titre, type, nature, source_id, chapitre, parties, titre_page, statut, motif_archive)
-select v.url, v.titre, v.type, v.nature, s.id, v.chapitre, v.parties, v.titre_page, v.statut, v.motif
+sql.push(`insert into ressources (url, titre, type, nature, source_id, chapitre, parties, titre_page, langue, statut, motif_archive)
+select v.url, v.titre, v.type, v.nature, s.id, v.chapitre, v.parties, v.titre_page, v.langue, v.statut, v.motif
 from (values
-${values(ressources.map((r) => [q(r.url), q(r.titre), q(r.type), q(r.nature), `${q(r.source)}::text`, `${q(r.chapitre)}::text`, `${q(JSON.stringify(r.parties))}::jsonb`, `${q(r.titrePage)}::text`, q(r.statut), `${q(r.motif)}::text`]))}
-) as v (url, titre, type, nature, source, chapitre, parties, titre_page, statut, motif)
+${values(ressources.map((r) => [q(r.url), q(r.titre), q(r.type), q(r.nature), `${q(r.source)}::text`, `${q(r.chapitre)}::text`, `${q(JSON.stringify(r.parties))}::jsonb`, `${q(r.titrePage)}::text`, q(r.langue), q(r.statut), `${q(r.motif)}::text`]))}
+) as v (url, titre, type, nature, source, chapitre, parties, titre_page, langue, statut, motif)
 left join sources s on s.nom = v.source
 on conflict (url) do update set titre = excluded.titre, type = excluded.type, nature = excluded.nature,
   source_id = excluded.source_id, chapitre = excluded.chapitre, parties = excluded.parties,
-  titre_page = excluded.titre_page, statut = excluded.statut, motif_archive = excluded.motif_archive;`, "");
+  titre_page = excluded.titre_page, langue = excluded.langue, statut = excluded.statut, motif_archive = excluded.motif_archive;`, "");
 
 sql.push("-- Classements : remplacés pour les ressources importées");
 sql.push(`create temporary table import_classements (url text, niveau text, matiere text, titre text) on commit drop;

@@ -1378,3 +1378,277 @@ h3 {
     margin-left: 0;
   }
 }
+
+/* ---------- Filtre de langue ---------- */
+
+.langue-filter {
+  align-items: center;
+}
+
+.langue-label {
+  margin-right: 2px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.langue-code {
+  display: inline-grid;
+  place-items: center;
+  min-width: 26px;
+  padding: 1px 5px;
+  border-radius: 5px;
+  background: rgba(15, 31, 58, 0.08);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+[aria-pressed="true"] > .langue-code,
+.chip.active > .langue-code {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Étoiles : ce sont des boutons (notes envoyées à Supabase). */
+button.star {
+  padding: 0 1px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+button.star:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+/* ================================================================== */
+/* Pages simples : suggestion et administration                        */
+/* ================================================================== */
+
+.simple-shell {
+  max-width: 860px;
+}
+
+.simple-head h1 {
+  margin: 4px 0 6px;
+  font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+  font-weight: 800;
+}
+
+.simple-head p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.form-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: clamp(18px, 4vw, 28px);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 650;
+  font-size: 0.95rem;
+}
+
+.form-field small {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  font: inherit;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+  border-color: transparent;
+}
+
+.form-field textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+/* Champ piège pour les robots : invisible pour les personnes. */
+.form-trap {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.btn-accent {
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+}
+
+.btn-accent:hover {
+  filter: brightness(1.06);
+}
+
+.btn-accent:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.btn-outline {
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.btn-outline:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.form-message {
+  margin: 0;
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.form-message.ok {
+  background: #ecfdf3;
+  color: #166534;
+}
+
+.form-message.erreur {
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+.back-link {
+  color: var(--accent);
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Administration ---------- */
+
+.admin-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.admin-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px 18px;
+}
+
+.admin-item h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  overflow-wrap: anywhere;
+}
+
+.admin-item a {
+  color: var(--accent);
+  overflow-wrap: anywhere;
+}
+
+.admin-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.admin-comment {
+  margin: 0;
+  padding: 10px 12px;
+  border-left: 3px solid var(--line);
+  background: #f8fafc;
+  border-radius: 0 8px 8px 0;
+  white-space: pre-wrap;
+}
+
+.admin-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.admin-actions button {
+  padding: 7px 12px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  font-weight: 650;
+}
+
+.statut {
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.statut-en_attente {
+  background: #fff7ed;
+  color: #9a3412;
+}
+
+.statut-acceptee {
+  background: #ecfdf3;
+  color: #166534;
+}
+
+.statut-refusee {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.note-bar {
+  font-size: 1.05rem;
+  color: #f59e0b;
+  letter-spacing: 1px;
+}

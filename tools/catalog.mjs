@@ -25,6 +25,10 @@ export const STATUTS = ["actif", "archive"];
  * - "ressource" (par défaut) : outil, référence, site général non spécifique au niveau.
  */
 export const NATURES = ["cours", "exercices", "ressource"];
+
+/** Langue du contenu (code ISO 639-1). Par défaut, le français. */
+export const LANGUE_PAR_DEFAUT = "fr";
+const LANGUE_RE = /^[a-z]{2}$/;
 /** Domaines d'exemple qui ne doivent pas apparaître dans les données publiées. */
 const PLACEHOLDER_HOSTS = new Set(["monsite.fr", "monsite2.fr", "example.com", "example.org"]);
 
@@ -175,6 +179,11 @@ export function loadCatalog(resourcesDir) {
         report("error", where(i), `nature inconnue « ${item.nature} » (attendu : ${NATURES.join(", ")})`);
       }
 
+      const langue = nfc(item.langue) || LANGUE_PAR_DEFAUT;
+      if (!LANGUE_RE.test(langue)) {
+        report("error", where(i), `langue invalide « ${item.langue} » (code à deux lettres attendu : fr, en, es…)`);
+      }
+
       if (!titre) report("error", where(i), "« titre » manquant");
       if (!url) {
         report("error", where(i), "« url » manquante");
@@ -226,6 +235,7 @@ export function loadCatalog(resourcesDir) {
         nature: NATURES.includes(nature) ? nature : "ressource",
         source: nfc(item.source),
         url,
+        langue: LANGUE_RE.test(langue) ? langue : LANGUE_PAR_DEFAUT,
         ...optionalTitrePage(item),
         ...(sousRessources?.length ? { sousRessources } : {}),
         sourceFile,

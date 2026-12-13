@@ -23,6 +23,8 @@ export interface CatalogResource {
   nature: CatalogNature;
   source: string;
   url: string;
+  /** Langue du contenu, code ISO 639-1 (« fr » par défaut, « en », « es »…). */
+  langue: string;
   /** Titre attendu de la page, vérifié par tools/check-links.mjs. */
   titrePage?: string;
   sousRessources?: CatalogSubResource[];

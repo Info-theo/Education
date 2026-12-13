@@ -36,6 +36,8 @@ export interface Resource {
   sousRessources?: SubResource[];
   source: string;
   url: string;
+  /** Langue du contenu, code ISO 639-1 (« fr » si absent). */
+  langue?: string;
   sourceFile?: string;
   courseLabel?: string;
   /** Établissements (écoles, universités, lycées…) d'après Resources/etablissements.json. */

@@ -1,60 +1,74 @@
-// Notes et suggestions : liens vers les formulaires d'issue GitHub du dépôt
-// (.github/ISSUE_TEMPLATE/note.yml et suggestion.yml), pré-remplis depuis le site.
-// Aucun serveur ni secret : les réponses arrivent dans l'onglet Issues du dépôt,
-// et `node tools/feedback.mjs` les récupère et calcule les moyennes.
-import type { Resource } from "../types/resources";
+"use client";
 
-export const FEEDBACK_REPO = process.env.NEXT_PUBLIC_FEEDBACK_REPO || "Info-theo/Education";
+// Suggestions et notes, enregistrées dans Supabase et lisibles uniquement par l'admin (page /admin).
+//  * Suggestion : sans compte, par la fonction SQL suggerer() (validation et garde-fous côté base).
+//  * Note : réservée aux personnes connectées, par la fonction SQL noter() (une note par compte).
+import { supabase, supabaseConfigured } from "./supabase";
 
-/** Libellés des notes : doivent correspondre aux options du formulaire note.yml. */
-export const NOTE_LABELS: Record<number, string> = {
-  5: "5 - Excellent",
-  4: "4 - Bien",
-  3: "3 - Moyen",
-  2: "2 - Décevant",
-  1: "1 - Inutile ou hors programme",
-};
+export { supabaseConfigured };
 
-function issueUrl(template: string, fields: Record<string, string | undefined>): string {
-  const params = new URLSearchParams({ template });
-  for (const [key, value] of Object.entries(fields)) if (value) params.set(key, value);
-  return `https://github.com/${FEEDBACK_REPO}/issues/new?${params.toString()}`;
+/** Lien vers le formulaire de suggestion, pré-rempli avec la classe et la matière en cours. */
+export function suggestHref(niveau?: string | null, matiere?: string | null): string {
+  const params = new URLSearchParams();
+  if (niveau) params.set("niveau", niveau);
+  if (matiere) params.set("matiere", matiere);
+  const qs = params.toString();
+  return `/suggerer/${qs ? `?${qs}` : ""}`;
 }
 
-export function rateUrl(r: Resource, note?: number): string {
-  return issueUrl("note.yml", {
-    title: `[Note] ${r.titre} (${r.niveau} · ${r.matiere})`,
-    url: r.url,
-    ressource: r.titre,
-    contexte: `${r.niveau} · ${r.matiere}`,
-    note: note ? NOTE_LABELS[note] : undefined,
-  });
-}
-
-export function suggestUrl(niveau?: string | null, matiere?: string | null): string {
-  return issueUrl("suggestion.yml", {
-    title: `[Suggestion] ${[niveau, matiere].filter(Boolean).join(" · ")}`.trim(),
-    niveau: niveau ?? undefined,
-    matiere: matiere ?? undefined,
-  });
-}
-
-/* ---------- Notes déjà données (mémorisées dans ce navigateur uniquement) ---------- */
-
-const RATINGS_KEY = "education:notes";
-
-export function readRatings(): Record<string, number> {
+/** Identifiant aléatoire de ce navigateur : sert seulement à limiter les envois en masse. */
+function visiteur(): string {
+  const KEY = "education:visiteur";
   try {
-    return JSON.parse(window.localStorage.getItem(RATINGS_KEY) || "{}");
+    let id = window.localStorage.getItem(KEY);
+    if (!id) {
+      id = crypto.randomUUID();
+      window.localStorage.setItem(KEY, id);
+    }
+    return id;
   } catch {
-    return {};
+    return crypto.randomUUID();
   }
 }
 
-export function saveRating(url: string, note: number) {
-  try {
-    window.localStorage.setItem(RATINGS_KEY, JSON.stringify({ ...readRatings(), [url]: note }));
-  } catch {
-    /* stockage indisponible : on ignore */
+export interface Suggestion {
+  url: string;
+  titre?: string;
+  niveau?: string;
+  matiere?: string;
+  commentaire?: string;
+}
+
+export async function envoyerSuggestion(s: Suggestion): Promise<void> {
+  const { error } = await supabase().rpc("suggerer", {
+    p_url: s.url,
+    p_visiteur: visiteur(),
+    p_titre: s.titre || null,
+    p_niveau: s.niveau || null,
+    p_matiere: s.matiere || null,
+    p_commentaire: s.commentaire || null,
+  });
+  // PGRST202 : la fonction n'existe pas encore (migration non appliquée).
+  if (error) {
+    throw new Error(error.code === "PGRST202" ? "Les suggestions ne sont pas encore ouvertes : réessaie plus tard." : error.message);
   }
+}
+
+export async function envoyerNote(url: string, note: number): Promise<void> {
+  const { error } = await supabase().rpc("noter", { p_url: url, p_note: note });
+  if (error) throw new Error(error.message);
+}
+
+/** Note déjà donnée par la personne connectée (null si aucune). */
+export async function maNote(url: string): Promise<number | null> {
+  const db = supabase();
+  const { data: session } = await db.auth.getSession();
+  if (!session.session) return null;
+  const { data } = await db
+    .from("notes")
+    .select("note, ressources!inner(url)")
+    .eq("ressources.url", url)
+    .eq("user_id", session.session.user.id)
+    .maybeSingle();
+  return (data as { note: number } | null)?.note ?? null;
 }
