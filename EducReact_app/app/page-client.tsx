@@ -10,6 +10,8 @@ import type { ColorPalette, Etablissement, Resource, StyleCatalog } from "../typ
 import { suggestHref } from "../lib/feedback";
 import { rechercher } from "../lib/recherche";
 import StarRating from "../components/StarRating";
+import { CycleIcon, IntegreIcon, KindIcon, MatiereIcon, NiveauIcon, SiteIcon, ToutIcon } from "../components/Icon";
+import { ArrowLeft, Building2, ExternalLink, Globe, House, Lightbulb, Pin, Search, SearchX } from "lucide-react";
 import { KINDS, byNature, kindInfo, matchesKind, natureOf, type Kind } from "../lib/kinds";
 import { codeLangue, langueOf, languesPresentes, nomLangue } from "../lib/langues";
 
@@ -29,18 +31,17 @@ const neutralPalette: Required<ColorPalette> = {
 interface Cycle {
   id: string;
   label: string;
-  icon: string;
   hint: string;
   levels: string[];
 }
 
 const CYCLES: Cycle[] = [
-  { id: "primaire", label: "Primaire", icon: "🎒", hint: "Du CP au CM2", levels: ["CP", "CE1", "CE2", "CM1", "CM2"] },
-  { id: "college", label: "Collège", icon: "🏫", hint: "De la 6ème à la 3ème", levels: ["6ème", "5ème", "4ème", "3ème"] },
-  { id: "lycee", label: "Lycée", icon: "🎓", hint: "De la Seconde à la Terminale", levels: ["Seconde", "Première", "Terminale"] },
-  { id: "prepa-sci", label: "Prépa scientifique", icon: "📐", hint: "MPSI, PCSI, PTSI, BCPST… (CPGE)", levels: ["MPSI", "MP2I", "PCSI", "PTSI", "BCPST 1", "MP", "MPI", "PC", "PSI", "PT", "BCPST 2"] },
-  { id: "prepa-eco-lettres", label: "Prépa éco et lettres", icon: "🏛️", hint: "ECG, hypokhâgne, khâgne (CPGE)", levels: ["ECG 1", "ECG 2", "Hypokhâgne", "Khâgne"] },
-  { id: "superieur", label: "Supérieur", icon: "🔬", hint: "Licence et master", levels: ["L1", "L2", "L3", "M1", "M2"] },
+  { id: "primaire", label: "Primaire", hint: "Du CP au CM2", levels: ["CP", "CE1", "CE2", "CM1", "CM2"] },
+  { id: "college", label: "Collège", hint: "De la 6ème à la 3ème", levels: ["6ème", "5ème", "4ème", "3ème"] },
+  { id: "lycee", label: "Lycée", hint: "De la Seconde à la Terminale", levels: ["Seconde", "Première", "Terminale"] },
+  { id: "prepa-sci", label: "Prépa scientifique", hint: "MPSI, PCSI, PTSI, BCPST… (CPGE)", levels: ["MPSI", "MP2I", "PCSI", "PTSI", "BCPST 1", "MP", "MPI", "PC", "PSI", "PT", "BCPST 2"] },
+  { id: "prepa-eco-lettres", label: "Prépa éco et lettres", hint: "ECG, hypokhâgne, khâgne (CPGE)", levels: ["ECG 1", "ECG 2", "Hypokhâgne", "Khâgne"] },
+  { id: "superieur", label: "Supérieur", hint: "Licence et master", levels: ["L1", "L2", "L3", "M1", "M2"] },
 ];
 
 const ALL_SUBJECTS = "__toutes__";
@@ -75,9 +76,9 @@ function isYoutube(url: string): boolean {
 }
 
 function typeInfo(r: Resource) {
-  if (r.type === "video" || isYoutube(r.url)) return { icon: "🎬", label: "Vidéo", action: "Regarder" };
-  if (r.type === "iframe") return { icon: "🖼️", label: "Intégré", action: "Ouvrir en grand" };
-  return { icon: "🌐", label: "Site web", action: "Ouvrir le site" };
+  if (r.type === "video" || isYoutube(r.url)) return { icon: <KindIcon kind="video" />, label: "Vidéo", action: "Regarder" };
+  if (r.type === "iframe") return { icon: <IntegreIcon />, label: "Intégré", action: "Ouvrir en grand" };
+  return { icon: <SiteIcon />, label: "Site web", action: "Ouvrir le site" };
 }
 
 /** « 1 cours complet », « 3 cours complets », « 2 vidéos »… */
@@ -237,7 +238,7 @@ export default function PageClient({
     const known = new Set(CYCLES.flatMap((c) => c.levels));
     const list = CYCLES.map((c) => ({ ...c, levels: niveauxDisponibles.filter((n) => c.levels.includes(n)) }));
     const others = niveauxDisponibles.filter((n) => !known.has(n));
-    if (others.length) list.push({ id: "autres", label: "Autres", icon: "📦", hint: "Autres niveaux", levels: others });
+    if (others.length) list.push({ id: "autres", label: "Autres", hint: "Autres niveaux", levels: others });
     return list.filter((c) => c.levels.length > 0);
   }, [niveauxDisponibles]);
 
@@ -420,7 +421,7 @@ export default function PageClient({
                 Rechercher un cours
               </label>
               <span className="intro-search-icon" aria-hidden="true">
-                🔍
+                <Search size={20} />
               </span>
               <input
                 id="recherche"
@@ -476,7 +477,11 @@ export default function PageClient({
       ) : (
         <header className="hero card-surface">
           <h1>
-            {step === 1 && etab && `🏛️ ${etab}`}
+            {step === 1 && etab ? (
+              <span className="h1-icon">
+                <Building2 aria-hidden="true" /> {etab}
+              </span>
+            ) : null}
             {step === 2 && `En ${niveau}, qu'est-ce que tu veux réviser ?`}
             {step === 3 && `${matiereLabel} · ${niveau}`}
           </h1>
@@ -500,18 +505,18 @@ export default function PageClient({
           <ol>
             <li>
               <Link href="/" className="crumb">
-                🏠 Accueil
+                <House size="1em" aria-hidden="true" /> Accueil
               </Link>
             </li>
             <li>
               <Link href={niveauHref(niveau!)} className="crumb" aria-current={step === 2 ? "page" : undefined}>
-                {styleData.icons?.niveaux?.[niveau!] ?? "📘"} {niveau}
+                <NiveauIcon niveau={niveau!} /> {niveau}
               </Link>
             </li>
             {step === 3 ? (
               <li>
                 <span className="crumb" aria-current="page">
-                  {matiere === ALL_SUBJECTS ? "✨" : (styleData.icons?.matieres?.[matiere!] ?? "📘")} {matiereLabel}
+                  {matiere === ALL_SUBJECTS ? <ToutIcon /> : <MatiereIcon matiere={matiere!} />} {matiereLabel}
                 </span>
               </li>
             ) : null}
@@ -526,7 +531,7 @@ export default function PageClient({
             <ol>
               <li>
                 <button type="button" className="crumb" onClick={() => choisirEtab(null)}>
-                  🏛️ Établissements
+                  <Building2 size="1em" aria-hidden="true" /> Établissements
                 </button>
               </li>
               <li>
@@ -541,7 +546,7 @@ export default function PageClient({
             <div>
               <p className="eyebrow">Établissement</p>
               <h2>
-                {kind ? `${kindInfo(kind).icon} ${kindCount(resultatsEtab.length, kind)}` : plural(resultatsEtab.length, "ressource")}
+                {kind ? <><KindIcon kind={kind} /> {kindCount(resultatsEtab.length, kind)}</> : plural(resultatsEtab.length, "ressource")}
               </h2>
             </div>
             <p className="section-note">
@@ -566,7 +571,7 @@ export default function PageClient({
                   aria-pressed={kind === k.id}
                   onClick={() => setKind((prev) => (prev === k.id ? null : k.id))}
                 >
-                  {k.icon} {k.label} <span className="kind-count">{k.count}</span>
+                  <KindIcon kind={k.id} /> {k.label} <span className="kind-count">{k.count}</span>
                 </button>
               ))}
           </div>
@@ -585,7 +590,7 @@ export default function PageClient({
           {groupesEtab.map(([titre, items]) => (
             <section key={titre} className="group">
               <h3 className="group-title">
-                {styleData.icons?.matieres?.[items[0].matiere] ?? "📘"} {titre}
+                <MatiereIcon matiere={items[0].matiere} /> {titre}
                 <span className="group-count">{items.length}</span>
               </h3>
               <div className="results-grid">
@@ -642,7 +647,7 @@ export default function PageClient({
           </div>
           {resultatsRecherche.length === 0 ? (
             <div className="empty card-surface">
-              <div className="empty-icon">🔍</div>
+              <div className="empty-icon"><SearchX aria-hidden="true" /></div>
               <h3>Rien trouvé</h3>
               <p>Essaie un autre mot, moins de mots, ou choisis ta classe ci-dessous.</p>
               <p style={{ marginTop: 14 }}>
@@ -677,7 +682,7 @@ export default function PageClient({
         <>
           {lastNiveau && niveauxDisponibles.includes(lastNiveau) ? (
             <div className="resume">
-              <span>👋 Content de te revoir ! Tu étais en {lastNiveau}.</span>
+              <span>Content de te revoir ! Tu étais en {lastNiveau}.</span>
               <Link className="resume-btn" href={niveauHref(lastNiveau)}>
                 Reprendre en {lastNiveau} →
               </Link>
@@ -703,7 +708,7 @@ export default function PageClient({
                   aria-expanded={openCycle === c.id}
                   onClick={() => setOpenCycle((prev) => (prev === c.id ? null : c.id))}
                 >
-                  <span className="tile-icon">{c.icon}</span>
+                  <span className="tile-icon"><CycleIcon cycle={c.id} /></span>
                   <span className="tile-title">{c.label}</span>
                   <span className="tile-hint">{c.hint}</span>
                   <span className="tile-count">{plural(total, "ressource")}</span>
@@ -717,7 +722,7 @@ export default function PageClient({
             .map((c) => (
               <section key={c.id} className="levels-panel card-surface">
                 <h3>
-                  {c.icon} {c.label} : choisis ta classe
+                  <CycleIcon cycle={c.id} /> {c.label} : choisis ta classe
                 </h3>
                 <div className="tile-grid small">
                   {c.levels.map((n, i) => {
@@ -738,7 +743,7 @@ export default function PageClient({
                         }
                         onClick={() => retenirNiveau(n)}
                       >
-                        <span className="tile-icon">{styleData.icons?.niveaux?.[n] ?? "📘"}</span>
+                        <span className="tile-icon"><NiveauIcon niveau={n} /></span>
                         <span className="tile-title">{n}</span>
                       </Link>
                     );
@@ -756,7 +761,7 @@ export default function PageClient({
             </div>
             <div className="other-ways-grid">
               <Link href="/etablissements" className="other-way card-surface">
-                <span className="other-way-icon" aria-hidden="true">🏛️</span>
+                <span className="other-way-icon" aria-hidden="true"><Building2 /></span>
                 <span className="other-way-title">Par établissement</span>
                 <span className="other-way-text">
                   Tous les cours publiés par une école, une université ou un lycée : l&apos;X, les ENS, le MIT, Stanford,
@@ -767,7 +772,7 @@ export default function PageClient({
                 </span>
               </Link>
               <Link href="/avance" className="other-way card-surface">
-                <span className="other-way-icon" aria-hidden="true">🔎</span>
+                <span className="other-way-icon" aria-hidden="true"><Search /></span>
                 <span className="other-way-title">Recherche avancée</span>
                 <span className="other-way-text">
                   Combine plusieurs classes, matières, établissements, catégories (cours, exercices, vidéos) et langues
@@ -811,7 +816,7 @@ export default function PageClient({
                     aria-pressed={kind === k.id}
                     onClick={() => setKind((prev) => (prev === k.id ? null : k.id))}
                   >
-                    {k.icon} {k.label} <span className="kind-count">{k.count}</span>
+                    <KindIcon kind={k.id} /> {k.label} <span className="kind-count">{k.count}</span>
                   </button>
                 ))}
             </div>
@@ -840,16 +845,16 @@ export default function PageClient({
                       } as CSSProperties
                     }
                   >
-                    <span className="tile-icon">{styleData.icons?.matieres?.[m] ?? "📘"}</span>
+                    <span className="tile-icon"><MatiereIcon matiere={m} /></span>
                     <span className="tile-title">{m}</span>
                     {kind ? (
                       <span className="tile-count">
-                        {nKind === 0 ? `Pas de ${kindInfo(kind).label.toLowerCase()}` : `${kindInfo(kind).icon} ${kindCount(nKind, kind)}`}
+                        {nKind === 0 ? `Pas de ${kindInfo(kind).label.toLowerCase()}` : <><KindIcon kind={kind} /> {kindCount(nKind, kind)}</>}
                       </span>
                     ) : (
                       <>
                         <span className="tile-hint">
-                          {nCours ? `📚 ${plural(nCours, "cours complet")}` : "Pas encore de cours complet"}
+                          {nCours ? <><KindIcon kind="cours" /> {plural(nCours, "cours complet")}</> : "Pas encore de cours complet"}
                         </span>
                         <span className="tile-count">{plural(count, "ressource")}</span>
                       </>
@@ -862,11 +867,11 @@ export default function PageClient({
                 className="tile"
                 style={{ animationDelay: `${matieres.length * 40}ms` }}
               >
-                <span className="tile-icon">✨</span>
+                <span className="tile-icon"><ToutIcon /></span>
                 <span className="tile-title">Tout voir</span>
                 <span className="tile-hint">Toutes les matières de {niveau}</span>
                 <span className="tile-count">
-                  {kind ? `${kindInfo(kind).icon} ${kindCount(countFor(null, kind), kind)}` : plural(ressourcesNiveau.length, "ressource")}
+                  {kind ? <><KindIcon kind={kind} /> {kindCount(countFor(null, kind), kind)}</> : plural(ressourcesNiveau.length, "ressource")}
                 </span>
               </Link>
             </div>
@@ -881,7 +886,7 @@ export default function PageClient({
             <div>
               <p className="eyebrow">Étape 3</p>
               <h2>
-                {kind ? `${kindInfo(kind).icon} ${kindCount(resultats.length, kind)}` : `${plural(resultats.length, "ressource")} pour toi`}
+                {kind ? <><KindIcon kind={kind} /> {kindCount(resultats.length, kind)}</> : `${plural(resultats.length, "ressource")} pour toi`}
               </h2>
             </div>
             {courses.length > 1 ? (
@@ -920,7 +925,7 @@ export default function PageClient({
                   aria-pressed={kind === k.id}
                   onClick={() => setKind((prev) => (prev === k.id ? null : k.id))}
                 >
-                  {k.icon} {k.label} <span className="kind-count">{k.count}</span>
+                  <KindIcon kind={k.id} /> {k.label} <span className="kind-count">{k.count}</span>
                 </button>
               ))}
           </div>
@@ -930,7 +935,7 @@ export default function PageClient({
 
           {groupes.length === 0 && (kind || langue) && ressourcesCours.length > 0 ? (
             <div className="empty card-surface">
-              <div className="empty-icon">{kind ? kindInfo(kind).icon : "🌐"}</div>
+              <div className="empty-icon">{kind ? <KindIcon kind={kind} /> : <Globe aria-hidden="true" />}</div>
               <h3>
                 {kind
                   ? `Pas encore de « ${kindInfo(kind).label.toLowerCase()} »${langue ? ` en ${nomLangue(langue).toLocaleLowerCase("fr")}` : ""} ici`
@@ -957,7 +962,7 @@ export default function PageClient({
           {groupes.map(([titre, items]) => (
             <section key={titre} className="group">
               <h3 className="group-title">
-                {matiere === ALL_SUBJECTS ? (styleData.icons?.matieres?.[titre] ?? "📘") : "📌"} {titre}
+                {matiere === ALL_SUBJECTS ? <MatiereIcon matiere={titre} /> : <Pin size="1em" aria-hidden="true" />} {titre}
                 <span className="group-count">{items.length}</span>
               </h3>
               <div className="results-grid">
@@ -974,7 +979,7 @@ export default function PageClient({
           ))}
 
           <aside className="suggest card-surface">
-            <span>💡 Tu connais une bonne ressource pour {matiere === ALL_SUBJECTS ? `la ${niveau}` : `${matiereLabel} en ${niveau}`} ?</span>
+            <span className="suggest-text"><Lightbulb size="1.2em" aria-hidden="true" /> Tu connais une bonne ressource pour {matiere === ALL_SUBJECTS ? `la ${niveau}` : `${matiereLabel} en ${niveau}`} ?</span>
             <Link className="resume-btn" href={lienSuggestion}>
               Suggérer une ressource →
             </Link>
@@ -1033,7 +1038,7 @@ function ResourceCard({
         <div className="resource-tags">
           {natureOf(r) !== "ressource" ? (
             <span className={`tag nature-${natureOf(r)}`}>
-              {kindInfo(natureOf(r)).icon} {kindInfo(natureOf(r)).tag}
+              <KindIcon kind={natureOf(r)} /> {kindInfo(natureOf(r)).tag}
             </span>
           ) : null}
           <span className="tag">
@@ -1042,7 +1047,7 @@ function ResourceCard({
           {r.chapitre ? <span className="tag neutral">{r.chapitre}</span> : null}
           {langueOf(r) !== "fr" ? (
             <span className="tag neutral" title={`Contenu en ${nomLangue(langueOf(r)).toLocaleLowerCase("fr")}`}>
-              🌐 En {nomLangue(langueOf(r)).toLocaleLowerCase("fr")}
+              <Globe size="1em" aria-hidden="true" /> En {nomLangue(langueOf(r)).toLocaleLowerCase("fr")}
             </span>
           ) : null}
         </div>
@@ -1067,7 +1072,7 @@ function ResourceCard({
               {r.sousRessources.map((sub) => (
                 <li key={sub.url}>
                   <a href={sub.url} target="_blank" rel="noreferrer">
-                    {sub.titre} ↗
+                    {sub.titre} <ExternalLink size="0.9em" aria-hidden="true" />
                   </a>
                 </li>
               ))}
@@ -1076,7 +1081,7 @@ function ResourceCard({
         ) : null}
 
         <a className="open-btn" href={r.url} target="_blank" rel="noreferrer">
-          {info.action} ↗
+          {info.action} <ExternalLink size="1em" aria-hidden="true" />
         </a>
 
         <StarRating url={r.url} />
@@ -1124,12 +1129,12 @@ function LangueFilter({
 function EmptyState({ onBack }: { onBack: () => void }) {
   return (
     <div className="empty card-surface">
-      <div className="empty-icon">🔍</div>
+      <div className="empty-icon"><SearchX aria-hidden="true" /></div>
       <h3>Rien par ici pour le moment</h3>
       <p>Aucune ressource n'est encore disponible pour ce choix.</p>
       <p style={{ marginTop: 14 }}>
         <button type="button" className="resume-btn" onClick={onBack}>
-          ← Revenir en arrière
+          <ArrowLeft size="1em" aria-hidden="true" /> Revenir en arrière
         </button>
       </p>
     </div>

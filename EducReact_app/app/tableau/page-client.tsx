@@ -3,6 +3,7 @@
 // Tableau de toutes les ressources : une ligne par matière, une colonne par niveau,
 // filtrable par catégorie (cours complets, exercices, ressources, vidéos) et par cycle.
 import SiteFooter from "../../components/SiteFooter";
+import { KindIcon, MatiereIcon, NiveauIcon } from "../../components/Icon";
 import SiteHeader from "../../components/SiteHeader";
 import { useMemo, useState } from "react";
 import type { Resource, StyleCatalog } from "../../types/resources";
@@ -91,7 +92,7 @@ export default function TablePageClient({
               aria-pressed={kinds.includes(k.id)}
               onClick={() => toggle(k.id)}
             >
-              {k.icon} {k.label} <span className="kind-count">{resources.filter((r) => matchesKind(r, k.id)).length}</span>
+              <KindIcon kind={k.id} /> {k.label} <span className="kind-count">{resources.filter((r) => matchesKind(r, k.id)).length}</span>
             </button>
           ))}
         </div>
@@ -106,7 +107,8 @@ export default function TablePageClient({
           ))}
         </div>
         <p className="table-legend">
-          📚 cours complet · ✏️ exercices · 🧰 ressource · 🎬 vidéo · — rien pour ce filtre
+          <KindIcon kind="cours" /> cours complet · <KindIcon kind="exercices" /> exercices · <KindIcon kind="ressource" /> ressource ·{" "}
+          <KindIcon kind="video" /> vidéo · — rien pour ce filtre
         </p>
       </section>
 
@@ -117,7 +119,7 @@ export default function TablePageClient({
               <th scope="col">Matière</th>
               {levels.map((n) => (
                 <th key={n} scope="col">
-                  {styleData.icons?.niveaux?.[n] ?? "📘"} {n}
+                  <NiveauIcon niveau={n} /> {n}
                 </th>
               ))}
             </tr>
@@ -126,7 +128,7 @@ export default function TablePageClient({
             {matieres.map((m) => (
               <tr key={m}>
                 <th scope="row">
-                  {styleData.icons?.matieres?.[m] ?? "📘"} {m}
+                  <MatiereIcon matiere={m} /> {m}
                 </th>
                 {levels.map((n) => {
                   const list = cells.get(`${m}|${n}`) ?? [];
@@ -139,8 +141,8 @@ export default function TablePageClient({
                           {list.map((r) => (
                             <li key={r.url + r.sourceFile} className={`nat-${natureOf(r)}`}>
                               <span className="res-icons" title={kindInfo(natureOf(r)).tag + (isVideo(r) ? " · vidéo" : "")}>
-                                {kindInfo(natureOf(r)).icon}
-                                {isVideo(r) ? "🎬" : ""}
+                                <KindIcon kind={natureOf(r)} />
+                                {isVideo(r) ? <KindIcon kind="video" /> : null}
                               </span>
                               <a href={r.url} target="_blank" rel="noreferrer">
                                 {r.titre}

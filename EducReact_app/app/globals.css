@@ -1931,3 +1931,76 @@ a.tile {
     gap: 6px;
   }
 }
+
+/* ================================================================== */
+/* Icônes (Lucide, SVG)                                                */
+/* ================================================================== */
+
+svg.lucide {
+  flex: none;
+  vertical-align: -0.14em;
+}
+
+.tile-icon {
+  color: var(--tile-strong, var(--accent));
+}
+
+.tile-icon svg.lucide {
+  vertical-align: 0;
+}
+
+.other-way-icon {
+  color: var(--accent);
+}
+
+.empty-icon {
+  display: flex;
+  justify-content: center;
+  color: var(--accent);
+}
+
+.h1-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+}
+
+.h1-icon svg.lucide {
+  color: var(--accent);
+}
+
+.intro-search-icon {
+  display: flex;
+}
+
+.suggest-text {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.suggest-text svg.lucide {
+  color: #d97706;
+}
+
+.open-btn svg.lucide {
+  margin-left: 2px;
+}
+
+.res-icons {
+  display: inline-flex;
+  gap: 2px;
+  color: var(--muted);
+}
+
+a.resume-btn {
+  text-decoration: none;
+}
+
+a.crumb {
+  text-decoration: none;
+}
+
+.crumb svg.lucide {
+  margin-right: 2px;
+}

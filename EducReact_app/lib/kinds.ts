@@ -9,7 +9,6 @@ export type Kind = ResourceNature | "video";
 
 export interface KindInfo {
   id: Kind;
-  icon: string;
   label: string;
   /** Libellé court, au singulier, affiché sur les cartes. */
   tag: string;
@@ -19,28 +18,24 @@ export interface KindInfo {
 export const KINDS: KindInfo[] = [
   {
     id: "cours",
-    icon: "📚",
     label: "Cours complets",
     tag: "Cours complet",
     hint: "Un cours structuré, propre au niveau et qui suit le programme.",
   },
   {
     id: "exercices",
-    icon: "✏️",
     label: "Exercices",
     tag: "Exercices",
     hint: "Pour s'entraîner : exercices, quiz, calcul mental…",
   },
   {
     id: "ressource",
-    icon: "🧰",
     label: "Ressources",
     tag: "Ressource",
     hint: "Outils, sites de référence, révisions : utiles, mais pas un cours complet.",
   },
   {
     id: "video",
-    icon: "🎬",
     label: "Vidéos",
     tag: "Vidéo",
     hint: "Vidéos et playlists.",

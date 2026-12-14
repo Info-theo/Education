@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+import { Menu, X } from "lucide-react";
 import { suggestHref } from "../lib/feedback";
 
 const LIENS = [
@@ -14,7 +15,7 @@ const LIENS = [
 
 /**
  * En-tête commun à toutes les pages : logo (retour à l'accueil), navigation et bouton de suggestion.
- * Sous 760 px, la navigation se replie dans un menu ☰.
+ * Sous 760 px, la navigation se replie dans un menu (icône « hamburger »).
  */
 export default function SiteHeader({
   niveau,
@@ -50,7 +51,7 @@ export default function SiteHeader({
         aria-controls="navigation-principale"
         onClick={() => setOuvert((o) => !o)}
       >
-        <span aria-hidden="true">{ouvert ? "✕" : "☰"}</span>
+        {ouvert ? <X size={20} aria-hidden="true" /> : <Menu size={20} aria-hidden="true" />}
         <span className="sr-only">{ouvert ? "Fermer le menu" : "Ouvrir le menu"}</span>
       </button>
 

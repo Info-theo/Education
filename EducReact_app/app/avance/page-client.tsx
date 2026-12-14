@@ -3,6 +3,8 @@
 import { useEffect, useMemo, useState, type CSSProperties } from "react";
 import { suggestHref } from "../../lib/feedback";
 import StarRating from "../../components/StarRating";
+import { KindIcon, MatiereIcon, NiveauIcon, ToutIcon } from "../../components/Icon";
+import { BookOpen, Building2, FileText, Globe } from "lucide-react";
 import { KINDS, kindInfo, matchesKind, natureOf, type Kind } from "../../lib/kinds";
 import { codeLangue, langueOf, languesPresentes, nomLangue } from "../../lib/langues";
 import SiteFooter from "../../components/SiteFooter";
@@ -220,7 +222,7 @@ export default function PageClient({
                       )
                     }
                   >
-                    <span className="chip-icon">{styleData.icons?.niveaux?.[niveauValue] ?? "📘"}</span>
+                    <span className="chip-icon"><NiveauIcon niveau={niveauValue} /></span>
                     <span>{niveauValue}</span>
                   </button>
                 ))}
@@ -237,7 +239,7 @@ export default function PageClient({
               className={selectedMatieres.length === 0 ? "chip active" : "chip"}
               onClick={() => setSelectedMatieres([])}
             >
-              <span className="chip-icon">✨</span>
+              <span className="chip-icon"><ToutIcon /></span>
               <span>Toutes</span>
             </button>
             {matieres.map((matiereValue) => (
@@ -254,7 +256,7 @@ export default function PageClient({
                   )
                 }
               >
-                <span className="chip-icon">{styleData.icons?.matieres?.[matiereValue] ?? "📘"}</span>
+                <span className="chip-icon"><MatiereIcon matiere={matiereValue} /></span>
                 <span>{matiereValue}</span>
               </button>
             ))}
@@ -271,7 +273,7 @@ export default function PageClient({
                 className={selectedEtabs.length === 0 ? "chip active" : "chip"}
                 onClick={() => setSelectedEtabs([])}
               >
-                <span className="chip-icon">✨</span>
+                <span className="chip-icon"><ToutIcon /></span>
                 <span>Tous</span>
               </button>
             </div>
@@ -290,7 +292,7 @@ export default function PageClient({
                         )
                       }
                     >
-                      <span className="chip-icon">🏛️</span>
+                      <span className="chip-icon"><Building2 size="1em" aria-hidden="true" /></span>
                       <span>{e.nom}</span>
                       <span className="chip-count">{e.count}</span>
                     </button>
@@ -310,7 +312,7 @@ export default function PageClient({
               className={selectedKinds.length === 0 ? "chip active" : "chip"}
               onClick={() => setSelectedKinds([])}
             >
-              <span className="chip-icon">✨</span>
+              <span className="chip-icon"><ToutIcon /></span>
               <span>Toutes</span>
             </button>
             {KINDS.map((k) => (
@@ -323,7 +325,7 @@ export default function PageClient({
                   setSelectedKinds((prev) => (prev.includes(k.id) ? prev.filter((item) => item !== k.id) : [...prev, k.id]))
                 }
               >
-                <span className="chip-icon">{k.icon}</span>
+                <span className="chip-icon"><KindIcon kind={k.id} /></span>
                 <span>{k.label}</span>
               </button>
             ))}
@@ -340,7 +342,7 @@ export default function PageClient({
                 className={selectedLangues.length === 0 ? "chip active" : "chip"}
                 onClick={() => setSelectedLangues([])}
               >
-                <span className="chip-icon">🌐</span>
+                <span className="chip-icon"><Globe size="1em" aria-hidden="true" /></span>
                 <span>Toutes</span>
               </button>
               {langues.map((l) => (
@@ -371,7 +373,7 @@ export default function PageClient({
                 className={selectedCourseFiles.length === 0 ? "chip active" : "chip"}
                 onClick={() => setSelectedCourseFiles([])}
               >
-                <span className="chip-icon">📚</span>
+                <span className="chip-icon"><BookOpen size="1em" aria-hidden="true" /></span>
                 <span>Tous</span>
               </button>
               {availableCourseFiles.map((entry) => (
@@ -386,7 +388,7 @@ export default function PageClient({
                     )
                   }
                 >
-                  <span className="chip-icon">📄</span>
+                  <span className="chip-icon"><FileText size="1em" aria-hidden="true" /></span>
                   <span>{entry.label}</span>
                 </button>
               ))}
@@ -420,18 +422,18 @@ export default function PageClient({
             <div className="resource-head">
               <p className="resource-meta">{r.niveau} • {r.matiere}</p>
               <span className="badge">
-                {kindInfo(natureOf(r)).icon} {kindInfo(natureOf(r)).tag}
+                <KindIcon kind={natureOf(r)} /> {kindInfo(natureOf(r)).tag}
               </span>
               {r.chapitre ? <span className="badge">Chapitre : {r.chapitre}</span> : null}
               {langueOf(r) !== "fr" ? (
                 <span className="badge">
-                  🌐 En {nomLangue(langueOf(r)).toLocaleLowerCase("fr")}
+                  <Globe size="1em" aria-hidden="true" /> En {nomLangue(langueOf(r)).toLocaleLowerCase("fr")}
                 </span>
               ) : null}
             </div>
             <h2>{r.titre}</h2>
             {r.source ? <p className="resource-source">Source : {r.source}</p> : null}
-            {r.etablissements?.length ? <p className="resource-source">🏛️ {r.etablissements.join(", ")}</p> : null}
+            {r.etablissements?.length ? <p className="resource-source"><Building2 size="1em" aria-hidden="true" /> {r.etablissements.join(", ")}</p> : null}
 
             {r.type === "iframe" ? (
               <iframe className="resource-frame" src={r.url} title={r.titre} loading="lazy" />
