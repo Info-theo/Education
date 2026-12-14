@@ -1,6 +1,7 @@
 "use client";
 
-import Link from "next/link";
+import SiteFooter from "../../components/SiteFooter";
+import SiteHeader from "../../components/SiteHeader";
 import { useEffect, useState, type FormEvent } from "react";
 import { envoyerSuggestion, supabaseConfigured } from "../../lib/feedback";
 
@@ -45,9 +46,7 @@ export default function SuggestPageClient({ niveaux, matieres }: { niveaux: stri
 
   return (
     <main className="page-shell simple-shell">
-      <Link href="/" className="back-link">
-        ← Retour à l'accueil
-      </Link>
+      <SiteHeader />
 
       <header className="simple-head">
         <p className="eyebrow">Suggérer une ressource</p>
@@ -147,6 +146,7 @@ export default function SuggestPageClient({ niveaux, matieres }: { niveaux: stri
           </div>
         </form>
       )}
+      <SiteFooter />
     </main>
   );
 }

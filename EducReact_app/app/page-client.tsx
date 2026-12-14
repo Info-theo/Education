@@ -1,9 +1,14 @@
 "use client";
 
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState, type CSSProperties } from "react";
+import SiteFooter from "../components/SiteFooter";
+import SiteHeader from "../components/SiteHeader";
+import { matiereHref, niveauHref } from "../lib/slug";
 import type { ColorPalette, Etablissement, Resource, StyleCatalog } from "../types/resources";
 import { suggestHref } from "../lib/feedback";
+import { rechercher } from "../lib/recherche";
 import StarRating from "../components/StarRating";
 import { KINDS, byNature, kindInfo, matchesKind, natureOf, type Kind } from "../lib/kinds";
 import { codeLangue, langueOf, languesPresentes, nomLangue } from "../lib/langues";
@@ -100,6 +105,31 @@ function writeStorage(value: string) {
   }
 }
 
+/** Filtre gardé pendant la visite (sessionStorage) : il suit l'élève d'une matière à l'autre. */
+function useFiltreSession<T extends string>(cle: string): [T | null, (v: T | null | ((p: T | null) => T | null)) => void] {
+  const [valeur, setValeur] = useState<T | null>(null);
+  useEffect(() => {
+    try {
+      const v = window.sessionStorage.getItem(cle);
+      if (v) setValeur(v as T);
+    } catch {
+      /* stockage indisponible */
+    }
+  }, [cle]);
+  const maj = (v: T | null | ((p: T | null) => T | null)) =>
+    setValeur((prev) => {
+      const next = typeof v === "function" ? v(prev) : v;
+      try {
+        if (next) window.sessionStorage.setItem(cle, next);
+        else window.sessionStorage.removeItem(cle);
+      } catch {
+        /* stockage indisponible */
+      }
+      return next;
+    });
+  return [valeur, maj];
+}
+
 /* ------------------------------------------------------------------ */
 /* Composant principal                                                 */
 /* ------------------------------------------------------------------ */
@@ -110,6 +140,9 @@ export default function PageClient({
   styleData = {},
   etablissements = [],
   mode = "classes",
+  initialNiveau = null,
+  initialMatiere = null,
+  toutesMatieres = false,
 }: {
   resources: Resource[];
   levelOrder?: string[];
@@ -117,16 +150,24 @@ export default function PageClient({
   etablissements?: Etablissement[];
   /** « classes » : accueil (classe → matière → ressources) ; « etablissements » : page /etablissements. */
   mode?: "classes" | "etablissements";
+  /** Classe de la page (/6eme/), matière (/6eme/mathematiques/) ou toutes (/6eme/toutes-les-matieres/). */
+  initialNiveau?: string | null;
+  initialMatiere?: string | null;
+  toutesMatieres?: boolean;
 }) {
+  const router = useRouter();
   const parEtab = mode === "etablissements";
   const [openCycle, setOpenCycle] = useState<string | null>(null);
-  const [niveau, setNiveau] = useState<string | null>(null);
-  const [matiere, setMatiere] = useState<string | null>(null);
+  // La classe et la matière viennent de l'adresse de la page : le bouton « Retour » du navigateur marche.
+  const niveau = initialNiveau;
+  const matiere = toutesMatieres ? ALL_SUBJECTS : initialMatiere;
   const [course, setCourse] = useState<string | null>(null);
   /** Filtre par catégorie (cours complets, exercices…) ; conservé quand on change de matière. */
-  const [kind, setKind] = useState<Kind | null>(null);
+  const [kind, setKind] = useFiltreSession<Kind>("education:filtre-categorie");
   /** Filtre par langue du contenu (null : toutes) ; conservé d'une matière à l'autre, comme la catégorie. */
-  const [langue, setLangue] = useState<string | null>(null);
+  const [langue, setLangue] = useFiltreSession<string>("education:filtre-langue");
+  /** Recherche de l'accueil (?q=…). */
+  const [q, setQ] = useState("");
   const [lastNiveau, setLastNiveau] = useState<string | null>(null);
   /** Établissement choisi depuis l'accueil : toutes ses ressources, sans passer par la classe ni la matière. */
   const [etab, setEtab] = useState<string | null>(null);
@@ -137,16 +178,39 @@ export default function PageClient({
     setLastNiveau(readStorage());
   }, []);
 
-  // Page /etablissements : « ?nom=… » ouvre directement un établissement.
+  // Page /etablissements : « ?nom=… » dans l'adresse, pour le partage et le bouton « Retour ».
   useEffect(() => {
     if (!parEtab) return;
-    const nom = new URLSearchParams(window.location.search).get("nom");
-    if (nom && etablissements.some((e) => e.nom === nom)) setEtab(nom);
+    const lire = () => {
+      const nom = new URLSearchParams(window.location.search).get("nom");
+      setEtab(nom && etablissements.some((e) => e.nom === nom) ? nom : null);
+    };
+    lire();
+    window.addEventListener("popstate", lire);
+    return () => window.removeEventListener("popstate", lire);
   }, [parEtab, etablissements]);
 
+  const choisirEtab = (nom: string | null) => {
+    setEtab(nom);
+    const url = nom ? `?nom=${encodeURIComponent(nom)}` : window.location.pathname;
+    window.history.pushState(null, "", url);
+    window.scrollTo({ top: 0 });
+  };
+
+  // Accueil : « ?q=… » garde la recherche dans l'adresse.
   useEffect(() => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }, [step, etab]);
+    if (parEtab || niveau) return;
+    const lire = () => setQ(new URLSearchParams(window.location.search).get("q") ?? "");
+    lire();
+    window.addEventListener("popstate", lire);
+    return () => window.removeEventListener("popstate", lire);
+  }, [parEtab, niveau]);
+
+  const changerRecherche = (valeur: string) => {
+    setQ(valeur);
+    const url = valeur.trim() ? `?q=${encodeURIComponent(valeur)}` : window.location.pathname;
+    window.history.replaceState(null, "", url);
+  };
 
   /* ---------- Données dérivées ---------- */
 
@@ -279,25 +343,15 @@ export default function PageClient({
 
   /* ---------- Actions ---------- */
 
-  const goHome = () => {
-    setEtab(null);
-    setNiveau(null);
-    setMatiere(null);
-    setCourse(null);
-  };
+  const goHome = () => router.push("/");
 
-  const chooseNiveau = (value: string) => {
-    setNiveau(value);
-    setMatiere(null);
-    setCourse(null);
+  /** Retient la dernière classe choisie (bandeau « Reprendre en … »). */
+  const retenirNiveau = (value: string) => {
     setLastNiveau(value);
     writeStorage(value);
   };
 
-  const chooseMatiere = (value: string) => {
-    setMatiere(value);
-    setCourse(null);
-  };
+  const hrefMatiere = (m: string) => matiereHref(niveau!, m === ALL_SUBJECTS ? null : m);
 
   /* ---------- Thème d'ambiance selon le niveau ---------- */
 
@@ -319,29 +373,28 @@ export default function PageClient({
     [resources]
   );
 
+  /** Recherche de l'accueil : à partir de deux caractères. */
+  const enRecherche = !parEtab && step === 1 && q.trim().length >= 2;
+  const resultatsRecherche = useMemo(
+    () => (enRecherche ? rechercher(resources, q, niveauxDisponibles) : []),
+    [enRecherche, resources, q, niveauxDisponibles]
+  );
+  const MAX_RESULTATS = 60;
+
   const lienSuggestion = suggestHref(niveau, matiere && matiere !== ALL_SUBJECTS ? matiere : null);
 
   /* ---------- Rendu ---------- */
 
   return (
     <main className="page-shell" style={shellStyle}>
-      <header className="topbar">
-        <Link href="/" className="brand" onClick={goHome} aria-label="Accueil">
-          <span className="brand-mark" aria-hidden="true">R</span>
-          <span className="brand-name">Ressources pédagogiques</span>
-        </Link>
-        <nav className="topnav" aria-label="Navigation principale">
-          <Link href="/etablissements" aria-current={parEtab ? "page" : undefined}>
-            Établissements
-          </Link>
-          <Link href="/avance">Recherche avancée</Link>
-          <Link href="/tableau">Tableau</Link>
-          <Link href="/remerciements">Remerciements</Link>
-          <Link href={lienSuggestion} className="topnav-cta">
-            Suggérer une ressource
-          </Link>
-        </nav>
-      </header>
+      <SiteHeader
+        niveau={niveau}
+        matiere={matiere && matiere !== ALL_SUBJECTS ? matiere : null}
+        onBrandClick={() => {
+          setQ("");
+          if (parEtab) setEtab(null);
+        }}
+      />
 
       {parEtab && !etab ? (
         <header className="simple-head">
@@ -362,6 +415,23 @@ export default function PageClient({
               exercices et vidéos. Nous les sélectionnons et les rangeons pour que tu trouves en quelques clics ceux
               qui correspondent à ta classe et à ta matière.
             </p>
+            <form className="intro-search" role="search" onSubmit={(e) => e.preventDefault()}>
+              <label htmlFor="recherche" className="sr-only">
+                Rechercher un cours
+              </label>
+              <span className="intro-search-icon" aria-hidden="true">
+                🔍
+              </span>
+              <input
+                id="recherche"
+                type="search"
+                autoComplete="off"
+                placeholder="Rechercher : conjugaison, exercices de maths, Lumni, MIT…"
+                value={q}
+                onChange={(e) => changerRecherche(e.target.value)}
+              />
+              <p className="intro-search-hint">Cherche une matière, un thème, un site, un établissement ou un type de ressource (cours, exercices, vidéos).</p>
+            </form>
             <div className="intro-actions">
               <a href="#classes" className="btn btn-primary">
                 Choisir ma classe
@@ -429,28 +499,20 @@ export default function PageClient({
         <nav className="breadcrumb" aria-label="Fil d'Ariane">
           <ol>
             <li>
-              <button type="button" className="crumb" onClick={goHome}>
+              <Link href="/" className="crumb">
                 🏠 Accueil
-              </button>
+              </Link>
             </li>
             <li>
-              <button
-                type="button"
-                className="crumb"
-                aria-current={step === 2 ? "page" : undefined}
-                onClick={() => {
-                  setMatiere(null);
-                  setCourse(null);
-                }}
-              >
+              <Link href={niveauHref(niveau!)} className="crumb" aria-current={step === 2 ? "page" : undefined}>
                 {styleData.icons?.niveaux?.[niveau!] ?? "📘"} {niveau}
-              </button>
+              </Link>
             </li>
             {step === 3 ? (
               <li>
-                <button type="button" className="crumb" aria-current="page">
+                <span className="crumb" aria-current="page">
                   {matiere === ALL_SUBJECTS ? "✨" : (styleData.icons?.matieres?.[matiere!] ?? "📘")} {matiereLabel}
-                </button>
+                </span>
               </li>
             ) : null}
           </ol>
@@ -463,7 +525,7 @@ export default function PageClient({
           <nav className="breadcrumb" aria-label="Fil d'Ariane">
             <ol>
               <li>
-                <button type="button" className="crumb" onClick={() => setEtab(null)}>
+                <button type="button" className="crumb" onClick={() => choisirEtab(null)}>
                   🏛️ Établissements
                 </button>
               </li>
@@ -488,6 +550,7 @@ export default function PageClient({
             </p>
           </section>
 
+          <div className="filters-bar">
           <div className="kind-filter" role="group" aria-label="Filtrer par catégorie">
             <button type="button" className="kind-chip" aria-pressed={kind === null} onClick={() => setKind(null)}>
               Tout <span className="kind-count">{ressourcesEtab.length}</span>
@@ -508,6 +571,7 @@ export default function PageClient({
               ))}
           </div>
           <LangueFilter langues={languesEtab} value={langue} onChange={setLangue} />
+          </div>
 
           {groupesEtab.length === 0 ? (
             <EmptyState
@@ -547,7 +611,7 @@ export default function PageClient({
               <h2 className="etab-type-title">{type}</h2>
               <div className="tile-grid small">
                 {list.map((e) => (
-                  <button key={e.nom} type="button" className="tile etab-tile" onClick={() => setEtab(e.nom)}>
+                  <button key={e.nom} type="button" className="tile etab-tile" onClick={() => choisirEtab(e.nom)}>
                     <span className="tile-title">{e.nom}</span>
                     <span className="tile-count">{plural(e.count, "ressource")}</span>
                   </button>
@@ -560,15 +624,63 @@ export default function PageClient({
         )
       ) : null}
 
+      {/* ---------------- Recherche ---------------- */}
+      {enRecherche ? (
+        <section className="search-results" aria-live="polite" aria-labelledby="titre-recherche">
+          <div className="section-head">
+            <div>
+              <p className="eyebrow">Recherche</p>
+              <h2 id="titre-recherche">
+                {resultatsRecherche.length === 0
+                  ? `Aucun résultat pour « ${q.trim()} »`
+                  : `${plural(resultatsRecherche.length, "résultat")} pour « ${q.trim()} »`}
+              </h2>
+            </div>
+            <button type="button" className="btn btn-outline" onClick={() => changerRecherche("")}>
+              Effacer la recherche
+            </button>
+          </div>
+          {resultatsRecherche.length === 0 ? (
+            <div className="empty card-surface">
+              <div className="empty-icon">🔍</div>
+              <h3>Rien trouvé</h3>
+              <p>Essaie un autre mot, moins de mots, ou choisis ta classe ci-dessous.</p>
+              <p style={{ marginTop: 14 }}>
+                <Link className="resume-btn" href={suggestHref(null, null)}>
+                  Suggérer une ressource →
+                </Link>
+              </p>
+            </div>
+          ) : (
+            <div className="results-grid">
+              {resultatsRecherche.slice(0, MAX_RESULTATS).map((res, i) => (
+                <ResourceCard
+                  key={res.resource.url}
+                  resource={res.resource}
+                  palette={palette(res.resource.matiere, "matiere")}
+                  delay={Math.min(i, 12) * 30}
+                  contexte={`${res.niveaux.length > 4 ? `${res.niveaux[0]} → ${res.niveaux[res.niveaux.length - 1]}` : res.niveaux.join(", ")} · ${res.matieres.join(", ")}`}
+                />
+              ))}
+            </div>
+          )}
+          {resultatsRecherche.length > MAX_RESULTATS ? (
+            <p className="section-note">
+              Seuls les {MAX_RESULTATS} premiers résultats sont affichés : ajoute un mot pour affiner.
+            </p>
+          ) : null}
+        </section>
+      ) : null}
+
       {/* ---------------- Étape 1 : la classe ---------------- */}
-      {!parEtab && step === 1 && !etab ? (
+      {!parEtab && step === 1 && !etab && !enRecherche ? (
         <>
           {lastNiveau && niveauxDisponibles.includes(lastNiveau) ? (
             <div className="resume">
               <span>👋 Content de te revoir ! Tu étais en {lastNiveau}.</span>
-              <button type="button" className="resume-btn" onClick={() => chooseNiveau(lastNiveau)}>
+              <Link className="resume-btn" href={niveauHref(lastNiveau)}>
                 Reprendre en {lastNiveau} →
-              </button>
+              </Link>
             </div>
           ) : null}
 
@@ -611,9 +723,9 @@ export default function PageClient({
                   {c.levels.map((n, i) => {
                     const p = palette(n, "niveau");
                     return (
-                      <button
+                      <Link
                         key={n}
-                        type="button"
+                        href={niveauHref(n)}
                         className="tile small-tile"
                         style={
                           {
@@ -624,11 +736,11 @@ export default function PageClient({
                             animationDelay: `${i * 40}ms`,
                           } as CSSProperties
                         }
-                        onClick={() => chooseNiveau(n)}
+                        onClick={() => retenirNiveau(n)}
                       >
                         <span className="tile-icon">{styleData.icons?.niveaux?.[n] ?? "📘"}</span>
                         <span className="tile-title">{n}</span>
-                      </button>
+                      </Link>
                     );
                   })}
                 </div>
@@ -714,9 +826,9 @@ export default function PageClient({
                 const nCours = countFor(m, "cours");
                 const nKind = kind ? countFor(m, kind) : count;
                 return (
-                  <button
+                  <Link
                     key={m}
-                    type="button"
+                    href={hrefMatiere(m)}
                     className={`tile ${kind && nKind === 0 ? "dimmed" : ""}`}
                     style={
                       {
@@ -727,7 +839,6 @@ export default function PageClient({
                         animationDelay: `${i * 40}ms`,
                       } as CSSProperties
                     }
-                    onClick={() => chooseMatiere(m)}
                   >
                     <span className="tile-icon">{styleData.icons?.matieres?.[m] ?? "📘"}</span>
                     <span className="tile-title">{m}</span>
@@ -743,14 +854,13 @@ export default function PageClient({
                         <span className="tile-count">{plural(count, "ressource")}</span>
                       </>
                     )}
-                  </button>
+                  </Link>
                 );
               })}
-              <button
-                type="button"
+              <Link
+                href={hrefMatiere(ALL_SUBJECTS)}
                 className="tile"
                 style={{ animationDelay: `${matieres.length * 40}ms` }}
-                onClick={() => chooseMatiere(ALL_SUBJECTS)}
               >
                 <span className="tile-icon">✨</span>
                 <span className="tile-title">Tout voir</span>
@@ -758,7 +868,7 @@ export default function PageClient({
                 <span className="tile-count">
                   {kind ? `${kindInfo(kind).icon} ${kindCount(countFor(null, kind), kind)}` : plural(ressourcesNiveau.length, "ressource")}
                 </span>
-              </button>
+              </Link>
             </div>
           )}
         </>
@@ -794,6 +904,7 @@ export default function PageClient({
             ) : null}
           </section>
 
+          <div className="filters-bar">
           <div className="kind-filter" role="group" aria-label="Filtrer par catégorie">
             <button type="button" className="kind-chip" aria-pressed={kind === null} onClick={() => setKind(null)}>
               Tout <span className="kind-count">{ressourcesCours.length}</span>
@@ -814,6 +925,7 @@ export default function PageClient({
               ))}
           </div>
           <LangueFilter langues={languesCours} value={langue} onChange={setLangue} />
+          </div>
           {kind ? <p className="kind-hint">{kindInfo(kind).hint}</p> : null}
 
           {groupes.length === 0 && (kind || langue) && ressourcesCours.length > 0 ? (
@@ -839,7 +951,7 @@ export default function PageClient({
               </p>
             </div>
           ) : groupes.length === 0 ? (
-            <EmptyState onBack={() => setMatiere(null)} />
+            <EmptyState onBack={() => router.push(niveauHref(niveau!))} />
           ) : null}
 
           {groupes.map(([titre, items]) => (
@@ -870,17 +982,7 @@ export default function PageClient({
         </>
       ) : null}
 
-      <footer className="site-footer">
-        <p>
-          Ressources pédagogiques recense des liens vers des contenus publiés gratuitement par leurs auteurs, qui en
-          restent propriétaires. Les liens sont vérifiés automatiquement chaque semaine.
-        </p>
-        <nav aria-label="Liens du pied de page">
-          <Link href="/remerciements">Remerciements</Link>
-          <Link href="/tableau">Tableau des ressources</Link>
-          <Link href={lienSuggestion}>Suggérer une ressource</Link>
-        </nav>
-      </footer>
+      <SiteFooter />
     </main>
   );
 }
@@ -893,10 +995,13 @@ function ResourceCard({
   resource: r,
   palette: p,
   delay,
+  contexte,
 }: {
   resource: Resource;
   palette: Required<ColorPalette>;
   delay: number;
+  /** Classes et matière, affichées au-dessus des étiquettes (résultats de recherche). */
+  contexte?: string;
 }) {
   const [faviconOk, setFaviconOk] = useState(true);
   const info = typeInfo(r);
@@ -924,6 +1029,7 @@ function ResourceCard({
       ) : null}
 
       <div className="resource-body">
+        {contexte ? <span className="search-context">{contexte}</span> : null}
         <div className="resource-tags">
           {natureOf(r) !== "ressource" ? (
             <span className={`tag nature-${natureOf(r)}`}>

@@ -2,7 +2,8 @@
 
 // Tableau de toutes les ressources : une ligne par matière, une colonne par niveau,
 // filtrable par catégorie (cours complets, exercices, ressources, vidéos) et par cycle.
-import Link from "next/link";
+import SiteFooter from "../../components/SiteFooter";
+import SiteHeader from "../../components/SiteHeader";
 import { useMemo, useState } from "react";
 import type { Resource, StyleCatalog } from "../../types/resources";
 import { KINDS, NATURE_ORDER, byNature, isVideo, kindInfo, matchesKind, natureOf, type Kind } from "../../lib/kinds";
@@ -65,21 +66,9 @@ export default function TablePageClient({
 
   return (
     <main className="page-shell table-shell">
+      <SiteHeader />
       <header className="hero card-surface">
-        <div className="hero-top">
-          <p className="eyebrow">Ressources pédagogiques</p>
-          <span className="hero-links">
-            <Link href="/" className="switch-link">
-              ← Version guidée
-            </Link>
-            <Link href="/avance" className="switch-link">
-              Recherche avancée →
-            </Link>
-            <Link href="/remerciements" className="switch-link">
-              💐 Remerciements
-            </Link>
-          </span>
-        </div>
+        <p className="eyebrow">Vue d&apos;ensemble</p>
         <h1>Tableau des ressources</h1>
         <p className="table-lede">
           Une ligne par matière, une colonne par classe. {visible.length} ressource{visible.length > 1 ? "s" : ""} affichée
@@ -168,6 +157,7 @@ export default function TablePageClient({
           </tbody>
         </table>
       </div>
+      <SiteFooter />
     </main>
   );
 }

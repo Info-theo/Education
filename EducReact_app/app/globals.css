@@ -1746,3 +1746,188 @@ button.star:disabled {
 .brand {
   text-decoration: none;
 }
+
+/* ================================================================== */
+/* En-tête commun : menu mobile                                        */
+/* ================================================================== */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.menu-toggle {
+  display: none;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+@media (max-width: 760px) {
+  .topbar {
+    flex-wrap: nowrap;
+    position: relative;
+  }
+
+  .menu-toggle {
+    display: grid;
+    place-items: center;
+    flex: none;
+  }
+
+  .topnav {
+    display: none;
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    right: 0;
+    z-index: 30;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2px;
+    padding: 8px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: var(--shadow-hover);
+  }
+
+  .topnav.open {
+    display: flex;
+  }
+
+  .topnav a {
+    padding: 12px 14px;
+    font-size: 1rem;
+  }
+
+  .topnav a.topnav-cta {
+    margin: 6px 0 0;
+    text-align: center;
+  }
+}
+
+/* Tuiles devenues des liens (vraies adresses par classe et matière). */
+a.tile {
+  text-decoration: none;
+}
+
+/* ================================================================== */
+/* Filtres collants (étape 3, établissement)                          */
+/* ================================================================== */
+
+.filters-bar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0 -16px;
+  padding: 10px 16px;
+  background: rgba(246, 248, 251, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid transparent;
+}
+
+.filters-bar.stuck {
+  border-bottom-color: var(--line);
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
+}
+
+@media (max-width: 600px) {
+  /* Sur mobile, les puces défilent horizontalement au lieu de prendre plusieurs lignes. */
+  .filters-bar .kind-filter {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .filters-bar .kind-filter::-webkit-scrollbar {
+    display: none;
+  }
+
+  .filters-bar .kind-chip {
+    flex: none;
+  }
+}
+
+/* ================================================================== */
+/* Recherche de l'accueil                                              */
+/* ================================================================== */
+
+.intro-search {
+  position: relative;
+  max-width: 560px;
+  margin-top: 24px;
+}
+
+.intro-search input {
+  width: 100%;
+  padding: 15px 18px 15px 46px;
+  border: none;
+  border-radius: 12px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.02rem;
+  box-shadow: 0 8px 24px rgba(59, 10, 63, 0.25);
+}
+
+.intro-search input:focus {
+  outline: 3px solid rgba(255, 255, 255, 0.6);
+  outline-offset: 2px;
+}
+
+.intro-search-icon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--muted);
+  pointer-events: none;
+}
+
+.intro-search-hint {
+  margin: 8px 2px 0;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 0.85rem;
+}
+
+.search-results {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.search-context {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .filters-bar .langue-label {
+    flex: none;
+    white-space: nowrap;
+  }
+
+  .filters-bar {
+    gap: 6px;
+  }
+}

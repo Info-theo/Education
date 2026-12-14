@@ -5,7 +5,8 @@ import { suggestHref } from "../../lib/feedback";
 import StarRating from "../../components/StarRating";
 import { KINDS, kindInfo, matchesKind, natureOf, type Kind } from "../../lib/kinds";
 import { codeLangue, langueOf, languesPresentes, nomLangue } from "../../lib/langues";
-import Link from "next/link";
+import SiteFooter from "../../components/SiteFooter";
+import SiteHeader from "../../components/SiteHeader";
 import type { ColorPalette, Etablissement, Resource, StyleCatalog } from "../../types/resources";
 
 const fallbackPalette: Required<ColorPalette> = {
@@ -174,37 +175,20 @@ export default function PageClient({
 
   return (
     <main className="adv-shell">
+      <div className="adv-top">
+        <SiteHeader
+          niveau={selectedNiveaux.length === 1 ? selectedNiveaux[0] : null}
+          matiere={selectedMatieres.length === 1 ? selectedMatieres[0] : null}
+        />
+      </div>
       <section className="hero-card">
         <div className="hero-copy">
           <p className="eyebrow">Recherche avancée</p>
-          <h1>Combinez librement plusieurs niveaux, matières, établissements et cours pour trouver les ressources disponibles.</h1>
+          <h1>Compose ta propre sélection de ressources</h1>
           <p className="lede">
-            Sélectionnez un ou plusieurs niveaux, matières ou établissements (l&apos;X, l&apos;ENS, un lycée…) : chaque filtre
-            peut s&apos;utiliser seul. Le filtre « Cours » apparaît quand un seul niveau et une seule matière sont choisis.
+            Choisis une ou plusieurs classes, matières ou établissements (l&apos;X, l&apos;ENS, un lycée…) : chaque filtre
+            peut s&apos;utiliser seul. Le filtre « Cours » apparaît quand une seule classe et une seule matière sont choisies.
           </p>
-        </div>
-        <div className="hero-pills">
-          <Link href="/" className="switch-link">
-            ← Version guidée
-          </Link>
-          <Link href="/tableau" className="switch-link">
-            📋 Tableau
-          </Link>
-          <Link href="/etablissements" className="switch-link">
-            🏛️ Établissements
-          </Link>
-          <Link href="/remerciements" className="switch-link">
-            💐 Remerciements
-          </Link>
-          <Link
-            href={suggestHref(
-              selectedNiveaux.length === 1 ? selectedNiveaux[0] : null,
-              selectedMatieres.length === 1 ? selectedMatieres[0] : null
-            )}
-            className="switch-link"
-          >
-            💡 Suggérer une ressource
-          </Link>
         </div>
       </section>
 
@@ -380,7 +364,7 @@ export default function PageClient({
         {canShowCourseFilters ? (
           <div className="field filter-card">
             <label>Cours</label>
-            <p className="helper-text">Sélectionnez un cours uniquement quand un niveau et une matière sont déjà choisis.</p>
+            <p className="helper-text">Choisis un cours quand une classe et une matière sont déjà sélectionnées.</p>
             <div className="chip-grid">
               <button
                 type="button"
@@ -423,7 +407,7 @@ export default function PageClient({
         {resultats.length === 0 ? (
           <article className="empty-card">
             <h3>Aucune ressource pour ce choix</h3>
-            <p>Essayez un autre niveau ou une autre matière pour afficher d’autres contenus.</p>
+            <p>Essaie une autre classe ou une autre matière pour afficher d’autres contenus.</p>
           </article>
         ) : null}
 
@@ -474,14 +458,20 @@ export default function PageClient({
         ))}
       </section>
 
+      <div className="adv-top">
+        <SiteFooter />
+      </div>
+
       <style jsx>{`
 
         .adv-shell {
           min-height: 100vh;
-          padding: 32px 18px 48px;
-          background:
-            linear-gradient(180deg, rgba(255,255,255,0.25), rgba(245,249,255,0.2)),
-            radial-gradient(circle at top, rgba(255,255,255,0.95), rgba(237,244,255,0.9) 35%, rgba(231,239,252,0.92) 100%);
+          padding: 28px 16px 56px;
+        }
+
+        .adv-top {
+          max-width: 1180px;
+          margin: 0 auto 20px;
         }
 
         .hero-card,
@@ -503,8 +493,7 @@ export default function PageClient({
           justify-content: space-between;
           align-items: flex-end;
           gap: 18px;
-          background:
-            linear-gradient(145deg, rgba(255,255,255,0.96), rgba(241,247,255,0.96));
+          background: #fff;
         }
 
         .hero-copy { max-width: 820px; }
@@ -513,7 +502,7 @@ export default function PageClient({
           text-transform: uppercase;
           letter-spacing: 0.18em;
           font-size: 0.78rem;
-          color: #4b6bff;
+          color: var(--brand);
           font-weight: 800;
         }
 

@@ -1,7 +1,8 @@
 // Page « Remerciements » : la liste sobre des sites et auteurs dont les ressources
 // sont référencées, chacun avec ses matières et ses niveaux. Générée à partir du
 // catalogue : un nouveau site ajouté dans Resources/ y apparaît automatiquement.
-import Link from "next/link";
+import SiteFooter from "../../components/SiteFooter";
+import SiteHeader from "../../components/SiteHeader";
 import { loadCatalog } from "../../lib/data";
 import type { Resource } from "../../types/resources";
 
@@ -145,14 +146,7 @@ export default async function ThanksPage() {
 
   return (
     <main className="page-shell thanks-shell">
-      <nav className="thanks-nav" aria-label="Navigation">
-        <Link href="/" className="switch-link">
-          ← Version guidée
-        </Link>
-        <Link href="/tableau" className="switch-link">
-          Tableau
-        </Link>
-      </nav>
+      <SiteHeader />
 
       <article className="thanks-page">
         <h1>Remerciements</h1>
@@ -176,10 +170,11 @@ export default async function ThanksPage() {
         </ul>
 
         <p className="thanks-note">
-          Les contenus restent la propriété de leurs auteurs : pour toute réutilisation, référez-vous aux conditions
+          Les contenus restent la propriété de leurs auteurs : pour toute réutilisation, reporte-toi aux conditions
           de chaque site.
         </p>
       </article>
+      <SiteFooter />
     </main>
   );
 }
