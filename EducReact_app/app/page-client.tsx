@@ -109,12 +109,16 @@ export default function PageClient({
   levelOrder = [],
   styleData = {},
   etablissements = [],
+  mode = "classes",
 }: {
   resources: Resource[];
   levelOrder?: string[];
   styleData?: StyleCatalog;
   etablissements?: Etablissement[];
+  /** « classes » : accueil (classe → matière → ressources) ; « etablissements » : page /etablissements. */
+  mode?: "classes" | "etablissements";
 }) {
+  const parEtab = mode === "etablissements";
   const [openCycle, setOpenCycle] = useState<string | null>(null);
   const [niveau, setNiveau] = useState<string | null>(null);
   const [matiere, setMatiere] = useState<string | null>(null);
@@ -132,6 +136,13 @@ export default function PageClient({
   useEffect(() => {
     setLastNiveau(readStorage());
   }, []);
+
+  // Page /etablissements : « ?nom=… » ouvre directement un établissement.
+  useEffect(() => {
+    if (!parEtab) return;
+    const nom = new URLSearchParams(window.location.search).get("nom");
+    if (nom && etablissements.some((e) => e.nom === nom)) setEtab(nom);
+  }, [parEtab, etablissements]);
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -315,11 +326,14 @@ export default function PageClient({
   return (
     <main className="page-shell" style={shellStyle}>
       <header className="topbar">
-        <button type="button" className="brand" onClick={goHome} aria-label="Accueil">
+        <Link href="/" className="brand" onClick={goHome} aria-label="Accueil">
           <span className="brand-mark" aria-hidden="true">R</span>
           <span className="brand-name">Ressources pédagogiques</span>
-        </button>
+        </Link>
         <nav className="topnav" aria-label="Navigation principale">
+          <Link href="/etablissements" aria-current={parEtab ? "page" : undefined}>
+            Établissements
+          </Link>
           <Link href="/avance">Recherche avancée</Link>
           <Link href="/tableau">Tableau</Link>
           <Link href="/remerciements">Remerciements</Link>
@@ -329,7 +343,16 @@ export default function PageClient({
         </nav>
       </header>
 
-      {step === 1 && !etab ? (
+      {parEtab && !etab ? (
+        <header className="simple-head">
+          <p className="eyebrow">Recherche par établissement</p>
+          <h1>Les cours d&apos;une école, d&apos;une université ou d&apos;un lycée</h1>
+          <p>
+            Certains établissements publient leurs cours en accès libre : l&apos;X, les ENS, le MIT, des universités,
+            des lycées… Choisis-en un pour voir toutes ses ressources, toutes classes et matières confondues.
+          </p>
+        </header>
+      ) : !parEtab && step === 1 && !etab ? (
         <section className="intro" aria-labelledby="intro-title">
           <div className="intro-main">
             <p className="intro-kicker">Gratuit · sans inscription · du CP au master</p>
@@ -440,13 +463,13 @@ export default function PageClient({
           <nav className="breadcrumb" aria-label="Fil d'Ariane">
             <ol>
               <li>
-                <button type="button" className="crumb" onClick={goHome}>
-                  🏠 Accueil
+                <button type="button" className="crumb" onClick={() => setEtab(null)}>
+                  🏛️ Établissements
                 </button>
               </li>
               <li>
                 <button type="button" className="crumb" aria-current="page">
-                  🏛️ {etab}
+                  {etab}
                 </button>
               </li>
             </ol>
@@ -516,8 +539,29 @@ export default function PageClient({
         </>
       ) : null}
 
+      {/* ---------------- Page établissements : le choix ---------------- */}
+      {parEtab && !etab ? (
+        etabGroups.length ? (
+          etabGroups.map(([type, list]) => (
+            <section key={type} className="etab-section">
+              <h2 className="etab-type-title">{type}</h2>
+              <div className="tile-grid small">
+                {list.map((e) => (
+                  <button key={e.nom} type="button" className="tile etab-tile" onClick={() => setEtab(e.nom)}>
+                    <span className="tile-title">{e.nom}</span>
+                    <span className="tile-count">{plural(e.count, "ressource")}</span>
+                  </button>
+                ))}
+              </div>
+            </section>
+          ))
+        ) : (
+          <p className="section-note">Aucun établissement pour l&apos;instant.</p>
+        )
+      ) : null}
+
       {/* ---------------- Étape 1 : la classe ---------------- */}
-      {step === 1 && !etab ? (
+      {!parEtab && step === 1 && !etab ? (
         <>
           {lastNiveau && niveauxDisponibles.includes(lastNiveau) ? (
             <div className="resume">
@@ -591,26 +635,36 @@ export default function PageClient({
               </section>
             ))}
 
-          {etabGroups.length ? (
-            <section className="etab-panel card-surface">
-              <h3>🏛️ Ou cherche par établissement</h3>
-              <p className="etab-hint">
-                Tous les cours d&apos;une école, d&apos;une université ou d&apos;un lycée, sans choisir de classe ni de matière.
-              </p>
-              {etabGroups.map(([type, list]) => (
-                <div key={type} className="etab-group">
-                  <p className="etab-type">{type}</p>
-                  <div className="kind-filter">
-                    {list.map((e) => (
-                      <button key={e.nom} type="button" className="kind-chip" onClick={() => setEtab(e.nom)}>
-                        {e.nom} <span className="kind-count">{e.count}</span>
-                      </button>
-                    ))}
-                  </div>
-                </div>
-              ))}
-            </section>
-          ) : null}
+          <section className="other-ways" aria-labelledby="other-ways-title">
+            <div className="section-head">
+              <div>
+                <p className="eyebrow">Autres façons de chercher</p>
+                <h2 id="other-ways-title">Tu sais déjà ce que tu cherches ?</h2>
+              </div>
+            </div>
+            <div className="other-ways-grid">
+              <Link href="/etablissements" className="other-way card-surface">
+                <span className="other-way-icon" aria-hidden="true">🏛️</span>
+                <span className="other-way-title">Par établissement</span>
+                <span className="other-way-text">
+                  Tous les cours publiés par une école, une université ou un lycée : l&apos;X, les ENS, le MIT, Stanford,
+                  des universités françaises… sans choisir de classe ni de matière.
+                </span>
+                <span className="other-way-cta">
+                  {plural(etabGroups.reduce((t, [, l]) => t + l.length, 0), "établissement")} →
+                </span>
+              </Link>
+              <Link href="/avance" className="other-way card-surface">
+                <span className="other-way-icon" aria-hidden="true">🔎</span>
+                <span className="other-way-title">Recherche avancée</span>
+                <span className="other-way-text">
+                  Combine plusieurs classes, matières, établissements, catégories (cours, exercices, vidéos) et langues
+                  pour composer ta propre sélection.
+                </span>
+                <span className="other-way-cta">Ouvrir la recherche avancée →</span>
+              </Link>
+            </div>
+          </section>
         </>
       ) : null}
 
