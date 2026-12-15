@@ -2004,3 +2004,9 @@ a.crumb {
 .crumb svg.lucide {
   margin-right: 2px;
 }
+
+/* Le bandeau du haut a la même largeur sur toutes les pages, même dans une page plus étroite ou plus large. */
+.page-shell > .topbar {
+  align-self: center;
+  width: min(1180px, calc(100vw - 32px));
+}

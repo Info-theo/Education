@@ -3,7 +3,7 @@
 // Page d'administration : suggestions et notes. La page elle-même est publique, mais les
 // données ne le sont pas : Supabase ne les renvoie qu'à un compte dont le profil a le rôle
 // « admin » (règles RLS de la base). Elle n'est liée depuis aucune autre page.
-import Link from "next/link";
+import SiteHeader from "../../components/SiteHeader";
 import { useCallback, useEffect, useMemo, useState, type FormEvent } from "react";
 import type { Session } from "@supabase/supabase-js";
 import { supabase, supabaseConfigured } from "../../lib/supabase";
@@ -63,9 +63,7 @@ export default function AdminPageClient() {
 
   return (
     <main className="page-shell simple-shell">
-      <Link href="/" className="back-link">
-        ← Retour au site
-      </Link>
+      <SiteHeader />
       <header className="simple-head">
         <p className="eyebrow">Administration</p>
         <h1>Suggestions et notes</h1>
