@@ -1941,6 +1941,11 @@ svg.lucide {
   vertical-align: -0.14em;
 }
 
+/* Anneaux olympiques (EPS) : plus larges qu'une icône, posés sur la ligne. */
+svg.rings-icon {
+  vertical-align: -0.05em;
+}
+
 /* Drapeaux des langues : liseré discret pour que le blanc se détache du fond. */
 svg.flag-icon {
   vertical-align: -0.08em;

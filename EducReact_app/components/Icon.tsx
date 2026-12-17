@@ -205,6 +205,51 @@ const FlagGB = (p: FlagProps) => (
   </Flag>
 );
 
+/** Anneaux olympiques (EPS) : cinq anneaux entrelacés. */
+const ANNEAUX_HAUT = [
+  { cx: 11, cy: 11, color: "#0081c8" },
+  { cx: 33, cy: 11, color: "#000" },
+  { cx: 55, cy: 11, color: "#ee334e" },
+];
+const ANNEAUX_BAS = [
+  { cx: 22, cy: 21, color: "#fcb131" },
+  { cx: 44, cy: 21, color: "#00a651" },
+];
+/** Croisements du haut où l'anneau du bas repasse devant : [x, y, indice de l'anneau du bas]. */
+const ENTRELACS: [number, number, number][] = [
+  [19.9, 12.25, 0],
+  [24.1, 12.25, 0],
+  [41.9, 12.25, 1],
+  [46.1, 12.25, 1],
+];
+
+function OlympicRings({ size = "1em", className, style, ...p }: Props) {
+  const scale = (k: number) => (typeof size === "number" ? size * k : `calc(${size} * ${k})`);
+  const ring = (r: { cx: number; cy: number; color: string }, key: string, clip?: string) => (
+    <circle key={key} cx={r.cx} cy={r.cy} r="9" fill="none" stroke={r.color} strokeWidth="2.6" clipPath={clip} />
+  );
+  return (
+    <svg
+      viewBox="0 0 66 32"
+      className={["lucide", "rings-icon", className].filter(Boolean).join(" ")}
+      style={{ width: scale(1.5), height: scale(0.75), ...style }}
+      aria-hidden
+      {...(p as React.SVGProps<SVGSVGElement>)}
+    >
+      <defs>
+        {ENTRELACS.map(([x, y], i) => (
+          <clipPath key={i} id={`anneaux-${i}`}>
+            <rect x={x - 2.5} y={y - 2.5} width="5" height="5" />
+          </clipPath>
+        ))}
+      </defs>
+      {ANNEAUX_BAS.map((r, i) => ring(r, `b${i}`))}
+      {ANNEAUX_HAUT.map((r, i) => ring(r, `h${i}`))}
+      {ENTRELACS.map(([, , bas], i) => ring(ANNEAUX_BAS[bas], `e${i}`, `url(#anneaux-${i})`))}
+    </svg>
+  );
+}
+
 const DRAPEAUX: Record<string, (p: FlagProps) => React.ReactElement> = {
   Anglais: FlagGB,
   Français: FlagFR,
@@ -220,6 +265,7 @@ export function NiveauIcon({ niveau, ...p }: { niveau: string } & Props) {
 export function MatiereIcon({ matiere, ...p }: { matiere: string } & Props) {
   const D = DRAPEAUX[matiere];
   if (D) return <D {...p} />;
+  if (matiere === "EPS") return <OlympicRings {...p} />;
   const I = MATIERES[matiere] ?? BookOpen;
   return <I {...base(p)} />;
 }
