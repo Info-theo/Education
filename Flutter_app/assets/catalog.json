@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T21:55:06.270Z",
+  "generatedAt": "2026-12-17T14:42:33.713Z",
   "ordreNiveaux": [
     "CP",
     "CE1",
@@ -618,20 +618,6 @@
     },
     {
       "niveau": "3ème",
-      "matiere": "Allemand",
-      "chapitre": "",
-      "titre": "Cours d'allemand 3e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/troisieme/allemand",
-      "langue": "fr",
-      "titrePage": "Allemand - Les Bons Profs",
-      "sourceFile": "3ème/Allemand/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "3ème",
       "matiere": "Anglais",
       "chapitre": "",
       "titre": "Anglais en 3ème : vidéos et révisions",
@@ -691,20 +677,6 @@
     },
     {
       "niveau": "3ème",
-      "matiere": "Anglais",
-      "chapitre": "",
-      "titre": "Cours d'anglais 3e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/troisieme/anglais",
-      "langue": "fr",
-      "titrePage": "Anglais - Les Bons Profs",
-      "sourceFile": "3ème/Anglais/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "3ème",
       "matiere": "Arts",
       "chapitre": "",
       "titre": "Arts et musique en 3ème : vidéos et révisions",
@@ -742,20 +714,6 @@
       "url": "https://www.lumni.fr/college/troisieme/enseignement-moral-et-civique",
       "langue": "fr",
       "titrePage": "EMC en Troisième - Révisions & vidéos | Lumni",
-      "sourceFile": "3ème/EMC/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "3ème",
-      "matiere": "EMC",
-      "chapitre": "",
-      "titre": "Cours d'EMC 3e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/troisieme/emc",
-      "langue": "fr",
-      "titrePage": "EMC - Les Bons Profs",
       "sourceFile": "3ème/EMC/cours.json",
       "courseLabel": "cours.json"
     },
@@ -834,20 +792,6 @@
     },
     {
       "niveau": "3ème",
-      "matiere": "Espagnol",
-      "chapitre": "",
-      "titre": "Cours d'espagnol 3e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/troisieme/espagnol",
-      "langue": "fr",
-      "titrePage": "Espagnol - Les Bons Profs",
-      "sourceFile": "3ème/Espagnol/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "3ème",
       "matiere": "Français",
       "chapitre": "",
       "titre": "Français en 3ème : vidéos et révisions",
@@ -899,20 +843,6 @@
       "url": "https://www.espacefrancais.com/",
       "langue": "fr",
       "titrePage": "EspaceFrancais.com",
-      "sourceFile": "3ème/Français/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "3ème",
-      "matiere": "Français",
-      "chapitre": "",
-      "titre": "Cours de français 3e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/troisieme/francais",
-      "langue": "fr",
-      "titrePage": "Français - Les Bons Profs",
       "sourceFile": "3ème/Français/cours.json",
       "courseLabel": "cours.json"
     },
@@ -1053,20 +983,6 @@
       "url": "https://www.afterclasse.fr/",
       "langue": "fr",
       "titrePage": "Soutien scolaire: Exercices et fiches de révision pour collège / lycée",
-      "sourceFile": "3ème/Histoire-Géographie/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "3ème",
-      "matiere": "Histoire-Géographie",
-      "chapitre": "",
-      "titre": "Cours d'histoire-géo 3e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/troisieme/histoire-geographie",
-      "langue": "fr",
-      "titrePage": "Histoire-Géographie - Les Bons Profs",
       "sourceFile": "3ème/Histoire-Géographie/cours.json",
       "courseLabel": "cours.json"
     },
@@ -1243,20 +1159,6 @@
     },
     {
       "niveau": "3ème",
-      "matiere": "Mathématiques",
-      "chapitre": "",
-      "titre": "Cours de maths 3e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/troisieme/mathematiques",
-      "langue": "fr",
-      "titrePage": "Mathématiques - Les Bons Profs",
-      "sourceFile": "3ème/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "3ème",
       "matiere": "Physique-Chimie",
       "chapitre": "",
       "titre": "Cours de physique-chimie 3ème",
@@ -1330,20 +1232,6 @@
     },
     {
       "niveau": "3ème",
-      "matiere": "Physique-Chimie",
-      "chapitre": "",
-      "titre": "Cours de physique-chimie 3e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/troisieme/physique-chimie",
-      "langue": "fr",
-      "titrePage": "Physique-Chimie - Les Bons Profs",
-      "sourceFile": "3ème/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "3ème",
       "matiere": "SVT",
       "chapitre": "",
       "titre": "Playlist de SVT 5eme/4eme/3eme",
@@ -1389,20 +1277,6 @@
     },
     {
       "niveau": "3ème",
-      "matiere": "SVT",
-      "chapitre": "",
-      "titre": "Cours de SVT 3e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/troisieme/svt",
-      "langue": "fr",
-      "titrePage": "SVT - Les Bons Profs",
-      "sourceFile": "3ème/SVT/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "3ème",
       "matiere": "Technologie",
       "chapitre": "",
       "titre": "Technologie en 3ème : vidéos et révisions",
@@ -1426,20 +1300,6 @@
       "url": "https://www.lumni.fr/college/quatrieme/allemand",
       "langue": "fr",
       "titrePage": "Allemand en Quatrième | Lumni",
-      "sourceFile": "4ème/Allemand/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "4ème",
-      "matiere": "Allemand",
-      "chapitre": "",
-      "titre": "Cours d'allemand 4e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/quatrieme/allemand",
-      "langue": "fr",
-      "titrePage": "Allemand - Les Bons Profs",
       "sourceFile": "4ème/Allemand/cours.json",
       "courseLabel": "cours.json"
     },
@@ -1501,20 +1361,6 @@
       "etablissements": [
         "Académie de Versailles"
       ]
-    },
-    {
-      "niveau": "4ème",
-      "matiere": "Anglais",
-      "chapitre": "",
-      "titre": "Cours d'anglais 4e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/quatrieme/anglais",
-      "langue": "fr",
-      "titrePage": "Anglais - Les Bons Profs",
-      "sourceFile": "4ème/Anglais/cours.json",
-      "courseLabel": "cours.json"
     },
     {
       "niveau": "4ème",
@@ -1619,20 +1465,6 @@
     },
     {
       "niveau": "4ème",
-      "matiere": "Espagnol",
-      "chapitre": "",
-      "titre": "Cours d'espagnol 4e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/quatrieme/espagnol",
-      "langue": "fr",
-      "titrePage": "Espagnol - Les Bons Profs",
-      "sourceFile": "4ème/Espagnol/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "4ème",
       "matiere": "Français",
       "chapitre": "",
       "titre": "Français en 4ème : vidéos et révisions",
@@ -1684,20 +1516,6 @@
       "url": "https://www.espacefrancais.com/",
       "langue": "fr",
       "titrePage": "EspaceFrancais.com",
-      "sourceFile": "4ème/Français/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "4ème",
-      "matiere": "Français",
-      "chapitre": "",
-      "titre": "Cours de français 4e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/quatrieme/francais",
-      "langue": "fr",
-      "titrePage": "Français - Les Bons Profs",
       "sourceFile": "4ème/Français/cours.json",
       "courseLabel": "cours.json"
     },
@@ -1824,20 +1642,6 @@
       "url": "https://www.afterclasse.fr/",
       "langue": "fr",
       "titrePage": "Soutien scolaire: Exercices et fiches de révision pour collège / lycée",
-      "sourceFile": "4ème/Histoire-Géographie/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "4ème",
-      "matiere": "Histoire-Géographie",
-      "chapitre": "",
-      "titre": "Cours d'histoire-géo 4e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/quatrieme/histoire-geographie",
-      "langue": "fr",
-      "titrePage": "Histoire-Géographie - Les Bons Profs",
       "sourceFile": "4ème/Histoire-Géographie/cours.json",
       "courseLabel": "cours.json"
     },
@@ -1986,20 +1790,6 @@
     },
     {
       "niveau": "4ème",
-      "matiere": "Mathématiques",
-      "chapitre": "",
-      "titre": "Cours de maths 4e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/quatrieme/mathematiques",
-      "langue": "fr",
-      "titrePage": "Mathématiques - Les Bons Profs",
-      "sourceFile": "4ème/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "4ème",
       "matiere": "Physique-Chimie",
       "chapitre": "",
       "titre": "Cours de physique-chimie 4ème",
@@ -2073,20 +1863,6 @@
     },
     {
       "niveau": "4ème",
-      "matiere": "Physique-Chimie",
-      "chapitre": "",
-      "titre": "Cours de physique-chimie 4e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/quatrieme/physique-chimie",
-      "langue": "fr",
-      "titrePage": "Physique-Chimie - Les Bons Profs",
-      "sourceFile": "4ème/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "4ème",
       "matiere": "SVT",
       "chapitre": "",
       "titre": "Playlist de SVT 5eme/4eme/3eme",
@@ -2132,20 +1908,6 @@
     },
     {
       "niveau": "4ème",
-      "matiere": "SVT",
-      "chapitre": "",
-      "titre": "Cours de SVT 4e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/quatrieme/svt",
-      "langue": "fr",
-      "titrePage": "SVT - Les Bons Profs",
-      "sourceFile": "4ème/SVT/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "4ème",
       "matiere": "Technologie",
       "chapitre": "",
       "titre": "Technologie en 4ème : vidéos et révisions",
@@ -2169,20 +1931,6 @@
       "url": "https://www.lumni.fr/college/cinquieme/allemand",
       "langue": "fr",
       "titrePage": "Allemand en Cinquième | Lumni",
-      "sourceFile": "5ème/Allemand/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "5ème",
-      "matiere": "Allemand",
-      "chapitre": "",
-      "titre": "Cours d'allemand 5e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/cinquieme/allemand",
-      "langue": "fr",
-      "titrePage": "Allemand - Les Bons Profs",
       "sourceFile": "5ème/Allemand/cours.json",
       "courseLabel": "cours.json"
     },
@@ -2244,20 +1992,6 @@
       "etablissements": [
         "Académie de Versailles"
       ]
-    },
-    {
-      "niveau": "5ème",
-      "matiere": "Anglais",
-      "chapitre": "",
-      "titre": "Cours d'anglais 5e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/cinquieme/anglais",
-      "langue": "fr",
-      "titrePage": "Anglais - Les Bons Profs",
-      "sourceFile": "5ème/Anglais/cours.json",
-      "courseLabel": "cours.json"
     },
     {
       "niveau": "5ème",
@@ -2362,20 +2096,6 @@
     },
     {
       "niveau": "5ème",
-      "matiere": "Espagnol",
-      "chapitre": "",
-      "titre": "Cours d'espagnol 5e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/cinquieme/espagnol",
-      "langue": "fr",
-      "titrePage": "Espagnol - Les Bons Profs",
-      "sourceFile": "5ème/Espagnol/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "5ème",
       "matiere": "Français",
       "chapitre": "",
       "titre": "Français en 5ème : vidéos et révisions",
@@ -2427,20 +2147,6 @@
       "url": "https://www.espacefrancais.com/",
       "langue": "fr",
       "titrePage": "EspaceFrancais.com",
-      "sourceFile": "5ème/Français/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "5ème",
-      "matiere": "Français",
-      "chapitre": "",
-      "titre": "Cours de français 5e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/cinquieme/francais",
-      "langue": "fr",
-      "titrePage": "Français - Les Bons Profs",
       "sourceFile": "5ème/Français/cours.json",
       "courseLabel": "cours.json"
     },
@@ -2567,20 +2273,6 @@
       "url": "https://www.afterclasse.fr/",
       "langue": "fr",
       "titrePage": "Soutien scolaire: Exercices et fiches de révision pour collège / lycée",
-      "sourceFile": "5ème/Histoire-Géographie/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "5ème",
-      "matiere": "Histoire-Géographie",
-      "chapitre": "",
-      "titre": "Cours d'histoire-géo 5e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/cinquieme/histoire-geographie",
-      "langue": "fr",
-      "titrePage": "Histoire-Géographie - Les Bons Profs",
       "sourceFile": "5ème/Histoire-Géographie/cours.json",
       "courseLabel": "cours.json"
     },
@@ -2729,20 +2421,6 @@
     },
     {
       "niveau": "5ème",
-      "matiere": "Mathématiques",
-      "chapitre": "",
-      "titre": "Cours de maths 5e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/cinquieme/mathematiques",
-      "langue": "fr",
-      "titrePage": "Mathématiques - Les Bons Profs",
-      "sourceFile": "5ème/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "5ème",
       "matiere": "Physique-Chimie",
       "chapitre": "",
       "titre": "Cours de physique-chimie 5ème",
@@ -2802,20 +2480,6 @@
     },
     {
       "niveau": "5ème",
-      "matiere": "Physique-Chimie",
-      "chapitre": "",
-      "titre": "Cours de physique-chimie 5e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/cinquieme/physique-chimie",
-      "langue": "fr",
-      "titrePage": "Physique-Chimie - Les Bons Profs",
-      "sourceFile": "5ème/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "5ème",
       "matiere": "SVT",
       "chapitre": "",
       "titre": "Playlist de SVT 5eme/4eme/3eme",
@@ -2861,20 +2525,6 @@
     },
     {
       "niveau": "5ème",
-      "matiere": "SVT",
-      "chapitre": "",
-      "titre": "Cours de SVT 5e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/cinquieme/svt",
-      "langue": "fr",
-      "titrePage": "SVT - Les Bons Profs",
-      "sourceFile": "5ème/SVT/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "5ème",
       "matiere": "Technologie",
       "chapitre": "",
       "titre": "Technologie en 5ème : vidéos et révisions",
@@ -2885,20 +2535,6 @@
       "langue": "fr",
       "titrePage": "Techno en Cinquième - Révisions & vidéos | Lumni",
       "sourceFile": "5ème/Technologie/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "6ème",
-      "matiere": "Allemand",
-      "chapitre": "",
-      "titre": "Cours d'allemand 6e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/sixieme/allemand",
-      "langue": "fr",
-      "titrePage": "Allemand - Les Bons Profs",
-      "sourceFile": "6ème/Allemand/cours.json",
       "courseLabel": "cours.json"
     },
     {
@@ -2959,20 +2595,6 @@
       "etablissements": [
         "Académie de Versailles"
       ]
-    },
-    {
-      "niveau": "6ème",
-      "matiere": "Anglais",
-      "chapitre": "",
-      "titre": "Cours d'anglais 6e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/sixieme/anglais",
-      "langue": "fr",
-      "titrePage": "Anglais - Les Bons Profs",
-      "sourceFile": "6ème/Anglais/cours.json",
-      "courseLabel": "cours.json"
     },
     {
       "niveau": "6ème",
@@ -3083,20 +2705,6 @@
       "url": "https://www.espacefrancais.com/",
       "langue": "fr",
       "titrePage": "EspaceFrancais.com",
-      "sourceFile": "6ème/Français/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "6ème",
-      "matiere": "Français",
-      "chapitre": "",
-      "titre": "Cours de français 6e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/sixieme/francais",
-      "langue": "fr",
-      "titrePage": "Français - Les Bons Profs",
       "sourceFile": "6ème/Français/cours.json",
       "courseLabel": "cours.json"
     },
@@ -3228,20 +2836,6 @@
     },
     {
       "niveau": "6ème",
-      "matiere": "Histoire-Géographie",
-      "chapitre": "",
-      "titre": "Cours d'histoire-géo 6e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/sixieme/histoire-geographie",
-      "langue": "fr",
-      "titrePage": "Histoire-Géographie - Les Bons Profs",
-      "sourceFile": "6ème/Histoire-Géographie/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "6ème",
       "matiere": "Mathématiques",
       "chapitre": "",
       "titre": "Cours et exercices de maths 6ème - Yvan Monka",
@@ -3343,20 +2937,6 @@
     },
     {
       "niveau": "6ème",
-      "matiere": "Mathématiques",
-      "chapitre": "",
-      "titre": "Cours de maths 6e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/sixieme/mathematiques",
-      "langue": "fr",
-      "titrePage": "Mathématiques - Les Bons Profs",
-      "sourceFile": "6ème/Mathématiques/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "6ème",
       "matiere": "Physique-Chimie",
       "chapitre": "",
       "titre": "Physique Chimie CM1 - CM2 - 6ème",
@@ -3416,20 +2996,6 @@
     },
     {
       "niveau": "6ème",
-      "matiere": "Physique-Chimie",
-      "chapitre": "",
-      "titre": "Cours de physique-chimie 6e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/sixieme/physique-chimie",
-      "langue": "fr",
-      "titrePage": "Physique-Chimie - Les Bons Profs",
-      "sourceFile": "6ème/Physique-Chimie/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "6ème",
       "matiere": "SVT",
       "chapitre": "",
       "titre": "Cours de SVT 6eme",
@@ -3470,20 +3036,6 @@
       "url": "https://www.lumni.fr/college/sixieme/sciences-et-technologie",
       "langue": "fr",
       "titrePage": "Sciences et technologie en Sixième - Révisions & vidéos | Lumni",
-      "sourceFile": "6ème/SVT/cours.json",
-      "courseLabel": "cours.json"
-    },
-    {
-      "niveau": "6ème",
-      "matiere": "SVT",
-      "chapitre": "",
-      "titre": "Cours de SVT 6e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
-      "type": "link",
-      "nature": "cours",
-      "source": "Les Bons Profs",
-      "url": "https://www.lesbonsprofs.com/nos-cours/sixieme/svt",
-      "langue": "fr",
-      "titrePage": "SVT - Les Bons Profs",
       "sourceFile": "6ème/SVT/cours.json",
       "courseLabel": "cours.json"
     },
