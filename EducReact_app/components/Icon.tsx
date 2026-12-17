@@ -186,6 +186,14 @@ const FlagES = (p: FlagProps) => (
   </Flag>
 );
 
+const FlagDE = (p: FlagProps) => (
+  <Flag {...p}>
+    <rect width="30" height="20" fill="#000" />
+    <rect y="6.67" width="30" height="6.67" fill="#dd0000" />
+    <rect y="13.33" width="30" height="6.67" fill="#ffce00" />
+  </Flag>
+);
+
 /** Union Jack, dessiné en 60×30 et recadré au format 3:2. */
 const FlagGB = (p: FlagProps) => (
   <Flag viewBox="0 0 60 30" {...p}>
@@ -201,6 +209,7 @@ const DRAPEAUX: Record<string, (p: FlagProps) => React.ReactElement> = {
   Anglais: FlagGB,
   Français: FlagFR,
   Espagnol: FlagES,
+  Allemand: FlagDE,
 };
 
 export function NiveauIcon({ niveau, ...p }: { niveau: string } & Props) {
