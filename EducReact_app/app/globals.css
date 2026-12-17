@@ -1775,7 +1775,7 @@ button.star:disabled {
   cursor: pointer;
 }
 
-@media (max-width: 760px) {
+@media (max-width: 1220px) {
   .topbar {
     flex-wrap: nowrap;
     position: relative;
@@ -2161,4 +2161,107 @@ svg.lucide-search-x {
 .open-btn svg.lucide {
   color: inherit;
   fill: none;
+}
+
+/* ================================================================== */
+/* Favoris                                                             */
+/* ================================================================== */
+
+.resource-actions {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.resource-actions .open-btn {
+  margin-top: 0;
+}
+
+.favori-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease, transform 0.15s ease;
+}
+
+.favori-btn:hover {
+  color: #e11d48;
+  border-color: #fda4af;
+}
+
+.favori-btn:active {
+  transform: scale(0.95);
+}
+
+.favori-btn.actif {
+  color: #e11d48;
+  border-color: #fda4af;
+  background: #fff1f2;
+}
+
+.favori-btn.actif svg.lucide {
+  fill: #e11d48;
+  fill-opacity: 1;
+}
+
+.favori-btn svg.lucide {
+  vertical-align: 0;
+}
+
+/* Lien « Mes favoris » du bandeau, avec le nombre de favoris */
+.topnav .favoris-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.topnav .favoris-link svg.lucide {
+  color: #e11d48;
+}
+
+.favoris-count {
+  min-width: 20px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: #e11d48;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-align: center;
+}
+
+.favoris-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.inline-heart {
+  color: #e11d48;
+  fill: #e11d48;
+}
+
+.section-title-sm {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+/* Bandeau : liens un peu plus serrés pour tenir sur une ligne avec « Mes favoris ». */
+@media (min-width: 1221px) {
+  .topnav a {
+    padding: 8px 10px;
+  }
 }

@@ -10,6 +10,7 @@ import type { ColorPalette, Etablissement, Resource, StyleCatalog } from "../typ
 import { suggestHref } from "../lib/feedback";
 import { rechercher } from "../lib/recherche";
 import StarRating from "../components/StarRating";
+import FavoriButton from "../components/FavoriButton";
 import { CycleIcon, IntegreIcon, KindIcon, MatiereIcon, NiveauIcon, SiteIcon, ToutIcon } from "../components/Icon";
 import { ArrowLeft, Building2, ExternalLink, Globe, House, Lightbulb, Pin, Search, SearchX } from "lucide-react";
 import { KINDS, byNature, kindInfo, matchesKind, natureOf, type Kind } from "../lib/kinds";
@@ -1082,9 +1083,12 @@ export function ResourceCard({
           </details>
         ) : null}
 
-        <a className="open-btn" href={r.url} target="_blank" rel="noreferrer">
-          {info.action} <ExternalLink size="1em" aria-hidden="true" />
-        </a>
+        <div className="resource-actions">
+          <a className="open-btn" href={r.url} target="_blank" rel="noreferrer">
+            {info.action} <ExternalLink size="1em" aria-hidden="true" />
+          </a>
+          <FavoriButton url={r.url} titre={r.titre} />
+        </div>
 
         <StarRating url={r.url} />
       </div>

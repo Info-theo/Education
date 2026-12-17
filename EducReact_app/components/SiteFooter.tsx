@@ -12,6 +12,7 @@ export default function SiteFooter() {
         <Link href="/etablissements/">Établissements</Link>
         <Link href="/avance/">Recherche avancée</Link>
         <Link href="/tableau/">Tableau des ressources</Link>
+        <Link href="/favoris/">Mes favoris</Link>
         <Link href="/remerciements/">Remerciements</Link>
         <Link href="/suggerer/">Suggérer une ressource</Link>
       </nav>
