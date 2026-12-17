@@ -121,18 +121,19 @@ void main() {
     await tester.pumpAndSettle();
   });
 
-  testWidgets('langues et EPS : icônes dessinées à la place des emojis', (tester) async {
+  testWidgets('langues : drapeaux dessinés à la place des emojis', (tester) async {
     tester.view.physicalSize = const Size(1200, 3000);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
 
     await tester.pumpWidget(MaterialApp(home: SubjectsScreen(catalog: catalog, niveau: '4ème')));
     await tester.pumpAndSettle();
-    for (final m in ['Anglais', 'Espagnol', 'Allemand', 'EPS']) {
+    for (final m in ['Anglais', 'Espagnol', 'Allemand']) {
       expect(MatiereIcon.isDrawn(m), isTrue);
       expect(find.byWidgetPredicate((w) => w is MatiereIcon && w.matiere == m), findsOneWidget, reason: m);
     }
     expect(MatiereIcon.isDrawn('Mathématiques'), isFalse);
+    expect(MatiereIcon.isDrawn('EPS'), isFalse);
     expect(find.text(catalog.subjectIcon('Anglais')), findsNothing); // plus d'emoji drapeau
   });
 }

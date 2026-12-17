@@ -1,5 +1,4 @@
-// Icônes de matière dessinées (drapeaux des langues, anneaux olympiques pour
-// l'EPS), identiques à celles du site React. Les autres matières gardent leur
+// Icônes de matière dessinées (drapeaux des langues), identiques à celles du site React. Les autres matières gardent leur
 // emoji de generic_data.json.
 import 'dart:math' as math;
 
@@ -16,7 +15,7 @@ class MatiereIcon extends StatelessWidget {
   final double size;
 
   /// Vrai si la matière a une icône dessinée.
-  static bool isDrawn(String matiere) => _flags.containsKey(matiere) || matiere == 'EPS';
+  static bool isDrawn(String matiere) => _flags.containsKey(matiere);
 
   @override
   Widget build(BuildContext context) {
@@ -34,13 +33,6 @@ class MatiereIcon extends StatelessWidget {
           clipBehavior: Clip.antiAlias,
           child: CustomPaint(painter: flag),
         ),
-      );
-    }
-    if (matiere == 'EPS') {
-      return SizedBox(
-        width: size * 1.5,
-        height: size * 0.75,
-        child: const CustomPaint(painter: _RingsPainter()),
       );
     }
     return Text(emoji, style: TextStyle(fontSize: size));
@@ -104,40 +96,4 @@ class _UnionJackPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(_UnionJackPainter old) => false;
-}
-
-/// Anneaux olympiques entrelacés, dessinés en 66×32.
-class _RingsPainter extends CustomPainter {
-  const _RingsPainter();
-
-  static const _haut = [(11.0, 11.0, Color(0xFF0081C8)), (33.0, 11.0, Colors.black), (55.0, 11.0, Color(0xFFEE334E))];
-  static const _bas = [(22.0, 21.0, Color(0xFFFCB131)), (44.0, 21.0, Color(0xFF00A651))];
-
-  /// Croisements du haut où l'anneau du bas repasse devant : (x, y, indice de l'anneau du bas).
-  static const _entrelacs = [(19.9, 12.25, 0), (24.1, 12.25, 0), (41.9, 12.25, 1), (46.1, 12.25, 1)];
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    final s = math.min(size.width / 66, size.height / 32);
-    canvas.translate((size.width - 66 * s) / 2, (size.height - 32 * s) / 2);
-    canvas.scale(s);
-    void ring((double, double, Color) r) => canvas.drawCircle(
-        Offset(r.$1, r.$2),
-        9,
-        Paint()
-          ..style = PaintingStyle.stroke
-          ..strokeWidth = 2.6
-          ..color = r.$3);
-    _bas.forEach(ring);
-    _haut.forEach(ring);
-    for (final (x, y, i) in _entrelacs) {
-      canvas.save();
-      canvas.clipRect(Rect.fromCenter(center: Offset(x, y), width: 5, height: 5));
-      ring(_bas[i]);
-      canvas.restore();
-    }
-  }
-
-  @override
-  bool shouldRepaint(_RingsPainter old) => false;
 }

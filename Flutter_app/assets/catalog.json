@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T13:53:17.168Z",
+  "generatedAt": "2026-12-17T14:27:05.147Z",
   "ordreNiveaux": [
     "CP",
     "CE1",
@@ -499,14 +499,14 @@
         "EMC": "⚖️",
         "Allemand": "🇩🇪",
         "Arts": "🎨",
-        "EPS": "🏅",
+        "EPS": "⚽",
         "Enseignement scientifique": "🔭",
         "Enseignements technologiques": "🏭",
         "HLP": "📜",
         "LLCER": "🌐",
         "Langues anciennes": "🏛️",
         "NSI (option)": "💻",
-        "Philosophie": "🤔",
+        "Philosophie": "💭",
         "SES": "📊",
         "SNT": "🖥️",
         "Sciences": "🔬",
@@ -515,7 +515,7 @@
         "Informatique": "⌨️",
         "Économie-Gestion": "💼",
         "Lettres et sciences humaines": "📚",
-        "ESH": "🏦"
+        "ESH": "🌍"
       }
     }
   },
