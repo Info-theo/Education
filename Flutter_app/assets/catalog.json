@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T13:50:00.879Z",
+  "generatedAt": "2026-12-17T13:52:35.975Z",
   "ordreNiveaux": [
     "CP",
     "CE1",
@@ -1140,6 +1140,20 @@
       "url": "https://jaicompris.com/lycee/math/brevet-maths-corrige.php",
       "langue": "fr",
       "titrePage": "brevet maths Sujets et Corrigés - collège",
+      "sourceFile": "3ème/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "3ème",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Cours de maths de 3e en vidéo : leçons et exercices corrigés (Wonderwomath)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Wonderwomath",
+      "url": "https://www.wonderwomath.fr/course-category/troisieme/",
+      "langue": "fr",
+      "titrePage": "Troisième - Wonderwomath",
       "sourceFile": "3ème/Mathématiques/cours.json",
       "courseLabel": "cours.json"
     },
@@ -6855,6 +6869,7 @@
       "source": "T'as qui en Histoire ? (Stéphane Genêt)",
       "url": "https://podcast.ausha.co/t-as-qui-en-histoire",
       "langue": "fr",
+      "titrePage": "T'as qui en Histoire ? | Ausha",
       "sourceFile": "Première/Histoire-Géographie/cours.json",
       "courseLabel": "cours.json"
     },
@@ -8264,6 +8279,7 @@
       "source": "T'as qui en Histoire ? (Stéphane Genêt)",
       "url": "https://podcast.ausha.co/t-as-qui-en-histoire",
       "langue": "fr",
+      "titrePage": "T'as qui en Histoire ? | Ausha",
       "sourceFile": "Seconde/Histoire-Géographie/cours.json",
       "courseLabel": "cours.json"
     },
@@ -8389,6 +8405,20 @@
       "url": "https://jaicompris.com/lycee/math/seconde-math.php",
       "langue": "fr",
       "titrePage": "Cours et exercices de Mathématiques en classe de Seconde en vidéo",
+      "sourceFile": "Seconde/Mathématiques/cours.json",
+      "courseLabel": "cours.json"
+    },
+    {
+      "niveau": "Seconde",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Calcul en Seconde en vidéo : factorisation, identités remarquables, puissances (Wonderwomath)",
+      "type": "link",
+      "nature": "ressource",
+      "source": "Wonderwomath",
+      "url": "https://www.wonderwomath.fr/course-category/seconde/",
+      "langue": "fr",
+      "titrePage": "Seconde - Wonderwomath",
       "sourceFile": "Seconde/Mathématiques/cours.json",
       "courseLabel": "cours.json"
     },
@@ -9092,6 +9122,7 @@
       "source": "T'as qui en Histoire ? (Stéphane Genêt)",
       "url": "https://podcast.ausha.co/t-as-qui-en-histoire",
       "langue": "fr",
+      "titrePage": "T'as qui en Histoire ? | Ausha",
       "sourceFile": "Terminale/Histoire-Géographie/cours.json",
       "courseLabel": "cours.json"
     },

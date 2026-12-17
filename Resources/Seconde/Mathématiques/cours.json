@@ -61,5 +61,13 @@
     "source": "jaicompris.com",
     "url": "https://jaicompris.com/lycee/math/seconde-math.php",
     "titrePage": "Cours et exercices de Mathématiques en classe de Seconde en vidéo"
+  },
+  {
+    "titre": "Calcul en Seconde en vidéo : factorisation, identités remarquables, puissances (Wonderwomath)",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Wonderwomath",
+    "url": "https://www.wonderwomath.fr/course-category/seconde/",
+    "titrePage": "Seconde - Wonderwomath"
   }
 ]

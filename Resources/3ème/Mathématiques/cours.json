@@ -86,5 +86,13 @@
     "source": "jaicompris.com",
     "url": "https://jaicompris.com/lycee/math/brevet-maths-corrige.php",
     "titrePage": "brevet maths Sujets et Corrigés - collège"
+  },
+  {
+    "titre": "Cours de maths de 3e en vidéo : leçons et exercices corrigés (Wonderwomath)",
+    "type": "link",
+    "nature": "cours",
+    "source": "Wonderwomath",
+    "url": "https://www.wonderwomath.fr/course-category/troisieme/",
+    "titrePage": "Troisième - Wonderwomath"
   }
 ]
