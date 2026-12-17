@@ -60,6 +60,7 @@ import {
   type LucideIcon,
   type LucideProps,
 } from "lucide-react";
+import type React from "react";
 import type { Kind } from "../lib/kinds";
 
 const NIVEAUX: Record<string, LucideIcon> = {
@@ -147,12 +148,69 @@ const KINDS: Record<Kind, LucideIcon> = {
 type Props = Omit<LucideProps, "ref">;
 const base = (p: Props): Props => ({ size: "1em", strokeWidth: 2, "aria-hidden": true, ...p });
 
+// ---------- Drapeaux des langues (SVG, car les emojis drapeaux ne s'affichent pas sous Windows) ----------
+
+type FlagProps = Props & { title?: string };
+
+/** Cadre commun : rectangle 3:2 aux coins arrondis, à la hauteur d'une icône. */
+function Flag({ children, viewBox = "0 0 30 20", size = "1em", className, style, title, ...p }: FlagProps & { children: React.ReactNode; viewBox?: string }) {
+  const scale = (k: number) => (typeof size === "number" ? size * k : `calc(${size} * ${k})`);
+  return (
+    <svg
+      viewBox={viewBox}
+      preserveAspectRatio="xMidYMid slice"
+      className={["lucide", "flag-icon", className].filter(Boolean).join(" ")}
+      style={{ width: scale(1.2), height: scale(0.8), borderRadius: 2, ...style }}
+      role={title ? "img" : undefined}
+      aria-hidden={title ? undefined : true}
+      {...(p as React.SVGProps<SVGSVGElement>)}
+    >
+      {title && <title>{title}</title>}
+      {children}
+    </svg>
+  );
+}
+
+const FlagFR = (p: FlagProps) => (
+  <Flag {...p}>
+    <rect width="10" height="20" fill="#002654" />
+    <rect x="10" width="10" height="20" fill="#fff" />
+    <rect x="20" width="10" height="20" fill="#ce1126" />
+  </Flag>
+);
+
+const FlagES = (p: FlagProps) => (
+  <Flag {...p}>
+    <rect width="30" height="20" fill="#aa151b" />
+    <rect y="5" width="30" height="10" fill="#f1bf00" />
+  </Flag>
+);
+
+/** Union Jack, dessiné en 60×30 et recadré au format 3:2. */
+const FlagGB = (p: FlagProps) => (
+  <Flag viewBox="0 0 60 30" {...p}>
+    <rect width="60" height="30" fill="#012169" />
+    <path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" strokeWidth="6" />
+    <path d="M0,0 L60,30 M60,0 L0,30" stroke="#c8102e" strokeWidth="2" />
+    <path d="M30,0 V30 M0,15 H60" stroke="#fff" strokeWidth="10" />
+    <path d="M30,0 V30 M0,15 H60" stroke="#c8102e" strokeWidth="6" />
+  </Flag>
+);
+
+const DRAPEAUX: Record<string, (p: FlagProps) => React.ReactElement> = {
+  Anglais: FlagGB,
+  Français: FlagFR,
+  Espagnol: FlagES,
+};
+
 export function NiveauIcon({ niveau, ...p }: { niveau: string } & Props) {
   const I = NIVEAUX[niveau] ?? GraduationCap;
   return <I {...base(p)} />;
 }
 
 export function MatiereIcon({ matiere, ...p }: { matiere: string } & Props) {
+  const D = DRAPEAUX[matiere];
+  if (D) return <D {...p} />;
   const I = MATIERES[matiere] ?? BookOpen;
   return <I {...base(p)} />;
 }

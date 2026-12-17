@@ -1941,6 +1941,12 @@ svg.lucide {
   vertical-align: -0.14em;
 }
 
+/* Drapeaux des langues : liseré discret pour que le blanc se détache du fond. */
+svg.flag-icon {
+  vertical-align: -0.08em;
+  box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.15);
+}
+
 .tile-icon {
   color: var(--tile-strong, var(--accent));
 }
