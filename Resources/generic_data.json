@@ -205,14 +205,14 @@
         "EMC": "⚖️",
         "Allemand": "🇩🇪",
         "Arts": "🎨",
-        "EPS": "⚽",
+        "EPS": "🏆",
         "Enseignement scientifique": "🔭",
         "Enseignements technologiques": "🏭",
         "HLP": "📜",
         "LLCER": "🌐",
         "Langues anciennes": "🏛️",
         "NSI (option)": "💻",
-        "Philosophie": "💭",
+        "Philosophie": "❓",
         "SES": "📊",
         "SNT": "🖥️",
         "Sciences": "🔬",
@@ -221,7 +221,7 @@
         "Informatique": "⌨️",
         "Économie-Gestion": "💼",
         "Lettres et sciences humaines": "📚",
-        "ESH": "🌍"
+        "ESH": "🧑"
       }
     }
   }
