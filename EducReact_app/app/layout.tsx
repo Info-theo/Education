@@ -5,6 +5,8 @@ export const metadata = {
   description: "Des cours et des vidéos pour réviser, du CP à la fac, classés par niveau et par matière.",
 };
 
+export const viewport = { themeColor: "#7e1d6b" };
+
 export default function RootLayout({
   children,
 }: {

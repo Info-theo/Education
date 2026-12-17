@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { suggestHref } from "../lib/feedback";
+import Logo from "./Logo";
 
 const LIENS = [
   { href: "/etablissements/", label: "Établissements" },
@@ -39,7 +40,7 @@ export default function SiteHeader({
     <header className="topbar">
       <Link href="/" className="brand" onClick={onBrandClick} aria-label="Ressources pédagogiques : accueil">
         <span className="brand-mark" aria-hidden="true">
-          R
+          <Logo />
         </span>
         <span className="brand-name">Ressources pédagogiques</span>
       </Link>

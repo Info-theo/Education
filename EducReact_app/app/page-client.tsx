@@ -996,7 +996,7 @@ export default function PageClient({
 /* Carte de ressource                                                  */
 /* ------------------------------------------------------------------ */
 
-function ResourceCard({
+export function ResourceCard({
   resource: r,
   palette: p,
   delay,
