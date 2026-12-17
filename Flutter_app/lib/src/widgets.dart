@@ -160,10 +160,13 @@ class _StepPill extends StatelessWidget {
 
 /// Fil d'Ariane cliquable.
 class Breadcrumb extends StatelessWidget {
-  const Breadcrumb({super.key, required this.items});
+  const Breadcrumb({super.key, required this.items, this.icons = const {}});
 
   /// (libellé, action) — action nulle pour l'élément courant.
   final List<(String, VoidCallback?)> items;
+
+  /// Icônes dessinées à placer devant certains éléments (par indice).
+  final Map<int, Widget> icons;
 
   @override
   Widget build(BuildContext context) {
@@ -184,7 +187,9 @@ class Breadcrumb extends StatelessWidget {
                 minimumSize: const Size(0, 36),
                 textStyle: const TextStyle(fontWeight: FontWeight.w700),
               ),
-              child: Text(items[i].$1),
+              child: icons[i] == null
+                  ? Text(items[i].$1)
+                  : Row(mainAxisSize: MainAxisSize.min, children: [icons[i]!, const SizedBox(width: 6), Text(items[i].$1)]),
             ),
           ],
         ],
@@ -262,9 +267,13 @@ class ChoiceTile extends StatelessWidget {
     this.count,
     this.selected = false,
     this.compact = false,
+    this.iconBuilder,
   });
 
   final String icon;
+
+  /// Icône dessinée à la place de l'emoji [icon], construite à la taille demandée.
+  final Widget Function(double size)? iconBuilder;
   final String title;
   final String? hint;
   final String? count;
@@ -273,13 +282,18 @@ class ChoiceTile extends StatelessWidget {
   final bool compact;
   final VoidCallback onTap;
 
+  /// L'icône, dans une boîte de la hauteur de l'emoji pour que les tuiles restent alignées.
+  Widget _icon(double size) => iconBuilder == null
+      ? Text(icon, style: TextStyle(fontSize: size))
+      : SizedBox(height: size * 1.2, child: Align(alignment: Alignment.centerLeft, child: iconBuilder!(size)));
+
   @override
   Widget build(BuildContext context) {
     final strong = palette == Palette.neutral ? Theme.of(context).colorScheme.primary : palette.selected;
 
     final content = compact
         ? Row(children: [
-            Text(icon, style: const TextStyle(fontSize: 24)),
+            _icon(24),
             const SizedBox(width: 10),
             Flexible(
               child: Text(title,
@@ -289,7 +303,7 @@ class ChoiceTile extends StatelessWidget {
         : Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(icon, style: const TextStyle(fontSize: 32)),
+              _icon(32),
               const SizedBox(height: 8),
               Text(title, style: TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: palette.text)),
               if (hint != null) ...[

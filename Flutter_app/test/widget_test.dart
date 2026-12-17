@@ -5,6 +5,7 @@ import 'package:educ_app/src/catalog.dart';
 import 'package:educ_app/src/feedback.dart';
 import 'package:educ_app/src/models.dart';
 import 'package:educ_app/src/screens.dart';
+import 'package:educ_app/src/subject_icons.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -118,5 +119,20 @@ void main() {
     // Remet le filtre à zéro pour les autres tests.
     await tester.tap(find.textContaining('Tout ('));
     await tester.pumpAndSettle();
+  });
+
+  testWidgets('langues et EPS : icônes dessinées à la place des emojis', (tester) async {
+    tester.view.physicalSize = const Size(1200, 3000);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+
+    await tester.pumpWidget(MaterialApp(home: SubjectsScreen(catalog: catalog, niveau: '4ème')));
+    await tester.pumpAndSettle();
+    for (final m in ['Anglais', 'Espagnol', 'Allemand', 'EPS']) {
+      expect(MatiereIcon.isDrawn(m), isTrue);
+      expect(find.byWidgetPredicate((w) => w is MatiereIcon && w.matiere == m), findsOneWidget, reason: m);
+    }
+    expect(MatiereIcon.isDrawn('Mathématiques'), isFalse);
+    expect(find.text(catalog.subjectIcon('Anglais')), findsNothing); // plus d'emoji drapeau
   });
 }

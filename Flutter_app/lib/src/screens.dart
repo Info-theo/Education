@@ -4,6 +4,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'catalog.dart';
 import 'feedback.dart';
 import 'models.dart';
+import 'subject_icons.dart';
 import 'widgets.dart';
 
 const _lastLevelKey = 'education:dernier-niveau';
@@ -254,6 +255,9 @@ class _SubjectsScreenState extends State<SubjectsScreen> {
                     opacity: _category != null && countFor(s.key, _category) == 0 ? 0.5 : 1,
                     child: ChoiceTile(
                       icon: catalog.subjectIcon(s.key),
+                      iconBuilder: MatiereIcon.isDrawn(s.key)
+                          ? (size) => MatiereIcon(matiere: s.key, emoji: catalog.subjectIcon(s.key), size: size)
+                          : null,
                       title: s.key,
                       hint: _category == null
                           ? (countFor(s.key, Category.cours) > 0
@@ -349,8 +353,16 @@ class _ResourcesScreenState extends State<ResourcesScreen> {
             Breadcrumb(items: [
               ('🏠 Accueil', () => Navigator.of(context).popUntil((r) => r.isFirst)),
               ('${catalog.levelIcon(niveau)} $niveau', () => Navigator.of(context).pop()),
-              ('${_all ? '✨' : catalog.subjectIcon(widget.matiere)} $label', null),
-            ]),
+              (
+                _all || !MatiereIcon.isDrawn(widget.matiere)
+                    ? '${_all ? '✨' : catalog.subjectIcon(widget.matiere)} $label'
+                    : label,
+                null
+              ),
+            ], icons: {
+              if (!_all && MatiereIcon.isDrawn(widget.matiere))
+                2: MatiereIcon(matiere: widget.matiere, emoji: catalog.subjectIcon(widget.matiere), size: 15),
+            }),
             SectionTitle(
               eyebrow: 'Étape 3',
               title: _category == null
@@ -443,8 +455,13 @@ class _ResourcesScreenState extends State<ResourcesScreen> {
               Padding(
                 padding: const EdgeInsets.only(top: 8, bottom: 12),
                 child: Row(children: [
-                  Text('${_all ? catalog.subjectIcon(g.key) : '📌'} ${g.key}',
-                      style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: ink)),
+                  if (_all && MatiereIcon.isDrawn(g.key)) ...[
+                    MatiereIcon(matiere: g.key, emoji: catalog.subjectIcon(g.key), size: 17),
+                    const SizedBox(width: 6),
+                    Text(g.key, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: ink)),
+                  ] else
+                    Text('${_all ? catalog.subjectIcon(g.key) : '📌'} ${g.key}',
+                        style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: ink)),
                   const SizedBox(width: 10),
                   Container(
                     padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 2),
