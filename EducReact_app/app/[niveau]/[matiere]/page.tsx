@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { routesCatalogue, trouverMatiere } from "../../../lib/routes";
-import { SLUG_TOUTES, slugify } from "../../../lib/slug";
+import { pageMeta } from "../../../lib/site";
+import { SLUG_TOUTES, matiereHref, slugify } from "../../../lib/slug";
 import PageClient from "../../page-client";
 
 // Une page par classe et matière (/6eme/mathematiques/), plus « toutes les matières » de chaque classe.
@@ -22,10 +23,11 @@ export async function generateMetadata({ params }: Params) {
   const { niveau, matiere, toutes } = await trouverMatiere(p.niveau, p.matiere);
   if (!niveau || (!matiere && !toutes)) return {};
   const quoi = toutes ? "Toutes les matières" : matiere;
-  return {
-    title: `${quoi} en ${niveau} · Ressources pédagogiques`,
+  return pageMeta({
+    title: `${quoi} en ${niveau}`,
     description: `Cours, exercices et vidéos gratuits${toutes ? "" : ` de ${matiere}`} pour réviser en ${niveau}.`,
-  };
+    path: matiereHref(niveau, toutes ? null : matiere),
+  });
 }
 
 export default async function MatierePage({ params }: Params) {

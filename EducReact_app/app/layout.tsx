@@ -1,8 +1,9 @@
+import { METADATA_BASE, pageMeta } from "../lib/site";
 import "./globals.css";
 
 export const metadata = {
-  title: "Ressources pédagogiques",
-  description: "Des cours et des vidéos pour réviser, du CP à la fac, classés par niveau et par matière.",
+  metadataBase: METADATA_BASE,
+  ...pageMeta({ path: "/" }),
 };
 
 export const viewport = { themeColor: "#7e1d6b" };

@@ -1,9 +1,12 @@
+import { pageMeta } from "../../lib/site";
 import { loadCatalog } from "../../lib/data";
 import SuggestPageClient from "./page-client";
 
-export const metadata = {
-  title: "Suggérer une ressource · Ressources pédagogiques",
-};
+export const metadata = pageMeta({
+  title: "Suggérer une ressource",
+  description: "Tu connais un bon cours gratuit en ligne ? Propose-le pour qu'il soit ajouté au catalogue.",
+  path: "/suggerer/",
+});
 
 // Régénérée au plus toutes les heures sur Vercel (ISR) ; ignoré pour l'export statique.
 export const revalidate = 3600;

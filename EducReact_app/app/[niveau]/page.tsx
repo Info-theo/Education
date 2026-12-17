@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { routesCatalogue, trouverNiveau } from "../../lib/routes";
-import { slugify } from "../../lib/slug";
+import { pageMeta } from "../../lib/site";
+import { niveauHref, slugify } from "../../lib/slug";
 import PageClient from "../page-client";
 
 // Une page par classe (/6eme/, /terminale/…), générée au build ; régénérée toutes les heures sur Vercel.
@@ -17,10 +18,11 @@ type Params = { params: Promise<{ niveau: string }> };
 export async function generateMetadata({ params }: Params) {
   const { niveau } = await trouverNiveau((await params).niveau);
   return niveau
-    ? {
-        title: `Cours de ${niveau} · Ressources pédagogiques`,
+    ? pageMeta({
+        title: `Cours de ${niveau}`,
         description: `Cours, exercices et vidéos gratuits pour réviser en ${niveau}, classés par matière.`,
-      }
+        path: niveauHref(niveau),
+      })
     : {};
 }
 

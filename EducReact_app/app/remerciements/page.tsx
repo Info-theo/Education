@@ -1,3 +1,4 @@
+import { pageMeta } from "../../lib/site";
 // Page « Remerciements » : la liste sobre des sites et auteurs dont les ressources
 // sont référencées, chacun avec ses matières et ses niveaux. Générée à partir du
 // catalogue : un nouveau site ajouté dans Resources/ y apparaît automatiquement.
@@ -6,9 +7,11 @@ import SiteHeader from "../../components/SiteHeader";
 import { loadCatalog } from "../../lib/data";
 import type { Resource } from "../../types/resources";
 
-export const metadata = {
-  title: "Remerciements · Ressources pédagogiques",
-};
+export const metadata = pageMeta({
+  title: "Remerciements",
+  description: "Les professeurs, écoles, universités et sites éducatifs qui publient gratuitement les cours recensés ici.",
+  path: "/remerciements/",
+});
 
 interface Site {
   nom: string;
