@@ -420,17 +420,19 @@ export default function PageClient({
               <label htmlFor="recherche" className="sr-only">
                 Rechercher un cours
               </label>
-              <span className="intro-search-icon" aria-hidden="true">
-                <Search size={20} />
-              </span>
-              <input
-                id="recherche"
-                type="search"
-                autoComplete="off"
-                placeholder="Rechercher : conjugaison, exercices de maths, Lumni, MIT…"
-                value={q}
-                onChange={(e) => changerRecherche(e.target.value)}
-              />
+              <div className="intro-search-field">
+                <span className="intro-search-icon" aria-hidden="true">
+                  <Search size={20} />
+                </span>
+                <input
+                  id="recherche"
+                  type="search"
+                  autoComplete="off"
+                  placeholder="Rechercher : conjugaison, exercices de maths, Lumni, MIT…"
+                  value={q}
+                  onChange={(e) => changerRecherche(e.target.value)}
+                />
+              </div>
               <p className="intro-search-hint">Cherche une matière, un thème, un site, un établissement ou un type de ressource (cours, exercices, vidéos).</p>
             </form>
             <div className="intro-actions">

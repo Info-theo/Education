@@ -23,6 +23,7 @@ import {
   Cpu,
   Divide,
   Dna,
+  Earth,
   Factory,
   Feather,
   FlaskConical,
@@ -44,7 +45,6 @@ import {
   Palette,
   PencilLine,
   PencilRuler,
-  PersonStanding,
   Rocket,
   Ruler,
   Scale,
@@ -125,7 +125,7 @@ const MATIERES: Record<string, LucideIcon> = {
   Informatique: Laptop,
   "Économie-Gestion": Briefcase,
   "Lettres et sciences humaines": Library,
-  ESH: PersonStanding,
+  ESH: Earth,
 };
 
 export const CYCLE_ICONS: Record<string, LucideIcon> = {
@@ -145,8 +145,100 @@ const KINDS: Record<Kind, LucideIcon> = {
   video: Clapperboard,
 };
 
+// ---------- Couleurs : une teinte par icône, trait plein et léger remplissage ----------
+
+const COULEURS_NIVEAUX: Record<string, string> = {
+  CP: "#f59e0b",
+  CE1: "#22c55e",
+  CE2: "#0ea5e9",
+  CM1: "#f97316",
+  CM2: "#e11d48",
+  "6ème": "#16a34a",
+  "5ème": "#0891b2",
+  "4ème": "#7c3aed",
+  "3ème": "#d97706",
+  Seconde: "#db2777",
+  Première: "#eab308",
+  Terminale: "#2563eb",
+  L1: "#f59e0b",
+  L2: "#0d9488",
+  L3: "#4f46e5",
+  M1: "#059669",
+  M2: "#e11d48",
+  MPSI: "#2563eb",
+  MP2I: "#0f766e",
+  PCSI: "#7c3aed",
+  PTSI: "#ea580c",
+  "BCPST 1": "#16a34a",
+  MP: "#1d4ed8",
+  MPI: "#0891b2",
+  PC: "#9333ea",
+  PSI: "#475569",
+  PT: "#c2410c",
+  "BCPST 2": "#15803d",
+  "ECG 1": "#0284c7",
+  "ECG 2": "#be123c",
+  Hypokhâgne: "#a16207",
+  Khâgne: "#9f1239",
+};
+
+const COULEURS_MATIERES: Record<string, string> = {
+  Mathématiques: "#2563eb",
+  Français: "#dc2626",
+  "Histoire-Géographie": "#b45309",
+  "Physique-Chimie": "#7c3aed",
+  SVT: "#16a34a",
+  Anglais: "#1d4ed8",
+  Espagnol: "#ea580c",
+  Allemand: "#ca8a04",
+  EMC: "#0891b2",
+  Arts: "#db2777",
+  EPS: "#f59e0b",
+  "Enseignement scientifique": "#4f46e5",
+  "Enseignements technologiques": "#64748b",
+  HLP: "#a16207",
+  LLCER: "#0d9488",
+  "Langues anciennes": "#92400e",
+  "NSI (option)": "#0f766e",
+  Philosophie: "#9333ea",
+  SES: "#0284c7",
+  SNT: "#0369a1",
+  Sciences: "#059669",
+  "Sciences de l'ingénieur": "#475569",
+  Technologie: "#ea580c",
+  Informatique: "#1d4ed8",
+  "Économie-Gestion": "#be123c",
+  "Lettres et sciences humaines": "#c2410c",
+  ESH: "#15803d",
+};
+
+const COULEURS_CYCLES: Record<string, string> = {
+  primaire: "#f59e0b",
+  college: "#16a34a",
+  lycee: "#2563eb",
+  "prepa-sci": "#7c3aed",
+  "prepa-eco-lettres": "#be185d",
+  superieur: "#0891b2",
+  autres: "#64748b",
+};
+
+const COULEURS_KINDS: Record<Kind, string> = {
+  cours: "#2563eb",
+  exercices: "#ea580c",
+  ressource: "#7c3aed",
+  video: "#dc2626",
+};
+
 type Props = Omit<LucideProps, "ref">;
 const base = (p: Props): Props => ({ size: "1em", strokeWidth: 2, "aria-hidden": true, ...p });
+
+/** Icône colorée : trait de la couleur, intérieur teinté (sauf si on passe une autre couleur). */
+const colore = (p: Props, couleur: string): Props =>
+  base({
+    ...p,
+    className: ["icon-color", p.className].filter(Boolean).join(" "),
+    style: { color: couleur, fill: couleur, fillOpacity: 0.16, ...p.style },
+  });
 
 // ---------- Drapeaux des langues (SVG, car les emojis drapeaux ne s'affichent pas sous Windows) ----------
 
@@ -214,30 +306,30 @@ const DRAPEAUX: Record<string, (p: FlagProps) => React.ReactElement> = {
 
 export function NiveauIcon({ niveau, ...p }: { niveau: string } & Props) {
   const I = NIVEAUX[niveau] ?? GraduationCap;
-  return <I {...base(p)} />;
+  return <I {...colore(p, COULEURS_NIVEAUX[niveau] ?? "#2563eb")} />;
 }
 
 export function MatiereIcon({ matiere, ...p }: { matiere: string } & Props) {
   const D = DRAPEAUX[matiere];
   if (D) return <D {...p} />;
   const I = MATIERES[matiere] ?? BookOpen;
-  return <I {...base(p)} />;
+  return <I {...colore(p, COULEURS_MATIERES[matiere] ?? "#2563eb")} />;
 }
 
 export function KindIcon({ kind, ...p }: { kind: Kind } & Props) {
   const I = KINDS[kind];
-  return <I {...base(p)} />;
+  return <I {...colore(p, COULEURS_KINDS[kind])} />;
 }
 
 export function CycleIcon({ cycle, ...p }: { cycle: string } & Props) {
   const I = CYCLE_ICONS[cycle] ?? Package;
-  return <I {...base(p)} />;
+  return <I {...colore(p, COULEURS_CYCLES[cycle] ?? "#64748b")} />;
 }
 
 /** Toutes les matières. */
-export const ToutIcon = (p: Props) => <Sparkles {...base(p)} />;
+export const ToutIcon = (p: Props) => <Sparkles {...colore(p, "#eab308")} />;
 /** Type d'affichage : page web ou contenu intégré. */
-export const SiteIcon = (p: Props) => <Globe {...base(p)} />;
-export const IntegreIcon = (p: Props) => <AppWindow {...base(p)} />;
+export const SiteIcon = (p: Props) => <Globe {...colore(p, "#0284c7")} />;
+export const IntegreIcon = (p: Props) => <AppWindow {...colore(p, "#7c3aed")} />;
 
-export { base as iconProps };
+export { base as iconProps, colore as iconeColoree };
