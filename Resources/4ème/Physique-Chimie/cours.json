@@ -38,5 +38,13 @@
     "source": "Ptable",
     "url": "https://ptable.com/?lang=fr",
     "titrePage": "Tableau Périodique - Ptable"
+  },
+  {
+    "titre": "Cours de physique-chimie 4e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
+    "type": "link",
+    "nature": "cours",
+    "source": "Les Bons Profs",
+    "url": "https://www.lesbonsprofs.com/nos-cours/quatrieme/physique-chimie",
+    "titrePage": "Physique-Chimie - Les Bons Profs"
   }
 ]

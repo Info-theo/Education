@@ -30,5 +30,13 @@
     "source": "Audio-Lingua (Académie de Versailles)",
     "url": "https://audio-lingua.ac-versailles.fr/spip.php?rubrique2",
     "titrePage": "Audio Lingua - - mp3 en anglais, allemand, arabe, catalan, chinois, corse, créole, espagnol, hébreu, italien, russe, occitan, portugais et français"
+  },
+  {
+    "titre": "Cours d'anglais 4e : vidéos, fiches et quiz (Les Bons Profs, sur abonnement, quelques vidéos gratuites)",
+    "type": "link",
+    "nature": "cours",
+    "source": "Les Bons Profs",
+    "url": "https://www.lesbonsprofs.com/nos-cours/quatrieme/anglais",
+    "titrePage": "Anglais - Les Bons Profs"
   }
 ]
