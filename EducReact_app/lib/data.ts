@@ -4,12 +4,12 @@ import { loadCatalog as loadSharedCatalog, printIssues } from "../../tools/catal
 import type { ColorPalette, Etablissement, Resource, ResourceNature, StyleCatalog } from "../types/resources";
 
 /**
- * Dossier des ressources (JSON des cours), partagé avec l'app Flutter.
- * Par défaut : ../Resources par rapport à EducReact_app. Surchargeable via RESOURCES_DIR.
+ * Export de la base (catalogue.json à la racine du dépôt), utilisé quand Supabase n'est pas
+ * configuré : version GitHub Pages, développement hors ligne. Surchargeable via CATALOGUE_FILE.
  */
-export const resourcesDir = process.env.RESOURCES_DIR
-  ? path.resolve(process.env.RESOURCES_DIR)
-  : path.join(process.cwd(), "..", "Resources");
+const catalogueFile = process.env.CATALOGUE_FILE
+  ? path.resolve(process.env.CATALOGUE_FILE)
+  : path.join(process.cwd(), "..", "catalogue.json");
 
 export interface CatalogData {
   resources: Resource[];
@@ -21,11 +21,11 @@ export interface CatalogData {
 const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL;
 const SUPABASE_KEY = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY ?? process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
 
-/** Supabase si l'URL et la clé publique sont définies (sauf DATA_SOURCE=json), sinon les JSON de Resources/. */
+/** Supabase si l'URL et la clé publique sont définies (sauf DATA_SOURCE=json), sinon catalogue.json. */
 export const dataSource: "supabase" | "json" =
   SUPABASE_URL && SUPABASE_KEY && process.env.DATA_SOURCE !== "json" ? "supabase" : "json";
 
-/** Ordre d'affichage des types d'établissement (comme dans etablissements.json). */
+/** Ordre d'affichage des types d'établissement (comme dans catalogue.json). */
 const ORDRE_TYPES = ["Grandes écoles", "Universités", "Universités numériques", "Lycées et collèges", "Académies", "Autres"];
 
 /**
@@ -45,10 +45,10 @@ export const loadCatalog = cache(
   (): Promise<CatalogData> => (dataSource === "supabase" ? loadFromSupabase() : Promise.resolve(loadFromJson()))
 );
 
-/* ---------- JSON (Resources/) ---------- */
+/* ---------- JSON (catalogue.json) ---------- */
 
 function loadFromJson(): CatalogData {
-  const { catalog, issues } = loadSharedCatalog(resourcesDir);
+  const { catalog, issues } = loadSharedCatalog(catalogueFile);
   printIssues(issues, { warnings: false });
 
   return {
@@ -130,10 +130,19 @@ async function loadFromSupabase(): Promise<CatalogData> {
     langue: r.langue || "fr",
     ...(r.parties?.length ? { sousRessources: r.parties } : {}),
     ...(r.etablissement ? { etablissements: [r.etablissement] } : {}),
-    // Un seul « cours » par classe et matière : garde le comportement des onglets de cours.
-    sourceFile: `${r.niveau}/${r.matiere}/cours.json`,
-    courseLabel: "cours.json",
   }));
+
+  // Même ordre que le catalogue JSON : classe, matière, nature (cours d'abord), titre.
+  const rangNiveau = new Map(lignes.map((r) => [r.niveau, r.niveau_ordre]));
+  const NATURES: ResourceNature[] = ["cours", "exercices", "ressource"];
+  const fr = (a: string, b: string) => a.localeCompare(b, "fr", { sensitivity: "base" }) || a.localeCompare(b);
+  resources.sort(
+    (a, b) =>
+      (rangNiveau.get(a.niveau) ?? 9999) - (rangNiveau.get(b.niveau) ?? 9999) ||
+      fr(a.matiere, b.matiere) ||
+      NATURES.indexOf(a.nature ?? "ressource") - NATURES.indexOf(b.nature ?? "ressource") ||
+      fr(a.titre, b.titre)
+  );
 
   const toMap = (rows: RefRow[], key: "icone" | "couleurs") =>
     Object.fromEntries(rows.filter((r) => r[key]).map((r) => [r.nom, r[key]]));

@@ -38,9 +38,7 @@ export interface Resource {
   url: string;
   /** Langue du contenu, code ISO 639-1 (« fr » si absent). */
   langue?: string;
-  sourceFile?: string;
-  courseLabel?: string;
-  /** Établissements (écoles, universités, lycées…) d'après Resources/etablissements.json. */
+  /** Établissements (écoles, universités, lycées…) d'après la source de la ressource. */
   etablissements?: string[];
 }
 

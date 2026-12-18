@@ -1,5 +1,5 @@
 // Icônes de matière dessinées (drapeaux des langues), identiques à celles du site React. Les autres matières gardent leur
-// emoji de generic_data.json.
+// emoji du catalogue.
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';

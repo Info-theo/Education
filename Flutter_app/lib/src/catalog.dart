@@ -71,7 +71,7 @@ class Catalog {
   String levelIcon(String niveau) => _levelIcons[niveau] ?? '📘';
   String subjectIcon(String matiere) => _subjectIcons[matiere] ?? '📘';
 
-  /// Niveaux présents, dans l'ordre de generic_data.json puis alphabétique.
+  /// Niveaux présents, dans l'ordre du catalogue puis alphabétique.
   List<String> get levels {
     final unique = resources.map((r) => r.niveau).toSet();
     final ordered = levelOrder.where(unique.contains).toList();

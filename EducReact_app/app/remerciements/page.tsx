@@ -1,7 +1,7 @@
 import { pageMeta } from "../../lib/site";
 // Page « Remerciements » : la liste sobre des sites et auteurs dont les ressources
 // sont référencées, chacun avec ses matières et ses niveaux. Générée à partir du
-// catalogue : un nouveau site ajouté dans Resources/ y apparaît automatiquement.
+// catalogue : un nouveau site ajouté au catalogue y apparaît automatiquement.
 import SiteFooter from "../../components/SiteFooter";
 import SiteHeader from "../../components/SiteHeader";
 import { loadCatalog } from "../../lib/data";

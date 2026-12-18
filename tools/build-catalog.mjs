@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// Valide Resources/ et génère le catalogue unique catalog.json.
+// Valide catalogue.json et génère le catalogue des applications (catalog.json, une entrée
+// par ressource × classe × matière) et le tableau RESSOURCES.md.
 //
 // Usage (depuis la racine du dépôt) :
 //   node tools/build-catalog.mjs            valide puis écrit Flutter_app/assets/catalog.json
@@ -8,7 +9,7 @@
 //   node tools/build-catalog.mjs --out a.json --out b.json   destinations personnalisées
 //   node tools/build-catalog.mjs --quiet    masque les avertissements
 //   node tools/build-catalog.mjs --force    écrit quand même, sans les ressources invalides
-//   node tools/build-catalog.mjs --archives liste les ressources archivées ("statut": "archive")
+//   node tools/build-catalog.mjs --archives liste les ressources archivées
 //
 // Code de sortie : 1 s'il y a au moins une erreur (rien n'est écrit, sauf avec --force).
 import fs from "node:fs";
@@ -24,12 +25,9 @@ const checkOnly = args.includes("--check");
 const quiet = args.includes("--quiet");
 const force = args.includes("--force");
 const outs = args.flatMap((a, i) => (a === "--out" && args[i + 1] ? [path.resolve(args[i + 1])] : []));
-const resourcesDir = process.env.RESOURCES_DIR
-  ? path.resolve(process.env.RESOURCES_DIR)
-  : path.join(repoRoot, "Resources");
 const destinations = outs.length ? outs : [path.join(repoRoot, "Flutter_app", "assets", "catalog.json")];
 
-const { catalog, issues, archived } = loadCatalog(resourcesDir);
+const { catalog, issues, archived } = loadCatalog();
 const errorCount = printIssues(issues, { warnings: !quiet });
 
 if (args.includes("--archives") && archived.length) {
@@ -39,9 +37,9 @@ if (args.includes("--archives") && archived.length) {
   );
 }
 
-const files = new Set(catalog.resources.map((r) => r.sourceFile)).size;
+const nbRessources = new Set(catalog.resources.map((r) => r.url)).size;
 console.log(
-  `\n${catalog.resources.length} ressources publiées dans ${files} fichiers de cours` +
+  `\n${nbRessources} ressources publiées (${catalog.resources.length} classements)` +
     (archived.length ? `, ${archived.length} archivée(s) (non publiées, --archives pour la liste).` : ".")
 );
 
@@ -61,7 +59,7 @@ if (!checkOnly) {
     fs.writeFileSync(dest, json);
     console.log(`→ ${path.relative(repoRoot, dest)}`);
   }
-  if (!outs.length && !process.env.RESOURCES_DIR) {
+  if (!outs.length) {
     fs.writeFileSync(path.join(repoRoot, "RESSOURCES.md"), buildTable(catalog.resources, catalog.ordreNiveaux));
     console.log("→ RESSOURCES.md");
   }

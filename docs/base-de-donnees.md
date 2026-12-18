@@ -131,38 +131,37 @@ erDiagram
 - Penser à garder le projet actif (pause après 7 jours sans requête) : la GitHub Action hebdomadaire de
   vérification des liens l'interrogera.
 
-## Importer les données de `Resources/`
+## Catalogue : la base et `catalogue.json`
 
-```bash
-node tools/export-supabase.mjs        # génère supabase/seed.sql (non versionné)
-```
+La base est la référence ; [`catalogue.json`](../catalogue.json), à la racine du dépôt, en est l'export versionné
+(référentiels, sources et toutes les ressources, archivées comprises, triées par adresse pour des diffs lisibles).
 
-Puis, au choix :
+| Outil | Rôle |
+|---|---|
+| `tools/base-vers-catalogue.mjs` | Lit la base (`psql`, variable `SUPABASE_DB_URL`) et réécrit `catalogue.json`. `--comparer f.json` vérifie seulement ; `--resume f.txt` écrit le message de commit. |
+| `tools/catalogue-vers-sql.mjs` | Produit le SQL qui charge `catalogue.json` dans la base (`supabase/seed.sql` par défaut, non versionné). Rejouable ; `--supprimer` retire aussi les ressources absentes du fichier. |
 
-- **Tableau de bord Supabase** → *SQL Editor* : coller d'abord la migration (une seule fois), puis `supabase/seed.sql`.
-- **CLI Supabase** : `supabase db push` applique la migration ; `psql "<URL de connexion>" -f supabase/seed.sql`
-  importe les données (l'URL est dans *Project Settings → Database*, à garder secrète).
+Le workflow `.github/workflows/catalogue.yml` fait les deux sens :
 
-Le script n'a besoin d'aucune clé ni d'aucun accès réseau : il produit un fichier SQL. Il est **rejouable** :
-il met à jour par clé naturelle (`slug`, `nom`, `url`), remplace les classements des ressources importées et
-ne touche ni aux notes, ni aux favoris, ni aux suggestions, ni à l'état des liens.
+- **chaque nuit** (et à la demande) : export de la base ; si `catalogue.json` change, commit sur `main`
+  (avec `catalog.json` de Flutter et `RESSOURCES.md`) puis republication de GitHub Pages ;
+- **à chaque push qui modifie `catalogue.json`** (modification à la main) : vérifie que la base correspond encore
+  à la version précédente du fichier (sinon il s'arrête : lancer d'abord l'export), puis importe le fichier.
 
-Ce qu'il fait des JSON :
+Secrets GitHub (**Settings → Secrets and variables → Actions**) :
 
-- les entrées qui partagent une URL deviennent **une** ressource (titre le plus fréquent) et autant de
-  classements ; un titre propre à une classe (« Cours de maths 4e ») est gardé dans `classements.titre` ;
-- la source la plus précise est retenue (« Planet-Terre (ENS de Lyon) » plutôt que « ENS de Lyon ») et rattachée
-  au premier établissement dont un motif correspond (`etablissements.json`) ;
-- les ressources archivées sont importées avec `statut = 'archive'`, sauf si leur lien est actif ailleurs ou
-  n'est pas une URL web.
+- `SUPABASE_DB_URL` : chaîne de connexion *Session pooler* (**Connect** dans Supabase), avec le mot de passe de la base ;
+- `VERCEL_DEPLOY_HOOK` (facultatif) : relance Vercel après un import, sans attendre le cache d'une heure.
 
-Tant que le site lit encore les JSON, ceux-ci restent la référence : modifier `Resources/`, puis relancer l'import.
+Import à la main : `node tools/catalogue-vers-sql.mjs`, puis coller `supabase/seed.sql` dans le *SQL Editor*
+(ou `psql "$SUPABASE_DB_URL" -f supabase/seed.sql`). L'import ne touche ni aux notes, ni aux favoris, ni aux
+suggestions, ni à l'état des liens.
 
 ## Lecture par le site React
 
 `EducReact_app/lib/data.ts` lit Supabase quand `NEXT_PUBLIC_SUPABASE_URL` et
 `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` sont définies (fichier `EducReact_app/.env.local`, jamais commité ;
-variables d'environnement du projet sur Vercel). Sinon, ou avec `DATA_SOURCE=json`, il lit `Resources/` comme avant.
+variables d'environnement du projet sur Vercel). Sinon, ou avec `DATA_SOURCE=json`, il lit `catalogue.json`.
 
 - Une seule lecture par build, partagée par les quatre pages : la vue `catalogue` et les référentiels
   (niveaux, matières avec couleurs et icônes, établissements), par pages de 1 000 lignes.
@@ -172,11 +171,13 @@ variables d'environnement du projet sur Vercel). Sinon, ou avec `DATA_SOURCE=jso
 
 ## Notes, suggestions et compte administrateur
 
-Migrations à exécuter dans l'ordre (SQL Editor), puis relancer l'import (`supabase/seed.sql`) :
+Migrations à exécuter dans l'ordre (SQL Editor) :
 
 1. `20261213000000_langue.sql` : colonne `langue` (filtre « Langue »).
 2. `20261213010000_notes_suggestions_privees.sql` : notes et suggestions lisibles par l'admin seulement,
    fonctions `suggerer()` et `noter()`, moyennes retirées de la vue publique.
+3. `20261218000000_admin_ressources.sql` : fonction `enregistrer_ressource()`, utilisée par l'onglet
+   **Ressources** de `/admin` (ajout, modification, acceptation d'une suggestion).
 
 Créer le compte administrateur :
 
@@ -189,4 +190,4 @@ Créer le compte administrateur :
 3. Conseillé : **Authentication → Sign In / Providers**, désactiver « Allow new users to sign up » tant que la
    connexion des élèves n'est pas ouverte.
 
-La page `/admin` du site permet alors de se connecter et de lire suggestions et notes.
+La page `/admin` du site permet alors de se connecter, de gérer le catalogue et de lire suggestions et notes.

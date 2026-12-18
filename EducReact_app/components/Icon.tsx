@@ -128,7 +128,7 @@ const MATIERES: Record<string, LucideIcon> = {
   ESH: Earth,
 };
 
-export const CYCLE_ICONS: Record<string, LucideIcon> = {
+const CYCLE_ICONS: Record<string, LucideIcon> = {
   primaire: Backpack,
   college: School,
   lycee: GraduationCap,

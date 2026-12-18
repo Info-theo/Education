@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-/// Palette de couleurs d'un niveau ou d'une matière (generic_data.json).
+/// Palette de couleurs d'un niveau ou d'une matière (catalogue.json).
 class Palette {
   const Palette({
     required this.base,

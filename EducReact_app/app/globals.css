@@ -434,7 +434,7 @@ button {
   letter-spacing: 0.12em;
 }
 
-/* ---------- Onglets de cours ---------- */
+/* ---------- Onglets (cycles du tableau) ---------- */
 
 .tabs {
   display: inline-flex;
@@ -2284,4 +2284,61 @@ svg.lucide-search-x {
   .topbar .brand-name {
     display: none;
   }
+}
+
+/* ---------- Administration : ressources ---------- */
+
+.admin-barre {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.admin-recherche {
+  flex: 1 1 280px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font: inherit;
+}
+
+.admin-classements {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.admin-classements legend {
+  padding: 0 6px;
+  font-weight: 650;
+  font-size: 0.95rem;
+}
+
+.admin-ajout-classement {
+  align-items: end;
+}
+
+.admin-ajout-classement .btn {
+  align-self: end;
+  padding: 10px 16px;
+}
+
+.chip-retirer {
+  margin-left: 6px;
+  padding: 0 4px;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.admin-danger:hover {
+  border-color: #b91c1c;
+  color: #b91c1c;
 }

@@ -1,12 +1,14 @@
 "use client";
 
-// Page d'administration : suggestions et notes. La page elle-même est publique, mais les
-// données ne le sont pas : Supabase ne les renvoie qu'à un compte dont le profil a le rôle
+// Page d'administration : le catalogue (ajout, modification, archivage des ressources),
+// les suggestions et les notes. La page elle-même est publique, mais les données et les
+// écritures ne le sont pas : Supabase les réserve à un compte dont le profil a le rôle
 // « admin » (règles RLS de la base). Elle n'est liée depuis aucune autre page.
 import SiteHeader from "../../components/SiteHeader";
 import { useCallback, useEffect, useMemo, useState, type FormEvent } from "react";
 import type { Session } from "@supabase/supabase-js";
 import { supabase, supabaseConfigured } from "../../lib/supabase";
+import { Ressources, RessourceForm, useReferentiels, vide } from "./ressources";
 
 type Statut = "en_attente" | "acceptee" | "refusee";
 
@@ -66,7 +68,7 @@ export default function AdminPageClient() {
       <SiteHeader />
       <header className="simple-head">
         <p className="eyebrow">Administration</p>
-        <h1>Suggestions et notes</h1>
+        <h1>Catalogue, suggestions et notes</h1>
         {session ? (
           <p>
             Connecté : {session.user.email}{" "}
@@ -138,7 +140,9 @@ function Connexion() {
 }
 
 function Tableau() {
-  const [onglet, setOnglet] = useState<"suggestions" | "notes">("suggestions");
+  const [onglet, setOnglet] = useState<"ressources" | "suggestions" | "notes">("ressources");
+  const [aAjouter, setAAjouter] = useState<SuggestionRow | null>(null);
+  const { refs } = useReferentiels();
   const [filtre, setFiltre] = useState<Statut | "toutes">("en_attente");
   const [suggestions, setSuggestions] = useState<SuggestionRow[]>([]);
   const [notes, setNotes] = useState<NoteRow[]>([]);
@@ -194,20 +198,43 @@ function Tableau() {
   return (
     <>
       <div className="admin-tabs kind-filter" role="tablist">
+        <button type="button" className="kind-chip" aria-pressed={onglet === "ressources"} onClick={() => setOnglet("ressources")}>
+          Ressources
+        </button>
         <button type="button" className="kind-chip" aria-pressed={onglet === "suggestions"} onClick={() => setOnglet("suggestions")}>
           Suggestions <span className="kind-count">{enAttente} en attente</span>
         </button>
         <button type="button" className="kind-chip" aria-pressed={onglet === "notes"} onClick={() => setOnglet("notes")}>
           Notes <span className="kind-count">{notes.length}</span>
         </button>
-        <button type="button" className="kind-chip" onClick={charger}>
-          ↻ Actualiser
-        </button>
+        {onglet !== "ressources" ? (
+          <button type="button" className="kind-chip" onClick={charger}>
+            ↻ Actualiser
+          </button>
+        ) : null}
       </div>
 
       {erreur ? <p className="form-message erreur">{erreur}</p> : null}
 
-      {onglet === "suggestions" ? (
+      {onglet === "ressources" ? (
+        <Ressources />
+      ) : aAjouter ? (
+        <RessourceForm
+          initial={{
+            ...vide(aAjouter.niveaux && aAjouter.matieres ? [{ niveau: aAjouter.niveaux.nom, matiere: aAjouter.matieres.nom }] : []),
+            url: aAjouter.url,
+            titre: aAjouter.titre ?? "",
+          }}
+          ancienneUrl={null}
+          refs={refs}
+          suggestion={aAjouter.id}
+          onFini={() => {
+            setSuggestions((prev) => prev.map((x) => (x.id === aAjouter.id ? { ...x, statut: "acceptee" } : x)));
+            setAAjouter(null);
+          }}
+          onAnnuler={() => setAAjouter(null)}
+        />
+      ) : onglet === "suggestions" ? (
         <>
           <div className="kind-filter" role="group" aria-label="Filtrer par statut">
             {(["en_attente", "acceptee", "refusee", "toutes"] as const).map((f) => (
@@ -232,8 +259,8 @@ function Tableau() {
                 {s.commentaire ? <p className="admin-comment">{s.commentaire}</p> : null}
                 <div className="admin-actions">
                   {s.statut !== "acceptee" ? (
-                    <button type="button" className="btn btn-outline" onClick={() => changerStatut(s.id, "acceptee")}>
-                      ✓ Accepter
+                    <button type="button" className="btn btn-outline" onClick={() => setAAjouter(s)}>
+                      ✓ Ajouter au catalogue
                     </button>
                   ) : null}
                   {s.statut !== "refusee" ? (

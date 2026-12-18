@@ -1,327 +1,292 @@
-// Chargement et validation du catalogue de ressources (dossier Resources/).
+// Catalogue des ressources : un seul fichier, catalogue.json, à la racine du dépôt.
 //
-// Source unique de vérité pour les deux applications :
-// - EducReact_app l'importe directement (lib/data.ts) ;
-// - Flutter_app embarque le fichier généré par tools/build-catalog.mjs.
+// La base Supabase est la source : on ajoute et modifie les ressources depuis la page
+// /admin/ du site. catalogue.json en est l'export (tools/base-vers-catalogue.mjs, lancé
+// chaque nuit par GitHub Actions) : il garde l'historique des ajouts dans git, sert de
+// sauvegarde et alimente l'app Flutter et la version GitHub Pages du site.
+//
+// Format : les tables de la base, sans identifiants, triées pour des diffs lisibles.
+//   cycles, niveaux (dans l'ordre d'affichage), matieres, etablissements, sources,
+//   ressources (triées par adresse), chacune avec ses « classements » (niveau, matière).
 //
 // Aucune dépendance : Node.js >= 18 suffit.
 import fs from "node:fs";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 
+/** Version du catalogue dénormalisé lu par les applications (Flutter_app/assets/catalog.json). */
 export const CATALOG_VERSION = 1;
+/** Version du format de catalogue.json. */
+export const FORMAT_CATALOGUE = 2;
 
-const COURSE_FILE = /^cours.*\.json$/i;
-const RESOURCE_TYPES = new Set(["link", "video", "iframe"]);
-/**
- * Statut d'une ressource (ou d'un fichier de cours entier) :
- * - "actif" (par défaut) : publiée dans les applications ;
- * - "archive" : conservée dans le JSON mais non publiée (lien cassé, contenu obsolète…).
- */
+export const CATALOGUE_FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "catalogue.json");
+
+/** actif : publiée · archive : conservée mais masquée (lien cassé, contenu obsolète…). */
 export const STATUTS = ["actif", "archive"];
-/**
- * Nature d'une ressource (indépendante du type d'affichage link / video / iframe) :
- * - "cours" : cours complet, propre au niveau et qui suit le programme ;
- * - "exercices" : entraînement, exercices, quiz ;
- * - "ressource" (par défaut) : outil, référence, site général non spécifique au niveau.
- */
+/** cours : cours complet du niveau · exercices : entraînement · ressource : outil ou site général. */
 export const NATURES = ["cours", "exercices", "ressource"];
-
+/** link : site web · video : vidéo (YouTube…) · iframe : page intégrée dans la carte. */
+export const TYPES = ["link", "video", "iframe"];
+/** Types d'établissement, dans l'ordre d'affichage du filtre (contrainte de la base). */
+export const TYPES_ETABLISSEMENT = ["Grandes écoles", "Universités", "Universités numériques", "Lycées et collèges", "Académies", "Autres"];
 /** Langue du contenu (code ISO 639-1). Par défaut, le français. */
 export const LANGUE_PAR_DEFAUT = "fr";
+
 const LANGUE_RE = /^[a-z]{2}$/;
-/** Domaines d'exemple qui ne doivent pas apparaître dans les données publiées. */
 const PLACEHOLDER_HOSTS = new Set(["monsite.fr", "monsite2.fr", "example.com", "example.org"]);
 
-const nfc = (value) => (typeof value === "string" ? value.trim().normalize("NFC") : "");
+const txt = (v) => (typeof v === "string" ? v.trim().normalize("NFC") : "");
+const parNom = (a, b) => a.localeCompare(b, "fr", { sensitivity: "base" }) || a.localeCompare(b);
 
 function hostOf(url) {
   try {
-    return new URL(url).hostname.replace(/^www\./, "");
+    const u = new URL(url);
+    return /^https?:$/.test(u.protocol) ? u.hostname.replace(/^www\./, "") : null;
   } catch {
     return null;
   }
 }
 
-/** { titrePage } si la ressource en déclare un (titre attendu de la page, vérifié par check-links.mjs). */
-const optionalTitrePage = (obj) => (nfc(obj?.titrePage) ? { titrePage: nfc(obj.titrePage) } : {});
+/* ------------------------------------------------------------------ */
+/* Lecture, forme canonique, écriture                                  */
+/* ------------------------------------------------------------------ */
 
-function listCourseFiles(dir) {
-  return fs
-    .readdirSync(dir, { withFileTypes: true })
-    .sort((a, b) => a.name.localeCompare(b.name))
-    .flatMap((entry) => {
-      const full = path.join(dir, entry.name);
-      if (entry.isDirectory()) return listCourseFiles(full);
-      return entry.isFile() && COURSE_FILE.test(entry.name) ? [full] : [];
-    });
+export function lireCatalogue(file = CATALOGUE_FILE) {
+  return JSON.parse(fs.readFileSync(file, "utf8").replace(/^\uFEFF/, ""));
 }
 
-function readJson(file) {
-  return JSON.parse(fs.readFileSync(file, "utf8").replace(/^﻿/, ""));
+/** Palette de couleurs, clés dans un ordre fixe (jsonb, dans la base, ne garde pas l'ordre). */
+const ORDRE_COULEURS = ["base", "selected", "border", "text", "card", "accent"];
+function couleurs(c) {
+  if (!c || typeof c !== "object" || !Object.keys(c).length) return undefined;
+  const rang = (k) => (ORDRE_COULEURS.includes(k) ? ORDRE_COULEURS.indexOf(k) : ORDRE_COULEURS.length);
+  return Object.fromEntries(Object.entries(c).sort(([a], [b]) => rang(a) - rang(b) || a.localeCompare(b)));
+}
+
+/** Retire les clés vides ou égales à leur valeur par défaut (fichier plus court, diffs plus nets). */
+function compact(obj) {
+  return Object.fromEntries(
+    Object.entries(obj).filter(([, v]) => v !== undefined && v !== null && v !== "" && !(Array.isArray(v) && v.length === 0))
+  );
 }
 
 /**
- * Lit tout le dossier Resources et renvoie le catalogue normalisé
- * ainsi que la liste des problèmes détectés.
- *
- * @param {string} resourcesDir
- * @returns {{ catalog: object, issues: { level: "error" | "warning", file: string, message: string }[], archived: object[] }}
+ * Forme canonique : mêmes données, toujours dans le même ordre. Deux exports d'une même
+ * base donnent exactement le même fichier ; un ajout ne change que quelques lignes.
  */
-export function loadCatalog(resourcesDir) {
+export function normaliserCatalogue(data) {
+  const niveaux = (data.niveaux ?? []).map((n) =>
+    compact({ nom: txt(n.nom), slug: txt(n.slug), cycle: txt(n.cycle), icone: txt(n.icone), couleurs: couleurs(n.couleurs) })
+  );
+  const rangNiveau = new Map(niveaux.map((n, i) => [n.nom, i]));
+  const rang = (n) => rangNiveau.get(n) ?? 9999;
+
+  const ressources = (data.ressources ?? [])
+    .map((r) => {
+      const classements = (r.classements ?? [])
+        .map((c) => compact({ niveau: txt(c.niveau), matiere: txt(c.matiere), titre: txt(c.titre) }))
+        .sort((a, b) => rang(a.niveau) - rang(b.niveau) || parNom(a.matiere, b.matiere));
+      return compact({
+        url: txt(r.url),
+        titre: txt(r.titre),
+        type: txt(r.type) === "link" ? undefined : txt(r.type),
+        nature: txt(r.nature) || "ressource",
+        source: txt(r.source),
+        langue: txt(r.langue) === LANGUE_PAR_DEFAUT ? undefined : txt(r.langue),
+        chapitre: txt(r.chapitre),
+        parties: (r.parties ?? []).map((p) => compact({ titre: txt(p.titre), url: txt(p.url), titrePage: txt(p.titrePage) })),
+        titrePage: txt(r.titrePage),
+        statut: txt(r.statut) === "actif" ? undefined : txt(r.statut),
+        motif: txt(r.motif),
+        classements,
+      });
+    })
+    .sort((a, b) => (a.url < b.url ? -1 : a.url > b.url ? 1 : 0));
+
+  return {
+    format: FORMAT_CATALOGUE,
+    cycles: (data.cycles ?? []).map((c) => compact({ slug: txt(c.slug), nom: txt(c.nom), icone: txt(c.icone), aide: txt(c.aide) })),
+    niveaux,
+    matieres: (data.matieres ?? [])
+      .map((m) => compact({ nom: txt(m.nom), slug: txt(m.slug), icone: txt(m.icone), couleurs: couleurs(m.couleurs) }))
+      .sort((a, b) => parNom(a.nom, b.nom)),
+    etablissements: (data.etablissements ?? []).map((e) => compact({ nom: txt(e.nom), type: txt(e.type), ville: txt(e.ville), url: txt(e.url) })),
+    sources: (data.sources ?? [])
+      .map((s) => compact({ nom: txt(s.nom), url: txt(s.url), etablissement: txt(s.etablissement) }))
+      .sort((a, b) => parNom(a.nom, b.nom)),
+    ressources,
+  };
+}
+
+/** Écrit le catalogue sous sa forme canonique (UTF-8, fins de ligne LF). */
+export function ecrireCatalogue(data, file = CATALOGUE_FILE) {
+  fs.writeFileSync(file, JSON.stringify(normaliserCatalogue(data), null, 2) + "\n");
+}
+
+/* ------------------------------------------------------------------ */
+/* Validation et catalogue dénormalisé pour les applications          */
+/* ------------------------------------------------------------------ */
+
+/**
+ * Lit et valide catalogue.json, et renvoie le catalogue publié tel que le lisent les
+ * applications : une entrée par ressource × classe × matière, ressources archivées exclues.
+ *
+ * @param {string} [file]
+ * @returns {{ catalog: object, issues: { level: "error" | "warning", file: string, message: string }[], archived: object[], donnees: object }}
+ */
+export function loadCatalog(file = CATALOGUE_FILE) {
   const issues = [];
-  const report = (level, file, message) => issues.push({ level, file, message });
+  const report = (level, where, message) => issues.push({ level, file: where, message });
 
-  /* ---------- generic_data.json : ordre, palettes, icônes ---------- */
-
-  let ordreNiveaux = [];
-  let styles = {};
-  const genericFile = path.join(resourcesDir, "generic_data.json");
-  if (fs.existsSync(genericFile)) {
-    try {
-      const generic = readJson(genericFile);
-      ordreNiveaux = Array.isArray(generic.niveaux) ? generic.niveaux.map(nfc).filter(Boolean) : [];
-      styles = generic.styles && typeof generic.styles === "object" ? generic.styles : {};
-    } catch (e) {
-      report("error", "generic_data.json", `JSON invalide : ${e.message}`);
-    }
-  } else {
-    report("warning", "generic_data.json", "fichier absent : ni ordre des niveaux, ni couleurs, ni icônes");
+  let donnees;
+  try {
+    donnees = normaliserCatalogue(lireCatalogue(file));
+  } catch (e) {
+    report("error", path.basename(file), `lecture impossible : ${e.message}`);
+    donnees = normaliserCatalogue({});
   }
 
-  /* ---------- Fichiers de cours ---------- */
+  /* ---------- Référentiels ---------- */
+
+  const unique = (liste, quoi) => {
+    const vus = new Set();
+    for (const x of liste) {
+      if (!x.nom) report("error", quoi, "élément sans « nom »");
+      else if (vus.has(x.nom)) report("error", quoi, `« ${x.nom} » en double`);
+      vus.add(x.nom);
+    }
+    return vus;
+  };
+  const cycles = new Set(donnees.cycles.map((c) => c.slug));
+  const niveaux = unique(donnees.niveaux, "niveaux");
+  const matieres = unique(donnees.matieres, "matieres");
+  const etablissements = unique(donnees.etablissements, "etablissements");
+  const sources = new Map(donnees.sources.map((s) => [s.nom, s]));
+  unique(donnees.sources, "sources");
+
+  for (const n of donnees.niveaux) {
+    if (!cycles.has(n.cycle)) report("error", `niveaux › ${n.nom}`, `cycle inconnu « ${n.cycle} »`);
+    if (!n.slug) report("error", `niveaux › ${n.nom}`, "« slug » manquant");
+  }
+  for (const m of donnees.matieres) if (!m.slug) report("error", `matieres › ${m.nom}`, "« slug » manquant");
+  for (const e of donnees.etablissements) {
+    if (!TYPES_ETABLISSEMENT.includes(e.type)) report("error", `etablissements › ${e.nom}`, `type inconnu « ${e.type} »`);
+  }
+  for (const s of donnees.sources) {
+    if (s.etablissement && !etablissements.has(s.etablissement)) {
+      report("error", `sources › ${s.nom}`, `établissement inconnu « ${s.etablissement} »`);
+    }
+  }
+
+  /* ---------- Ressources ---------- */
 
   const resources = [];
-  /** Ressources archivées : gardées dans les JSON, absentes du catalogue publié. */
   const archived = [];
+  const vues = new Set();
 
-  const checkTitrePage = (obj, where) => {
-    if (obj.titrePage !== undefined && typeof obj.titrePage !== "string") {
-      report("error", where, "« titrePage » doit être un texte");
-    }
-  };
-
-  const readStatut = (obj, where) => {
-    if (obj.statut === undefined) return "actif";
-    const statut = nfc(obj.statut);
-    if (STATUTS.includes(statut)) return statut;
-    report("error", where, `statut inconnu « ${obj.statut} » (attendu : ${STATUTS.join(", ")})`);
-    return "actif";
-  };
-
-  for (const file of listCourseFiles(resourcesDir)) {
-    const sourceFile = path.relative(resourcesDir, file).split(path.sep).join("/").normalize("NFC");
-    const [niveauFromPath = "", matiereFromPath = ""] = sourceFile.split("/");
-    const where = (i) => `${sourceFile} › ressource n°${i + 1}`;
-
-    if (sourceFile.split("/").length !== 3) {
-      report("warning", sourceFile, "emplacement attendu : Niveau/Matière/cours*.json");
-    }
-
-    let raw;
-    try {
-      raw = readJson(file);
-    } catch (e) {
-      report("error", sourceFile, `JSON invalide : ${e.message}`);
+  for (const r of donnees.ressources) {
+    const where = `ressource ${r.url || r.titre || "?"}`;
+    if (!r.url || !hostOf(r.url)) {
+      report("error", where, "« url » manquante ou invalide");
       continue;
     }
-
-    let items;
-    let courseLabel;
-    let fileStatut = "actif";
-    let fileMotif = "";
-    if (Array.isArray(raw)) {
-      items = raw;
-    } else if (raw && typeof raw === "object" && Array.isArray(raw.resources)) {
-      items = raw.resources;
-      courseLabel = nfc(raw.nom) || nfc(raw.name) || nfc(raw.label) || undefined;
-      fileStatut = readStatut(raw, sourceFile);
-      fileMotif = nfc(raw.motif);
-    } else {
-      report("error", sourceFile, 'format attendu : une liste de ressources ou { "nom": "…", "resources": [ … ] }');
-      continue;
+    if (vues.has(r.url)) report("error", where, "adresse en double");
+    vues.add(r.url);
+    if (!r.titre) report("error", where, "« titre » manquant");
+    if (r.type && !TYPES.includes(r.type)) report("error", where, `type inconnu « ${r.type} »`);
+    if (!NATURES.includes(r.nature)) report("error", where, `nature inconnue « ${r.nature} »`);
+    if (r.langue && !LANGUE_RE.test(r.langue)) report("error", where, `langue invalide « ${r.langue} »`);
+    if (r.statut && !STATUTS.includes(r.statut)) report("error", where, `statut inconnu « ${r.statut} »`);
+    if (r.source && !sources.has(r.source)) report("error", where, `source inconnue « ${r.source} »`);
+    if (PLACEHOLDER_HOSTS.has(hostOf(r.url))) report("warning", where, "lien d'exemple à remplacer");
+    if (r.url.startsWith("http://")) report("warning", where, "lien non sécurisé (http)");
+    for (const p of r.parties ?? []) if (!hostOf(p.url)) report("error", where, `partie « ${p.titre} » : adresse invalide`);
+    if (!r.classements?.length) report("warning", where, "aucun classement : la ressource n'apparaît nulle part");
+    for (const c of r.classements ?? []) {
+      if (!niveaux.has(c.niveau)) report("error", where, `niveau inconnu « ${c.niveau} »`);
+      if (!matieres.has(c.matiere)) report("error", where, `matière inconnue « ${c.matiere} »`);
     }
 
-    if (items.length === 0) report("warning", sourceFile, "aucune ressource");
-
-    const seenUrls = new Set();
-    let activeCount = 0;
-
-    items.forEach((item, i) => {
-      if (!item || typeof item !== "object" || Array.isArray(item)) {
-        report("error", where(i), "une ressource doit être un objet");
-        return;
-      }
-
-      // Ressource archivée (elle-même ou tout son fichier) : conservée, non publiée, non bloquante.
-      const statut = fileStatut === "archive" ? "archive" : readStatut(item, where(i));
-      if (statut === "archive") {
-        archived.push({
-          sourceFile,
-          titre: nfc(item.titre) || nfc(item.url) || `ressource n°${i + 1}`,
-          url: nfc(item.url),
-          ...optionalTitrePage(item),
-          sousRessources: Array.isArray(item.chapitre)
-            ? item.chapitre
-                .map((s) => ({ titre: nfc(s?.titre), url: nfc(s?.url), ...optionalTitrePage(s) }))
-                .filter((s) => s.url)
-            : [],
-          motif: nfc(item.motif) || fileMotif,
-        });
-        return;
-      }
-      activeCount++;
-
-      const titre = nfc(item.titre);
-      const url = nfc(item.url);
-      const type = nfc(item.type) || "link";
-      const nature = nfc(item.nature) || "ressource";
-      if (!NATURES.includes(nature)) {
-        report("error", where(i), `nature inconnue « ${item.nature} » (attendu : ${NATURES.join(", ")})`);
-      }
-
-      const langue = nfc(item.langue) || LANGUE_PAR_DEFAUT;
-      if (!LANGUE_RE.test(langue)) {
-        report("error", where(i), `langue invalide « ${item.langue} » (code à deux lettres attendu : fr, en, es…)`);
-      }
-
-      if (!titre) report("error", where(i), "« titre » manquant");
-      if (!url) {
-        report("error", where(i), "« url » manquante");
-        return;
-      }
-
-      const host = hostOf(url);
-      if (!host || !/^https?:$/.test(new URL(url).protocol)) {
-        report("error", where(i), `URL invalide : ${url}`);
-        return;
-      }
-      if (PLACEHOLDER_HOSTS.has(host)) report("warning", where(i), `lien d'exemple à remplacer : ${url}`);
-      if (url.startsWith("http://")) report("warning", where(i), `lien non sécurisé (http) : ${url}`);
-      if (seenUrls.has(url)) report("warning", where(i), `URL en double dans le fichier : ${url}`);
-      seenUrls.add(url);
-
-      checkTitrePage(item, where(i));
-
-      if (!RESOURCE_TYPES.has(type)) {
-        report("error", where(i), `type inconnu « ${type} » (attendu : ${[...RESOURCE_TYPES].join(", ")})`);
-      }
-
-      // « chapitre » peut être un texte ou une liste de sous-liens (parties du cours).
-      let chapitre = "";
-      let sousRessources;
-      if (typeof item.chapitre === "string") {
-        chapitre = nfc(item.chapitre);
-      } else if (Array.isArray(item.chapitre)) {
-        sousRessources = [];
-        item.chapitre.forEach((sub, j) => {
-          const subUrl = nfc(sub?.url);
-          if (!subUrl || !hostOf(subUrl)) {
-            report("error", `${where(i)} › partie n°${j + 1}`, "« url » manquante ou invalide");
-            return;
-          }
-          checkTitrePage(sub, `${where(i)} › partie n°${j + 1}`);
-          sousRessources.push({ titre: nfc(sub.titre) || subUrl, url: subUrl, ...optionalTitrePage(sub) });
-        });
-      } else if (item.chapitre !== undefined) {
-        report("error", where(i), "« chapitre » doit être un texte ou une liste de { titre, url }");
-      }
-
-      resources.push({
-        niveau: nfc(item.niveau) || niveauFromPath.normalize("NFC"),
-        matiere: nfc(item.matiere) || matiereFromPath.normalize("NFC"),
-        chapitre,
-        titre: titre || url,
-        type: RESOURCE_TYPES.has(type) ? type : "link",
-        nature: NATURES.includes(nature) ? nature : "ressource",
-        source: nfc(item.source),
-        url,
-        langue: LANGUE_RE.test(langue) ? langue : LANGUE_PAR_DEFAUT,
-        ...optionalTitrePage(item),
-        ...(sousRessources?.length ? { sousRessources } : {}),
-        sourceFile,
-        courseLabel: nfc(item.courseLabel) || courseLabel || path.basename(file),
+    const sousRessources = (r.parties ?? []).map((p) => ({ titre: p.titre || p.url, url: p.url, ...(p.titrePage ? { titrePage: p.titrePage } : {}) }));
+    const premier = r.classements?.[0];
+    if (r.statut === "archive") {
+      archived.push({
+        sourceFile: premier ? `${premier.niveau}/${premier.matiere}` : "",
+        titre: r.titre || r.url,
+        url: r.url,
+        ...(r.titrePage ? { titrePage: r.titrePage } : {}),
+        sousRessources,
+        motif: r.motif ?? "",
       });
-    });
+      continue;
+    }
 
-    if (items.length > 0 && activeCount === 0 && fileStatut !== "archive") {
-      report("warning", sourceFile, "toutes les ressources sont archivées : le cours n'apparaît plus");
+    const etablissement = r.source ? sources.get(r.source)?.etablissement : undefined;
+    for (const c of r.classements ?? []) {
+      resources.push({
+        niveau: c.niveau,
+        matiere: c.matiere,
+        chapitre: r.chapitre ?? "",
+        titre: c.titre || r.titre || r.url,
+        type: r.type ?? "link",
+        nature: r.nature,
+        source: r.source ?? "",
+        url: r.url,
+        langue: r.langue ?? LANGUE_PAR_DEFAUT,
+        ...(r.titrePage ? { titrePage: r.titrePage } : {}),
+        ...(sousRessources.length ? { sousRessources } : {}),
+        ...(etablissement ? { etablissements: [etablissement] } : {}),
+        // Une classe et une matière = un « cours » (onglets de l'app Flutter).
+        sourceFile: `${c.niveau}/${c.matiere}`,
+        courseLabel: "cours",
+      });
     }
   }
 
-  /* ---------- etablissements.json : écoles, universités, lycées… ---------- */
+  /* ---------- Catalogue publié ---------- */
 
-  // Une ressource est rattachée à un établissement quand sa « source » contient
-  // l'un de ses motifs. Sert au filtre « Établissement » du site.
-  let etablissements = [];
-  const etabFile = path.join(resourcesDir, "etablissements.json");
-  if (fs.existsSync(etabFile)) {
-    try {
-      const data = readJson(etabFile);
-      const types = Array.isArray(data.types) ? data.types.map(nfc) : [];
-      const liste = (Array.isArray(data.etablissements) ? data.etablissements : [])
-        .map((e, i) => {
-          const nom = nfc(e?.nom);
-          const motifs = (Array.isArray(e?.motifs) ? e.motifs : []).map(nfc).filter(Boolean);
-          if (!nom || !motifs.length) {
-            report("error", "etablissements.json", `établissement n°${i + 1} : « nom » et « motifs » sont obligatoires`);
-            return null;
-          }
-          return { nom, type: nfc(e.type) || "Autres", motifs: motifs.map((m) => m.toLocaleLowerCase("fr")) };
-        })
-        .filter(Boolean);
-      const rang = (t) => (types.includes(t) ? types.indexOf(t) : types.length);
-      liste.sort((a, b) => rang(a.type) - rang(b.type));
+  const ordreNiveaux = donnees.niveaux.map((n) => n.nom);
+  const rang = new Map(ordreNiveaux.map((n, i) => [n, i]));
+  const rangNature = (n) => NATURES.indexOf(n);
+  resources.sort(
+    (a, b) =>
+      (rang.get(a.niveau) ?? 9999) - (rang.get(b.niveau) ?? 9999) ||
+      parNom(a.matiere, b.matiere) ||
+      rangNature(a.nature) - rangNature(b.nature) ||
+      parNom(a.titre, b.titre)
+  );
 
-      for (const r of resources) {
-        const source = r.source.toLocaleLowerCase("fr");
-        const noms = liste.filter((e) => e.motifs.some((m) => source.includes(m))).map((e) => e.nom);
-        if (noms.length) r.etablissements = noms;
-      }
-      for (const e of liste) {
-        const n = resources.filter((r) => r.etablissements?.includes(e.nom)).length;
-        if (n === 0) report("warning", "etablissements.json", `« ${e.nom} » : aucune ressource ne correspond à ses motifs`);
-        else etablissements.push({ nom: e.nom, type: e.type });
-      }
-    } catch (e) {
-      report("error", "etablissements.json", `JSON invalide : ${e.message}`);
-    }
-  }
-
-  /* ---------- Cohérence avec generic_data.json ---------- */
-
-  const niveaux = new Set(resources.map((r) => r.niveau));
-  const matieres = new Set(resources.map((r) => r.matiere));
-
-  for (const n of niveaux) {
-    if (ordreNiveaux.length && !ordreNiveaux.includes(n)) {
-      report("warning", "generic_data.json", `niveau « ${n} » absent de la liste « niveaux » (ordre d'affichage)`);
-    }
-    if (!styles.niveaux?.[n]) report("warning", "generic_data.json", `niveau « ${n} » sans couleurs`);
-  }
-  for (const m of matieres) {
-    if (!styles.matieres?.[m]) report("warning", "generic_data.json", `matière « ${m} » sans couleurs`);
-    if (!styles.icons?.matieres?.[m]) report("warning", "generic_data.json", `matière « ${m} » sans icône`);
-  }
+  const avecRessources = new Set(resources.flatMap((r) => r.etablissements ?? []));
+  const rangType = (t) => TYPES_ETABLISSEMENT.indexOf(t);
+  const parCle = (liste, cle) => Object.fromEntries(liste.filter((x) => x[cle]).map((x) => [x.nom, x[cle]]));
 
   return {
     catalog: {
       version: CATALOG_VERSION,
       generatedAt: new Date().toISOString(),
       ordreNiveaux,
-      styles,
-      etablissements,
+      styles: {
+        niveaux: parCle(donnees.niveaux, "couleurs"),
+        matieres: parCle(donnees.matieres, "couleurs"),
+        icons: { niveaux: parCle(donnees.niveaux, "icone"), matieres: parCle(donnees.matieres, "icone") },
+      },
+      etablissements: donnees.etablissements
+        .map((e, i) => ({ ...e, i }))
+        .filter((e) => avecRessources.has(e.nom))
+        .sort((a, b) => rangType(a.type) - rangType(b.type) || a.i - b.i)
+        .map(({ nom, type }) => ({ nom, type })),
       resources,
     },
     issues,
     archived,
+    donnees,
   };
 }
 
-/** Affiche les problèmes regroupés par niveau de gravité. Renvoie le nombre d'erreurs. */
+/** Affiche les problèmes regroupés par gravité. Renvoie le nombre d'erreurs. */
 export function printIssues(issues, { warnings = true, out = console } = {}) {
   const errors = issues.filter((i) => i.level === "error");
   const warns = issues.filter((i) => i.level === "warning");
-
   if (errors.length) {
     out.error(`\n✖ ${errors.length} erreur(s) :`);
     errors.forEach((i) => out.error(`  - ${i.file} : ${i.message}`));

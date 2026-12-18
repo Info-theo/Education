@@ -139,7 +139,7 @@ export default function TablePageClient({
                       ) : (
                         <ul>
                           {list.map((r) => (
-                            <li key={r.url + r.sourceFile} className={`nat-${natureOf(r)}`}>
+                            <li key={r.url} className={`nat-${natureOf(r)}`}>
                               <span className="res-icons" title={kindInfo(natureOf(r)).tag + (isVideo(r) ? " · vidéo" : "")}>
                                 <KindIcon kind={natureOf(r)} />
                                 {isVideo(r) ? <KindIcon kind="video" /> : null}

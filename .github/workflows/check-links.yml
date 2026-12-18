@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   pull_request:
     paths:
-      - "Resources/**"
+      - catalogue.json
 
 permissions:
   contents: read

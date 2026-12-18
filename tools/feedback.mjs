@@ -4,7 +4,7 @@
 // Les applications ouvrent les formulaires d'issue GitHub du dépôt
 // (.github/ISSUE_TEMPLATE/note.yml et suggestion.yml). Ce script lit ces issues
 // avec l'API GitHub, calcule la note moyenne de chaque ressource et liste les
-// suggestions, avec le bloc JSON prêt à coller dans Resources/<Niveau>/<Matière>/cours.json.
+// suggestions, à ajouter ensuite au catalogue depuis la page /admin/ du site.
 //
 // Usage (depuis la racine du dépôt) :
 //   node tools/feedback.mjs                       résumé dans le terminal
@@ -154,8 +154,7 @@ for (const s of suggestions) {
   console.log(`      ${s.issue}`);
 }
 if (suggestions.length) {
-  console.log("\nPour ajouter une suggestion : colle son bloc JSON (rapport --report) dans Resources/<Niveau>/<Matière>/cours.json,");
-  console.log("lance node tools/check-links.mjs puis ferme l'issue.");
+  console.log("\nPour ajouter une suggestion : page /admin/ du site, onglet Ressources, puis ferme l'issue.");
 }
 
 if (reportFile) {
@@ -180,11 +179,7 @@ if (reportFile) {
       ``,
       `${s.etat} · ${s.date} · [issue](${s.issue})${s.commentaire ? `  \n> ${s.commentaire.replace(/\n/g, "\n> ")}` : ""}`,
       ``,
-      `À ajouter dans \`Resources/${s.niveau}/${s.matiere}/cours.json\` :`,
-      ``,
-      "```json",
-      JSON.stringify(s.ressource, null, 2),
-      "```",
+      `À ajouter depuis /admin/ : ${s.ressource.url}`,
       ``,
     ]),
   ].join("\n");

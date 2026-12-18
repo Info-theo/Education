@@ -1,4 +1,6 @@
 export const CATALOG_VERSION: number;
+export const FORMAT_CATALOGUE: number;
+export const CATALOGUE_FILE: string;
 
 export interface CatalogIssue {
   level: "error" | "warning";
@@ -28,7 +30,7 @@ export interface CatalogResource {
   /** Titre attendu de la page, vérifié par tools/check-links.mjs. */
   titrePage?: string;
   sousRessources?: CatalogSubResource[];
-  /** Établissements (écoles, universités, lycées…) d'après Resources/etablissements.json. */
+  /** Établissement de la source (école, université, lycée…). */
   etablissements?: string[];
   sourceFile: string;
   courseLabel: string;
@@ -68,7 +70,7 @@ export const NATURES: readonly CatalogNature[];
 
 export const STATUTS: readonly ("actif" | "archive")[];
 
-/** Ressource conservée dans les JSON avec "statut": "archive", absente du catalogue publié. */
+/** Ressource archivée : conservée dans le catalogue, absente des applications. */
 export interface ArchivedResource {
   sourceFile: string;
   titre: string;
@@ -78,10 +80,12 @@ export interface ArchivedResource {
   motif: string;
 }
 
-export function loadCatalog(resourcesDir: string): {
+/** Lit et valide catalogue.json (par défaut celui de la racine du dépôt). */
+export function loadCatalog(file?: string): {
   catalog: Catalog;
   issues: CatalogIssue[];
   archived: ArchivedResource[];
+  donnees: unknown;
 };
 
 export function printIssues(

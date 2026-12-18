@@ -163,7 +163,6 @@ export default function PageClient({
   // La classe et la matière viennent de l'adresse de la page : le bouton « Retour » du navigateur marche.
   const niveau = initialNiveau;
   const matiere = toutesMatieres ? ALL_SUBJECTS : initialMatiere;
-  const [course, setCourse] = useState<string | null>(null);
   /** Filtre par catégorie (cours complets, exercices…) ; conservé quand on change de matière. */
   const [kind, setKind] = useFiltreSession<Kind>("education:filtre-categorie");
   /** Filtre par langue du contenu (null : toutes) ; conservé d'une matière à l'autre, comme la catégorie. */
@@ -264,17 +263,7 @@ export default function PageClient({
     [ressourcesNiveau, matiere]
   );
 
-  const courses = useMemo(() => {
-    if (matiere === ALL_SUBJECTS) return [];
-    const map = new Map<string, string>();
-    ressourcesMatiere.forEach((r) => r.sourceFile && map.set(r.sourceFile, r.courseLabel || r.sourceFile));
-    return [...map.entries()].map(([file, label]) => ({ file, label }));
-  }, [ressourcesMatiere, matiere]);
-
-  const ressourcesCours = useMemo(
-    () => (course ? ressourcesMatiere.filter((r) => r.sourceFile === course) : ressourcesMatiere),
-    [ressourcesMatiere, course]
-  );
+  const ressourcesCours = ressourcesMatiere;
 
   const kindCounts = useMemo(
     () => KINDS.map((k) => ({ ...k, count: ressourcesCours.filter((r) => matchesKind(r, k.id)).length })),
@@ -599,7 +588,7 @@ export default function PageClient({
               <div className="results-grid">
                 {items.map((r, i) => (
                   <ResourceCard
-                    key={`${r.sourceFile}-${r.titre}-${r.url}`}
+                    key={`${r.niveau}-${r.matiere}-${r.url}`}
                     resource={r}
                     palette={palette(r.matiere, "matiere")}
                     delay={i * 40}
@@ -892,24 +881,6 @@ export default function PageClient({
                 {kind ? <><KindIcon kind={kind} /> {kindCount(resultats.length, kind)}</> : `${plural(resultats.length, "ressource")} pour toi`}
               </h2>
             </div>
-            {courses.length > 1 ? (
-              <div className="tabs" role="group" aria-label="Choix du cours">
-                <button type="button" className="tab" aria-pressed={course === null} onClick={() => setCourse(null)}>
-                  Tous
-                </button>
-                {courses.map((c) => (
-                  <button
-                    key={c.file}
-                    type="button"
-                    className="tab"
-                    aria-pressed={course === c.file}
-                    onClick={() => setCourse(c.file)}
-                  >
-                    {c.label}
-                  </button>
-                ))}
-              </div>
-            ) : null}
           </section>
 
           <div className="filters-bar">
@@ -971,7 +942,7 @@ export default function PageClient({
               <div className="results-grid">
                 {items.map((r, i) => (
                   <ResourceCard
-                    key={`${r.sourceFile}-${r.titre}-${r.url}`}
+                    key={`${r.niveau}-${r.matiere}-${r.url}`}
                     resource={r}
                     palette={palette(r.matiere, "matiere")}
                     delay={i * 40}

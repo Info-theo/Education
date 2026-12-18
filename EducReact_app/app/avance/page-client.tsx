@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState, type CSSProperties } from "react";
 import { suggestHref } from "../../lib/feedback";
 import { KindIcon, MatiereIcon, NiveauIcon } from "../../components/Icon";
-import { Building2, FileText, SearchX } from "lucide-react";
+import { Building2, SearchX } from "lucide-react";
 import { ResourceCard } from "../page-client";
 import { KINDS, matchesKind, type Kind } from "../../lib/kinds";
 import { codeLangue, langueOf, languesPresentes, nomLangue } from "../../lib/langues";
@@ -36,7 +36,6 @@ export default function PageClient({
 }) {
   const [selectedNiveaux, setSelectedNiveaux] = useState<string[]>([]);
   const [selectedMatieres, setSelectedMatieres] = useState<string[]>([]);
-  const [selectedCourseFiles, setSelectedCourseFiles] = useState<string[]>([]);
   const [selectedKinds, setSelectedKinds] = useState<Kind[]>([]);
   const [selectedEtabs, setSelectedEtabs] = useState<string[]>([]);
   const [selectedLangues, setSelectedLangues] = useState<string[]>([]);
@@ -98,34 +97,9 @@ export default function PageClient({
     [ressourcesEtab, selectedNiveaux]
   );
 
-  const availableCourseFiles = useMemo(() => {
-    const filtered = resources.filter(
-      (r) =>
-        (selectedNiveaux.length === 0 || selectedNiveaux.includes(r.niveau)) &&
-        (selectedMatieres.length === 0 || selectedMatieres.includes(r.matiere)) &&
-        typeof r.sourceFile === "string" &&
-        /(^|\/)cours[^/]*\.json$/i.test(r.sourceFile)
-    );
-
-    return [...new Map(
-      filtered.map((r) => [
-        r.sourceFile as string,
-        {
-          file: r.sourceFile as string,
-          label: r.courseLabel || r.sourceFile,
-          matiere: r.matiere,
-        },
-      ])
-    ).values()].sort((a, b) => a.label.localeCompare(b.label));
-  }, [resources, selectedNiveaux, selectedMatieres]);
-
   useEffect(() => {
     setSelectedMatieres((prev) => prev.filter((m) => matieres.includes(m)));
   }, [matieres]);
-
-  useEffect(() => {
-    setSelectedCourseFiles((prev) => prev.filter((file) => availableCourseFiles.some((entry) => entry.file === file)));
-  }, [availableCourseFiles]);
 
   const getPalette = (name: string, kind: "niveau" | "matiere") => {
     const palette = kind === "niveau" ? styleData.niveaux?.[name] : styleData.matieres?.[name];
@@ -143,30 +117,26 @@ export default function PageClient({
     return { "--accent": palette.selected, "--accent-soft": palette.base } as CSSProperties;
   };
 
-  const canShowCourseFilters = selectedNiveaux.length === 1 && selectedMatieres.length === 1;
-
   const resultats = useMemo(
     () =>
       ressourcesEtab.filter((r) => {
         const matchNiveau = selectedNiveaux.length === 0 || selectedNiveaux.includes(r.niveau);
         const matchMatiere = selectedMatieres.length === 0 || selectedMatieres.includes(r.matiere);
-        const matchCourse = selectedCourseFiles.length === 0 || selectedCourseFiles.includes(r.sourceFile ?? "");
         const matchKind = selectedKinds.length === 0 || selectedKinds.some((k) => matchesKind(r, k));
         const matchLangue = selectedLangues.length === 0 || selectedLangues.includes(langueOf(r));
-        return matchNiveau && matchMatiere && matchCourse && matchKind && matchLangue;
+        return matchNiveau && matchMatiere && matchKind && matchLangue;
       }),
-    [ressourcesEtab, selectedNiveaux, selectedMatieres, selectedCourseFiles, selectedKinds, selectedLangues]
+    [ressourcesEtab, selectedNiveaux, selectedMatieres, selectedKinds, selectedLangues]
   );
 
   const [limite, setLimite] = useState(PAR_PAGE);
   useEffect(() => setLimite(PAR_PAGE), [resultats]);
 
   const nbFiltres =
-    selectedNiveaux.length + selectedMatieres.length + selectedCourseFiles.length + selectedKinds.length + selectedEtabs.length + selectedLangues.length;
+    selectedNiveaux.length + selectedMatieres.length + selectedKinds.length + selectedEtabs.length + selectedLangues.length;
   const toutEffacer = () => {
     setSelectedNiveaux([]);
     setSelectedMatieres([]);
-    setSelectedCourseFiles([]);
     setSelectedKinds([]);
     setSelectedEtabs([]);
     setSelectedLangues([]);
@@ -321,29 +291,6 @@ export default function PageClient({
           </section>
         ) : null}
 
-        {canShowCourseFilters ? (
-          <section className="adv-filter card-surface adv-filter-wide" aria-labelledby="f-cours">
-            <div className="adv-filter-head">
-              <h2 id="f-cours">Cours</h2>
-              <button type="button" className="kind-chip" aria-pressed={selectedCourseFiles.length === 0} onClick={() => setSelectedCourseFiles([])}>
-                Tous
-              </button>
-            </div>
-            <div className="kind-filter">
-              {availableCourseFiles.map((entry) => (
-                <button
-                  key={entry.file}
-                  type="button"
-                  className="kind-chip"
-                  aria-pressed={selectedCourseFiles.includes(entry.file)}
-                  onClick={() => basculer(setSelectedCourseFiles, entry.file)}
-                >
-                  <FileText size="1em" aria-hidden="true" /> {entry.label}
-                </button>
-              ))}
-            </div>
-          </section>
-        ) : null}
       </div>
 
       <section className="section-head adv-results-head" aria-live="polite">
@@ -377,7 +324,7 @@ export default function PageClient({
         <div className="results-grid">
           {resultats.slice(0, limite).map((r, i) => (
             <ResourceCard
-              key={`${r.niveau}-${r.matiere}-${r.sourceFile ?? ""}-${r.titre}-${r.url}`}
+              key={`${r.niveau}-${r.matiere}-${r.url}`}
               resource={r}
               palette={getPalette(r.matiere, "matiere")}
               delay={Math.min(i % PAR_PAGE, 12) * 30}

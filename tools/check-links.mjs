@@ -6,7 +6,7 @@
 //   node tools/check-links.mjs --archives            vérifie aussi les ressources archivées
 //                                                    (pour savoir si un lien remarche)
 //   node tools/check-links.mjs --save-titles         enregistre le titre actuel des pages dans
-//                                                    « titrePage » quand il est absent
+//                                                    « titrePage » (catalogue.json) quand il est absent
 //   node tools/check-links.mjs --update-titles       idem, et remplace aussi les titres qui ont changé
 //                                                    (après avoir vérifié que les pages sont toujours bonnes)
 //   node tools/check-links.mjs --report liens.md     écrit aussi un rapport Markdown
@@ -26,7 +26,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { loadCatalog } from "./catalog.mjs";
+import { ecrireCatalogue, loadCatalog, lireCatalogue } from "./catalog.mjs";
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const args = process.argv.slice(2);
@@ -45,13 +45,9 @@ const CONCURRENCY = Number(argValue("--concurrency") ?? 8);
 const MAX_HTML_BYTES = 1_500_000;
 const USER_AGENT = "Mozilla/5.0 (compatible; EducLinkChecker/1.0; +verification de liens pedagogiques)";
 
-const resourcesDir = process.env.RESOURCES_DIR
-  ? path.resolve(process.env.RESOURCES_DIR)
-  : path.join(repoRoot, "Resources");
-
 /* ---------- Liens à vérifier (dédupliqués, avec leurs emplacements) ---------- */
 
-const { catalog, archived } = loadCatalog(resourcesDir);
+const { catalog, archived } = loadCatalog();
 /** url → [{ where, titre, archived, titrePage }] */
 const links = new Map();
 const add = (url, where, titre, titrePage, isArchived = false) => {
@@ -291,14 +287,11 @@ const results = await runPool([...links.keys()], check, CONCURRENCY);
 const titleChanges = [];
 /** Pages qui répondent mais dont on n'a pas pu lire le titre, alors qu'un titrePage est attendu. */
 const titleMissing = [];
-/** sourceFile → Map(url → titre à écrire) */
+/** url → titre à écrire dans catalogue.json */
 const toWrite = new Map();
 let withoutTitrePage = 0;
 
-const queueWrite = (where, url, title) => {
-  if (!toWrite.has(where)) toWrite.set(where, new Map());
-  toWrite.get(where).set(url, title);
-};
+const queueWrite = (where, url, title) => toWrite.set(url, title);
 
 for (const r of results) {
   const live = r.state === "ok" || r.state === "redirected";
@@ -337,52 +330,24 @@ for (const r of results) {
   }
 }
 
-/* ---------- Enregistrement des titres dans les JSON ---------- */
+/* ---------- Enregistrement des titres dans catalogue.json ---------- */
 
-/** Ajoute ou remplace une clé en la plaçant juste après « url » (lisibilité des JSON). */
-function withKey(obj, key, value) {
-  if (key in obj) return { ...obj, [key]: value };
-  const out = {};
-  for (const [k, v] of Object.entries(obj)) {
-    out[k] = v;
-    if (k === "url") out[key] = value;
-  }
-  if (!(key in out)) out[key] = value;
-  return out;
-}
-
-function writeTitles(sourceFile, titles) {
-  const file = path.join(resourcesDir, ...sourceFile.split("/"));
-  const raw = fs.readFileSync(file, "utf8");
-  const bom = raw.startsWith("﻿") ? "﻿" : "";
-  const eol = raw.includes("\r\n") ? "\r\n" : "\n";
-  const data = JSON.parse(raw.slice(bom.length));
-  let count = 0;
-
-  const visit = (list) =>
-    list.map((item) => {
-      if (!item || typeof item !== "object") return item;
-      let next = item;
-      const title = titles.get(typeof item.url === "string" ? item.url.trim().normalize("NFC") : "");
-      if (title && (updateTitles || !item.titrePage) && item.titrePage !== title) {
-        next = withKey(next, "titrePage", title);
-        count++;
-      }
-      if (Array.isArray(next.chapitre)) next = { ...next, chapitre: visit(next.chapitre) };
-      return next;
-    });
-
-  const updated = Array.isArray(data) ? visit(data) : { ...data, resources: visit(data.resources ?? []) };
-  if (count) {
-    const json = JSON.stringify(updated, null, 2).replace(/\n/g, eol);
-    fs.writeFileSync(file, bom + json + (/\r?\n$/.test(raw) ? eol : ""));
-  }
-  return count;
-}
-
+// Le fichier est réimporté dans la base au push (workflow « Synchronisation du catalogue »).
 let written = 0;
-if (saveTitles) {
-  for (const [sourceFile, titles] of toWrite) written += writeTitles(sourceFile, titles);
+if (saveTitles && toWrite.size) {
+  const data = lireCatalogue();
+  const maj = (item) => {
+    const title = toWrite.get(item.url);
+    if (title && (updateTitles || !item.titrePage) && item.titrePage !== title) {
+      item.titrePage = title;
+      written++;
+    }
+  };
+  for (const r of data.ressources) {
+    maj(r);
+    (r.parties ?? []).forEach(maj);
+  }
+  if (written) ecrireCatalogue(data);
 }
 
 /* ---------- Rapport ---------- */
@@ -427,8 +392,8 @@ md.push(`**Bilan :** ${summary}`, "");
 const tips = [];
 if (count("broken")) {
   tips.push(
-    'Pour retirer un lien cassé des applications sans le supprimer, ajoute "statut": "archive" ' +
-      '(et un "motif") à la ressource dans son fichier JSON.'
+    "Pour retirer un lien cassé des applications sans le supprimer, archive la ressource " +
+      "depuis la page /admin/ du site (avec un motif)."
   );
 }
 if (count("changed") && !updateTitles) {

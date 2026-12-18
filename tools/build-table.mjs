@@ -2,8 +2,8 @@
 // Génère RESSOURCES.md : le tableau de toutes les ressources publiées,
 // une ligne par matière, une colonne par niveau, un tableau par cycle.
 //
-// Le fichier est produit à partir de Resources/ : on ne le modifie pas à la main,
-// on modifie les JSON puis on relance (build-catalog.mjs le fait aussi).
+// Le fichier est produit à partir de catalogue.json (build-catalog.mjs le régénère aussi) :
+// on ne le modifie pas à la main.
 //
 // Usage (depuis la racine du dépôt) :
 //   node tools/build-table.mjs            écrit RESSOURCES.md
@@ -14,7 +14,6 @@ import { fileURLToPath } from "node:url";
 import { loadCatalog } from "./catalog.mjs";
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const resourcesDir = process.env.RESOURCES_DIR ? path.resolve(process.env.RESOURCES_DIR) : path.join(repoRoot, "Resources");
 const outFile = path.join(repoRoot, "RESSOURCES.md");
 
 const CYCLES = [
@@ -52,9 +51,8 @@ export function buildTable(resources, ordreNiveaux = []) {
   const lines = [
     "# Tableau des ressources",
     "",
-    "> Fichier généré à partir de `Resources/` par `node tools/build-table.mjs` (aussi lancé par",
-    "> `node tools/build-catalog.mjs`). **Ne pas le modifier à la main** : modifie les fichiers",
-    "> `Resources/<Niveau>/<Matière>/cours*.json`, puis relance la commande.",
+    "> Fichier généré à partir de `catalogue.json` par `node tools/build-catalog.mjs`.",
+    "> **Ne pas le modifier à la main** : les ressources s'ajoutent depuis la page /admin/ du site.",
     "",
     "**Version filtrable** (cours complets, exercices, ressources, vidéos ; par cycle) : page « Tableau » du site,",
     "[info-theo.github.io/Education/tableau/](https://info-theo.github.io/Education/tableau/).",
@@ -110,7 +108,7 @@ export function buildTable(resources, ordreNiveaux = []) {
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const { catalog } = loadCatalog(resourcesDir);
+  const { catalog } = loadCatalog();
   const md = buildTable(catalog.resources, catalog.ordreNiveaux);
   if (process.argv.includes("--check")) {
     const current = fs.existsSync(outFile) ? fs.readFileSync(outFile, "utf8").replace(/\r\n/g, "\n") : "";

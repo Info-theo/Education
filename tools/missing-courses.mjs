@@ -14,7 +14,6 @@ import { fileURLToPath } from "node:url";
 import { loadCatalog } from "./catalog.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const resourcesDir = process.env.RESOURCES_DIR || path.join(root, "Resources");
 const outFile = path.resolve(process.argv[2] || path.join(root, "cours-manquants.txt"));
 
 /* ---------- Matières attendues (programme simplifié) ---------- */
@@ -64,7 +63,7 @@ const ATTENDU = {
 
 /* ---------- Comptage ---------- */
 
-const { catalog } = loadCatalog(resourcesDir);
+const { catalog } = loadCatalog();
 const estVraiCours = (r) => r.nature === "cours" && r.type !== "video";
 
 /** compte[niveau][matière] = { cours, exercices, videos, autres } */
@@ -90,13 +89,13 @@ const niveaux = [...catalog.ordreNiveaux, ...Object.keys(compte).filter((n) => !
 const date = new Date().toLocaleDateString("fr-FR");
 const lignes = [
   "COURS MANQUANTS",
-  `Généré le ${date} par tools/missing-courses.mjs à partir de Resources/.`,
+  `Généré le ${date} par tools/missing-courses.mjs à partir de catalogue.json.`,
   "",
   "Une matière n'est couverte que si elle a au moins un vrai cours (nature « cours », page ou",
   "document, hors vidéo). Les exercices seuls, les vidéos et les ressources générales (Lumni…)",
   "ne comptent pas comme un cours. « ressource » = vidéos ou site général (Lumni, BBC, simulations…).",
   "Matières attendues : programme simplifié (tronc commun + spécialités les plus courantes).",
-  "Pour ajouter un cours : Resources/<Niveau>/<Matière>/cours.json",
+  "Pour ajouter un cours : page /admin/ du site.",
   "",
 ];
 

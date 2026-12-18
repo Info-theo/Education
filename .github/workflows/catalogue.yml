@@ -1,0 +1,110 @@
+# Synchronisation entre la base Supabase (la source, modifiée depuis /admin/) et catalogue.json.
+#
+#  * export (chaque nuit, ou à la main) : la base est exportée dans catalogue.json ; s'il y a
+#    du changement, le fichier est commité (avec catalog.json de Flutter et RESSOURCES.md),
+#    puis GitHub Pages est redéployé.
+#  * import (push qui modifie catalogue.json) : une modification faite dans le fichier
+#    (ajout en masse, correction) est envoyée dans la base. Par sécurité, l'import n'a lieu
+#    que si la base n'a pas changé depuis la version précédente du fichier ; sinon, lance
+#    d'abord l'export, récupère-le (git pull), puis refais ta modification.
+#
+# Prérequis, dans Settings → Secrets and variables → Actions :
+#   SUPABASE_DB_URL     chaîne de connexion « Session pooler » de Supabase, mot de passe compris.
+#                       Sans ce secret, le workflow ne fait rien.
+#   VERCEL_DEPLOY_HOOK  (facultatif) Deploy Hook Vercel, appelé après un import.
+name: Synchronisation du catalogue
+
+on:
+  schedule:
+    - cron: "30 2 * * *" # chaque nuit à 2 h 30 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - catalogue.json
+
+concurrency:
+  group: catalogue
+  cancel-in-progress: false
+
+jobs:
+  export:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: write
+    env:
+      SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Exporter la base
+        id: export
+        run: |
+          if [ -z "$SUPABASE_DB_URL" ]; then
+            echo "::warning::Secret SUPABASE_DB_URL absent : rien à exporter."
+            exit 0
+          fi
+          node tools/base-vers-catalogue.mjs --resume "$RUNNER_TEMP/resume.txt"
+          if git diff --quiet -- catalogue.json; then
+            echo "Aucun changement."
+          else
+            node tools/build-catalog.mjs --quiet
+            echo "change=oui" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commiter et redéployer GitHub Pages
+        if: steps.export.outputs.change == 'oui'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalogue.json Flutter_app/assets/catalog.json RESSOURCES.md
+          git commit -F "$RUNNER_TEMP/resume.txt"
+          git push
+          gh workflow run pages.yml --ref main
+
+  import:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+      VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Importer catalogue.json dans la base
+        run: |
+          if [ -z "$SUPABASE_DB_URL" ]; then
+            echo "::warning::Secret SUPABASE_DB_URL absent : base non mise à jour."
+            exit 0
+          fi
+          node tools/build-catalog.mjs --check --quiet
+          avant="${{ github.event.before }}"
+          if git cat-file -e "$avant:catalogue.json" 2>/dev/null; then
+            git show "$avant:catalogue.json" > "$RUNNER_TEMP/precedent.json"
+            # La base doit être identique à la version précédente du fichier.
+            node tools/base-vers-catalogue.mjs --comparer "$RUNNER_TEMP/precedent.json"
+            node tools/catalogue-vers-sql.mjs "$RUNNER_TEMP/import.sql" --supprimer
+          else
+            # Premier import : on ajoute et met à jour, sans rien supprimer.
+            node tools/catalogue-vers-sql.mjs "$RUNNER_TEMP/import.sql"
+          fi
+          psql "$SUPABASE_DB_URL" --quiet --no-psqlrc -v ON_ERROR_STOP=1 -f "$RUNNER_TEMP/import.sql"
+
+      - name: Redéployer le site Vercel
+        if: env.VERCEL_DEPLOY_HOOK != '' && env.SUPABASE_DB_URL != ''
+        run: curl -fsS -X POST "$VERCEL_DEPLOY_HOOK" > /dev/null
