@@ -991,6 +991,19 @@ button {
   color: var(--muted);
 }
 
+.autres-section {
+  margin-top: 32px;
+}
+
+.autres-section h2 {
+  margin: 0 0 8px;
+  font-size: 1.25rem;
+}
+
+.autres-section .thanks-list {
+  margin-top: 12px;
+}
+
 .thanks-note {
   font-size: 0.9rem;
   color: var(--muted);
@@ -2263,5 +2276,12 @@ svg.lucide-search-x {
 @media (min-width: 1221px) {
   .topnav a {
     padding: 8px 10px;
+  }
+}
+
+/* Avec le menu complet, le logo seul : le bandeau (1180 px au plus) garde les liens sur une ligne. */
+@media (min-width: 1221px) {
+  .topbar .brand-name {
+    display: none;
   }
 }

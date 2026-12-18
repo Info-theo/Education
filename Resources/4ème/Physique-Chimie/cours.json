@@ -38,5 +38,21 @@
     "source": "Ptable",
     "url": "https://ptable.com/?lang=fr",
     "titrePage": "Tableau Périodique - Ptable"
+  },
+  {
+    "titre": "Exercices de physique-chimie de 4e",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Physique chimie au collège (forge des communs numériques éducatifs)",
+    "url": "https://jenniferneant.forge.apps.education.fr/pc/exercices-4e/",
+    "titrePage": "4e Exercices de physique chimie - Physique chimie au collège"
+  },
+  {
+    "titre": "MolécuLearn : lire et écrire les formules chimiques",
+    "type": "link",
+    "nature": "exercices",
+    "source": "MolécuLearn (forge des communs numériques éducatifs)",
+    "url": "https://moleculearn-9b2b46.forge.apps.education.fr/",
+    "titrePage": "MolécuLearn — Chimie 4e"
   }
 ]

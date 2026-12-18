@@ -13,6 +13,7 @@ const LIENS = [
   { href: "/etablissements/", label: "Établissements" },
   { href: "/avance/", label: "Recherche avancée" },
   { href: "/tableau/", label: "Tableau" },
+  { href: "/autres-ressources/", label: "Autres ressources" },
   { href: "/remerciements/", label: "Remerciements" },
 ];
 

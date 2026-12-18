@@ -40,5 +40,13 @@
     "source": "ENS de Lyon",
     "url": "https://planet-terre.ens-lyon.fr/",
     "titrePage": "Accueil : ressources scientifiques pour l'enseignement des sciences de la Terre — Planet-Terre"
+  },
+  {
+    "titre": "Exercices sur les brassages génétiques (spécialité)",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Exercices de génétique (forge des communs numériques éducatifs)",
+    "url": "https://projets_job.forge.apps.education.fr/exercices-de-genetique/",
+    "titrePage": "Accueil - Exercices de génétique"
   }
 ]

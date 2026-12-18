@@ -15,5 +15,61 @@
     "source": "Lumni (France Télévisions)",
     "url": "https://www.lumni.fr/lycee/terminale/nsi",
     "titrePage": "Numérique et sciences informatiques en Terminale | Lumni"
+  },
+  {
+    "titre": "NSI Saint-Aspais Terminale",
+    "type": "link",
+    "nature": "cours",
+    "source": "NSI Saint-Aspais (forge des communs numériques éducatifs)",
+    "url": "https://mcoilhac.forge.apps.education.fr/term/",
+    "titrePage": "🏡 Accueil - NSI Saint-Aspais Terminale"
+  },
+  {
+    "titre": "Cours de NSI en Terminale (structures, algorithmique, bases de données)",
+    "type": "link",
+    "nature": "cours",
+    "source": "Cours NSI (forge des communs numériques éducatifs)",
+    "url": "https://cours-nsi.forge.apps.education.fr/terminale/",
+    "titrePage": "Terminale NSI"
+  },
+  {
+    "titre": "NSI Terminale - Lycée Clemenceau, Nantes",
+    "type": "link",
+    "nature": "cours",
+    "source": "Lycée Clemenceau (forge des communs numériques éducatifs)",
+    "url": "https://nsi-clemenceau.forge.apps.education.fr/nsi-terminale/",
+    "titrePage": "🏫 Accueil - NSI Terminale - Lycée Clemenceau, Nantes"
+  },
+  {
+    "titre": "NSI Terminale - Lycée Jaufré Rudel, Blaye",
+    "type": "link",
+    "nature": "cours",
+    "source": "Lycée Jaufré Rudel (forge des communs numériques éducatifs)",
+    "url": "https://nsi-rudel-blaye.forge.apps.education.fr/terminal-nsi/",
+    "titrePage": "🏡 Accueil - Cours de Terminal NSI à Jaufré Rudel, Blaye"
+  },
+  {
+    "titre": "QCM de NSI de Terminale par thème",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Projets QCM (forge des communs numériques éducatifs)",
+    "url": "https://projets-qcm.forge.apps.education.fr/qcm-nsi-terminale/",
+    "titrePage": "🏡 Accueil - QCM NSI Terminale"
+  },
+  {
+    "titre": "Annales de NSI classées par thème, avec corrigés",
+    "type": "link",
+    "nature": "exercices",
+    "source": "AEIF (forge des communs numériques éducatifs)",
+    "url": "https://aeif.forge.apps.education.fr/annales-nsi-par-themes/",
+    "titrePage": "🏡 Accueil - Annales NSI par thèmes"
+  },
+  {
+    "titre": "CodEx : exercices de programmation Python corrigés",
+    "type": "link",
+    "nature": "exercices",
+    "source": "CodEx (forge des communs numériques éducatifs)",
+    "url": "https://codex.forge.apps.education.fr/",
+    "titrePage": "CodEx : le code par les exercices"
   }
 ]

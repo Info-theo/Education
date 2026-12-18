@@ -6,5 +6,13 @@
     "source": "Lumni (France Télévisions)",
     "url": "https://www.lumni.fr/lycee/seconde/sciences-numeriques-et-technologie",
     "titrePage": "SNT en Seconde - Révisions & vidéos | Lumni"
+  },
+  {
+    "titre": "SNT en Seconde",
+    "type": "link",
+    "nature": "cours",
+    "source": "Physique-Chimie et SNT (forge des communs numériques éducatifs)",
+    "url": "https://fabiengoudemand.forge.apps.education.fr/physique-chimie/pages/snt/index.html",
+    "titrePage": "SNT — Cours, activités et ressources — Physique-Chimie"
   }
 ]

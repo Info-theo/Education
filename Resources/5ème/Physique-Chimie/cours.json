@@ -30,5 +30,21 @@
     "source": "PhET (Université du Colorado)",
     "url": "https://phet.colorado.edu/fr/",
     "titrePage": "PhET: Des simulations gratuites en physique, chimie, biologie, sciences de la Terre et mathématiques | PhET Simulations"
+  },
+  {
+    "titre": "Exercices de physique-chimie de 5e",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Physique chimie au collège (forge des communs numériques éducatifs)",
+    "url": "https://jenniferneant.forge.apps.education.fr/pc/exercices-5e/",
+    "titrePage": "5e Exercices de physique chimie - Physique chimie au collège"
+  },
+  {
+    "titre": "Circuits électriques : associer montages et schémas",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Circuits électriques 5e (forge des communs numériques éducatifs)",
+    "url": "https://veilleurthierry.forge.apps.education.fr/circuits-electriques-5e/",
+    "titrePage": "Circuits électriques — 5e"
   }
 ]

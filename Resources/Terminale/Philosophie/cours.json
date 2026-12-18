@@ -30,5 +30,13 @@
     "source": "France Culture",
     "url": "https://www.radiofrance.fr/franceculture/podcasts/les-chemins-de-la-philosophie",
     "titrePage": "Les Chemins de la philosophie en podcast sur France Culture"
+  },
+  {
+    "titre": "OPALE : encyclopédie de philosophie libre (notions, auteurs, méthode)",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Philo lycée (forge des communs numériques éducatifs)",
+    "url": "https://philo-lycee.forge.apps.education.fr/opale/",
+    "titrePage": "OPALE - Encyclopédie philosophique"
   }
 ]

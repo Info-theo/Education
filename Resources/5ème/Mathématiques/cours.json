@@ -78,5 +78,21 @@
     "source": "jaicompris.com",
     "url": "https://jaicompris.com/lycee/math/cinquieme.php",
     "titrePage": "cinquième - Cours et exercices de Mathématiques - collège"
+  },
+  {
+    "titre": "Cours de maths de 5e - Victoire Hérin",
+    "type": "link",
+    "nature": "cours",
+    "source": "Victoire Hérin (forge des communs numériques éducatifs)",
+    "url": "https://vimaths.forge.apps.education.fr/cours/5e/5e/",
+    "titrePage": "Cours de 5ᵉ - Cours de Victoire Hérin"
+  },
+  {
+    "titre": "Auto5ème : automatismes et tables de multiplication",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Philippe Auria (forge des communs numériques éducatifs)",
+    "url": "https://auriaphilippe.forge.apps.education.fr/Automatismes_5eme/",
+    "titrePage": "Auto5ème · S'entraîner aux automatismes et aux tables en 5ème"
   }
 ]

@@ -173,5 +173,37 @@
     "source": "jaicompris.com",
     "url": "https://jaicompris.com/lycee/math/terminaleS-math-sujet-bac.php",
     "titrePage": "Corrigés Sujets de bac - Terminale spécialité mathématique"
+  },
+  {
+    "titre": "Spécialité maths et maths expertes en Terminale",
+    "type": "link",
+    "nature": "cours",
+    "source": "Mathématiques Terminale (forge des communs numériques éducatifs)",
+    "url": "https://delphine-nunez.forge.apps.education.fr/maths-terminales/",
+    "titrePage": "🏡 Accueil - Mathématiques"
+  },
+  {
+    "titre": "QCM de spécialité maths par chapitre",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Projets QCM (forge des communs numériques éducatifs)",
+    "url": "https://projets-qcm.forge.apps.education.fr/qcm-maths-terminale/",
+    "titrePage": "🏡 Accueil - QCM Spécialité Maths Terminale"
+  },
+  {
+    "titre": "TVI et dichotomie : exercices type bac corrigés",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Fiches de spécialité maths (forge des communs numériques éducatifs)",
+    "url": "https://chretienmathieu.forge.apps.education.fr/tvi-et-dichotomie-exercices-et-simulateur/",
+    "titrePage": "Fiche d’exercices : TVI et dichotomie – Terminale spé maths"
+  },
+  {
+    "titre": "Loi de Bernoulli et loi binomiale : autoévaluation",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Fiches de spécialité maths (forge des communs numériques éducatifs)",
+    "url": "https://chretienmathieu.forge.apps.education.fr/loi-de-bernoulli-et-loi-binomiale/",
+    "titrePage": "Autoévaluation – Loi binomiale (Terminale spécialité)"
   }
 ]

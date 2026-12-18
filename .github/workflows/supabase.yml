@@ -1,0 +1,68 @@
+# Met à jour la base Supabase à chaque modification du catalogue (dossier Resources/).
+#
+# Prérequis (une seule fois), dans Settings → Secrets and variables → Actions :
+#   SUPABASE_DB_URL     chaîne de connexion « Session pooler » de Supabase (bouton Connect),
+#                       mot de passe compris. Sans ce secret, le workflow ne fait rien.
+#   VERCEL_DEPLOY_HOOK  (facultatif) adresse d'un Deploy Hook Vercel : le site est redéployé
+#                       une fois la base à jour, au lieu d'attendre le rafraîchissement horaire.
+#
+# Le script SQL est rejouable et s'exécute dans une transaction : en cas d'erreur, rien n'est écrit.
+# Il ajoute et met à jour les ressources, sans toucher aux notes, favoris ni suggestions.
+name: Mise à jour de la base Supabase
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "Resources/**"
+      - "tools/export-supabase.mjs"
+      - "tools/catalog.mjs"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: supabase
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+      VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+    steps:
+      - name: Vérifier la configuration
+        id: config
+        run: |
+          if [ -z "$SUPABASE_DB_URL" ]; then
+            echo "::warning::Secret SUPABASE_DB_URL absent : base non mise à jour."
+            echo "pret=non" >> "$GITHUB_OUTPUT"
+          else
+            echo "pret=oui" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.config.outputs.pret == 'oui'
+
+      - uses: actions/setup-node@v4
+        if: steps.config.outputs.pret == 'oui'
+        with:
+          node-version: 20
+
+      - name: Valider les ressources
+        if: steps.config.outputs.pret == 'oui'
+        run: node tools/build-catalog.mjs --check --quiet
+
+      - name: Générer le script d'import
+        if: steps.config.outputs.pret == 'oui'
+        run: node tools/export-supabase.mjs supabase/seed.sql
+
+      - name: Importer dans Supabase
+        if: steps.config.outputs.pret == 'oui'
+        run: psql "$SUPABASE_DB_URL" --quiet --no-psqlrc -v ON_ERROR_STOP=1 -f supabase/seed.sql
+
+      - name: Redéployer le site Vercel
+        if: steps.config.outputs.pret == 'oui' && env.VERCEL_DEPLOY_HOOK != ''
+        run: curl -fsS -X POST "$VERCEL_DEPLOY_HOOK" > /dev/null

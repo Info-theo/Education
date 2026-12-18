@@ -30,5 +30,13 @@
     "source": "Lumni (France Télévisions)",
     "url": "https://www.lumni.fr/lycee/premiere/stmg",
     "titrePage": "Sciences et technologies du management et de la gestion en Première - Révisions & vidéos | Lumni"
+  },
+  {
+    "titre": "STI2D : révisions sur l'éco-conception (fiches, quiz, calculs)",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Révisions STI2D (forge des communs numériques éducatifs)",
+    "url": "https://soupremanienrony.forge.apps.education.fr/revisions-eco-conception-sti2d-2/",
+    "titrePage": "Révisions Éco-conception"
   }
 ]

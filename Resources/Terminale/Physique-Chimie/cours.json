@@ -54,5 +54,21 @@
     "source": "Automaths (Les maths au quotidien)",
     "url": "https://maths-au-quotidien.fr/automaths/#/notions/physique",
     "titrePage": "Automaths"
+  },
+  {
+    "titre": "Physique-chimie en Terminale",
+    "type": "link",
+    "nature": "cours",
+    "source": "Physique-Chimie et SNT (forge des communs numériques éducatifs)",
+    "url": "https://fabiengoudemand.forge.apps.education.fr/physique-chimie/pages/terminale/index.html",
+    "titrePage": "Physique-Chimie Terminale — Cours, TP et exercices corrigés"
+  },
+  {
+    "titre": "Animations de physique-chimie de la Seconde à la Terminale",
+    "type": "link",
+    "nature": "ressource",
+    "source": "Animations scientifiques (forge des communs numériques éducatifs)",
+    "url": "https://tlaurent.forge.apps.education.fr/animations/",
+    "titrePage": "Animations scientifiques"
   }
 ]

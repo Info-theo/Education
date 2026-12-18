@@ -21,6 +21,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     page("/etablissements/", 0.7),
     page("/avance/", 0.6),
     page("/tableau/", 0.5),
+    page("/autres-ressources/", 0.4, "monthly"),
     page("/remerciements/", 0.3, "monthly"),
     page("/suggerer/", 0.3, "monthly"),
     ...niveaux.map((n) => page(niveauHref(n), 0.9)),

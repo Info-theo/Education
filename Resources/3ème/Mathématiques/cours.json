@@ -94,5 +94,37 @@
     "source": "Wonderwomath",
     "url": "https://www.wonderwomath.fr/course-category/troisieme/",
     "titrePage": "Troisième - Wonderwomath"
+  },
+  {
+    "titre": "Révisions du brevet : fonctions",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Révisions 3e (forge des communs numériques éducatifs)",
+    "url": "https://vienothauger.forge.apps.education.fr/fonctions-3eme/",
+    "titrePage": "Révisions fonctions 3e"
+  },
+  {
+    "titre": "Révisions du brevet : fractions",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Révisions 3e (forge des communs numériques éducatifs)",
+    "url": "https://vienothauger.forge.apps.education.fr/fractions-3eme/",
+    "titrePage": "Révisions fractions 3e"
+  },
+  {
+    "titre": "Révisions du brevet : théorème de Thalès",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Révisions 3e (forge des communs numériques éducatifs)",
+    "url": "https://vienothauger.forge.apps.education.fr/thales-3eme/",
+    "titrePage": "Révisions Thalès 3e"
+  },
+  {
+    "titre": "Équations en mission : 10 problèmes à mettre en équation",
+    "type": "link",
+    "nature": "exercices",
+    "source": "3e (forge des communs numériques éducatifs)",
+    "url": "https://3eme.forge.apps.education.fr/equations-en-mission/",
+    "titrePage": "Équations en mission"
   }
 ]

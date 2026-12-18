@@ -38,5 +38,29 @@
     "source": "Ptable",
     "url": "https://ptable.com/?lang=fr",
     "titrePage": "Tableau Périodique - Ptable"
+  },
+  {
+    "titre": "Exercices de physique-chimie de 3e",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Physique chimie au collège (forge des communs numériques éducatifs)",
+    "url": "https://jenniferneant.forge.apps.education.fr/pc/exercices-3e/",
+    "titrePage": "3e Exercices de physique chimie - Physique chimie au collège"
+  },
+  {
+    "titre": "ChiPhyMie : réviser la physique-chimie du brevet",
+    "type": "link",
+    "nature": "exercices",
+    "source": "ChiPhyMie (forge des communs numériques éducatifs)",
+    "url": "https://chiphymie.forge.apps.education.fr/eleves/",
+    "titrePage": "ChiPhyMie (bêta) – Bien révisé, bien joué !"
+  },
+  {
+    "titre": "Annales du brevet de physique-chimie avec corrections",
+    "type": "link",
+    "nature": "exercices",
+    "source": "DNB Physique-Chimie (forge des communs numériques éducatifs)",
+    "url": "https://dnb-sciences-physiques.forge.apps.education.fr/",
+    "titrePage": "DNB Physique-Chimie"
   }
 ]

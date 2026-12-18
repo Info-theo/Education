@@ -54,5 +54,29 @@
     "source": "jaicompris.com",
     "url": "https://jaicompris.com/lycee/math/sixieme.php",
     "titrePage": "sixième - Cours et exercices de Mathématiques - collège"
+  },
+  {
+    "titre": "Cours de maths de 6e - Victoire Hérin",
+    "type": "link",
+    "nature": "cours",
+    "source": "Victoire Hérin (forge des communs numériques éducatifs)",
+    "url": "https://vimaths.forge.apps.education.fr/cours/6e/6e/",
+    "titrePage": "Cours de 6ᵉ - Cours de Victoire Hérin"
+  },
+  {
+    "titre": "Auto6ème : automatismes et tables de multiplication",
+    "type": "link",
+    "nature": "exercices",
+    "source": "Philippe Auria (forge des communs numériques éducatifs)",
+    "url": "https://auriaphilippe.forge.apps.education.fr/Automatismes_6eme/",
+    "titrePage": "Auto6ème · S'entraîner aux automatismes et aux tables en 6ème"
+  },
+  {
+    "titre": "ProportiMath : la proportionnalité en 6e (leçons et exercices)",
+    "type": "link",
+    "nature": "exercices",
+    "source": "ProportiMath (forge des communs numériques éducatifs)",
+    "url": "https://gaunardemmanuel.forge.apps.education.fr/proportimath/",
+    "titrePage": "ProportiMath — la proportionnalité en 6e"
   }
 ]
