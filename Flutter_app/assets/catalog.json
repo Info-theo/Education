@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T20:13:24.640Z",
+  "generatedAt": "2026-12-20T20:39:29.802Z",
   "ordreNiveaux": [
     "CP",
     "CE1",
@@ -5841,6 +5841,20 @@
       "niveau": "Seconde",
       "matiere": "SVT",
       "chapitre": "",
+      "titre": "Cours de SVT en Seconde, séance par séance (SVT au lycée, Mme Marquet et M. Viora)",
+      "type": "link",
+      "nature": "cours",
+      "source": "SVT au lycée (Mme Marquet et M. Viora)",
+      "url": "https://svtlyceedevienne.com/seconde/",
+      "langue": "fr",
+      "titrePage": "Seconde – SVT au lycée",
+      "sourceFile": "Seconde/SVT",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "Seconde",
+      "matiere": "SVT",
+      "chapitre": "",
       "titre": "Playlist de Seconde SVT",
       "type": "video",
       "nature": "cours",
@@ -6053,6 +6067,20 @@
       "url": "https://www.vivelessvt.com/lycee/enseignement-scientifique-en-1ere/",
       "langue": "fr",
       "titrePage": "Enseignement scientifique en classe de 1ère - Programme et cours en ligne",
+      "sourceFile": "Première/Enseignement scientifique",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "Première",
+      "matiere": "Enseignement scientifique",
+      "chapitre": "",
+      "titre": "Cours d'enseignement scientifique en Première, partie SVT (SVT au lycée)",
+      "type": "link",
+      "nature": "cours",
+      "source": "SVT au lycée (Mme Marquet et M. Viora)",
+      "url": "https://svtlyceedevienne.com/1ere-tronc-commun/",
+      "langue": "fr",
+      "titrePage": "1ere Ens. Scientifique – SVT au lycée",
       "sourceFile": "Première/Enseignement scientifique",
       "courseLabel": "cours"
     },
@@ -7269,6 +7297,20 @@
       "niveau": "Première",
       "matiere": "SVT",
       "chapitre": "",
+      "titre": "Cours de spécialité SVT en Première (SVT au lycée, Mme Marquet et M. Viora)",
+      "type": "link",
+      "nature": "cours",
+      "source": "SVT au lycée (Mme Marquet et M. Viora)",
+      "url": "https://svtlyceedevienne.com/1ere-specialite/",
+      "langue": "fr",
+      "titrePage": "1ere Spé. SVT – SVT au lycée",
+      "sourceFile": "Première/SVT",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "Première",
+      "matiere": "SVT",
+      "chapitre": "",
       "titre": "Cours de spécialité SVT en Première (Vive les SVT)",
       "type": "link",
       "nature": "cours",
@@ -7503,6 +7545,20 @@
       "url": "https://www.vivelessvt.com/lycee/enseignement-scientifique-en-terminale/",
       "langue": "fr",
       "titrePage": "Enseignement scientifique en classe de Terminale",
+      "sourceFile": "Terminale/Enseignement scientifique",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "Terminale",
+      "matiere": "Enseignement scientifique",
+      "chapitre": "",
+      "titre": "Cours d'enseignement scientifique en Terminale, partie SVT (SVT au lycée)",
+      "type": "link",
+      "nature": "cours",
+      "source": "SVT au lycée (Mme Marquet et M. Viora)",
+      "url": "https://svtlyceedevienne.com/term-ens-scientifique/",
+      "langue": "fr",
+      "titrePage": "Term Ens. Scientifique – SVT au lycée",
       "sourceFile": "Terminale/Enseignement scientifique",
       "courseLabel": "cours"
     },
@@ -8753,6 +8809,20 @@
       "langue": "fr",
       "titrePage": "SES en Terminale - Révisions & vidéos | Lumni",
       "sourceFile": "Terminale/SES",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "Terminale",
+      "matiere": "SVT",
+      "chapitre": "",
+      "titre": "Cours de spécialité SVT en Terminale (SVT au lycée, Mme Marquet et M. Viora)",
+      "type": "link",
+      "nature": "cours",
+      "source": "SVT au lycée (Mme Marquet et M. Viora)",
+      "url": "https://svtlyceedevienne.com/spe-svt-terminale/",
+      "langue": "fr",
+      "titrePage": "Spé SVT terminale – SVT au lycée",
+      "sourceFile": "Terminale/SVT",
       "courseLabel": "cours"
     },
     {

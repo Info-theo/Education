@@ -1431,6 +1431,10 @@
       "url": "https://hal.science/"
     },
     {
+      "nom": "SVT au lycée (Mme Marquet et M. Viora)",
+      "url": "https://svtlyceedevienne.com/"
+    },
+    {
       "nom": "T'as qui en Histoire ? (Stéphane Genêt)",
       "url": "https://podcast.ausha.co/"
     },
@@ -4878,6 +4882,71 @@
         {
           "niveau": "3ème",
           "matiere": "SVT"
+        }
+      ]
+    },
+    {
+      "url": "https://svtlyceedevienne.com/1ere-specialite/",
+      "titre": "Cours de spécialité SVT en Première (SVT au lycée, Mme Marquet et M. Viora)",
+      "nature": "cours",
+      "source": "SVT au lycée (Mme Marquet et M. Viora)",
+      "titrePage": "1ere Spé. SVT – SVT au lycée",
+      "classements": [
+        {
+          "niveau": "Première",
+          "matiere": "SVT"
+        }
+      ]
+    },
+    {
+      "url": "https://svtlyceedevienne.com/1ere-tronc-commun/",
+      "titre": "Cours d'enseignement scientifique en Première, partie SVT (SVT au lycée)",
+      "nature": "cours",
+      "source": "SVT au lycée (Mme Marquet et M. Viora)",
+      "titrePage": "1ere Ens. Scientifique – SVT au lycée",
+      "classements": [
+        {
+          "niveau": "Première",
+          "matiere": "Enseignement scientifique"
+        }
+      ]
+    },
+    {
+      "url": "https://svtlyceedevienne.com/seconde/",
+      "titre": "Cours de SVT en Seconde, séance par séance (SVT au lycée, Mme Marquet et M. Viora)",
+      "nature": "cours",
+      "source": "SVT au lycée (Mme Marquet et M. Viora)",
+      "titrePage": "Seconde – SVT au lycée",
+      "classements": [
+        {
+          "niveau": "Seconde",
+          "matiere": "SVT"
+        }
+      ]
+    },
+    {
+      "url": "https://svtlyceedevienne.com/spe-svt-terminale/",
+      "titre": "Cours de spécialité SVT en Terminale (SVT au lycée, Mme Marquet et M. Viora)",
+      "nature": "cours",
+      "source": "SVT au lycée (Mme Marquet et M. Viora)",
+      "titrePage": "Spé SVT terminale – SVT au lycée",
+      "classements": [
+        {
+          "niveau": "Terminale",
+          "matiere": "SVT"
+        }
+      ]
+    },
+    {
+      "url": "https://svtlyceedevienne.com/term-ens-scientifique/",
+      "titre": "Cours d'enseignement scientifique en Terminale, partie SVT (SVT au lycée)",
+      "nature": "cours",
+      "source": "SVT au lycée (Mme Marquet et M. Viora)",
+      "titrePage": "Term Ens. Scientifique – SVT au lycée",
+      "classements": [
+        {
+          "niveau": "Terminale",
+          "matiere": "Enseignement scientifique"
         }
       ]
     },

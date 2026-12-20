@@ -10,6 +10,8 @@
 //   node tools/decouvrir-sources.mjs --min 2            ne garde que les sites cités par au moins 2 sites
 //   node tools/decouvrir-sources.mjs --top 200          nombre de sites trouvés à visiter pour leur titre
 //   node tools/decouvrir-sources.mjs --sortie fichier.md
+//   node tools/decouvrir-sources.mjs --depuis e944991   ne lit que les ressources ajoutées depuis ce commit
+//                                                    (les sites de tout le catalogue restent écartés)
 //
 // Étapes :
 //   1. chaque page du catalogue est téléchargée et ses liens vers d'autres sites sont relevés ;
@@ -24,6 +26,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { execFileSync } from "node:child_process";
 import { lireCatalogue } from "./catalog.mjs";
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -89,6 +92,14 @@ const EXCLUS = [
   "mitpress.mit.edu", "cambridge.org", "springer.com", "wiley.com", "oreilly.com",
   // Pages internes d'universités (connexion, services) et concours
   "canvas.stanford.edu", "oae.stanford.edu", "piazza.com", "gradescope.com", "edstem.org", "moodle.org",
+  // Dictionnaires et correcteurs (outils, pas des cours)
+  "lerobert.com", "larousse.fr", "littre.org", "cnrtl.fr", "atilf.fr", "lalanguefrancaise.com", "reverso.net",
+  "bescherelle.com", "scribens.fr", "languagetool.org", "bonpatron.com", "scribbr.fr", "projet-voltaire.fr", "lingolia.com",
+  // Soutien scolaire payant ou à moitié payant
+  "kartable.fr", "maxicours.com", "digischool.fr", "schoolmouv.fr", "groupe-reussite.fr", "pass-education.fr",
+  "superprof.fr", "acadomia.fr", "completude.com", "studocu.com", "ladissertation.com",
+  // Services techniques (bandeaux cookies, anti-robots)
+  "cookieyes.com", "techaro.lol", "axeptio.eu", "didomi.io", "onetrust.com", "tarteaucitron.io",
 ];
 
 /** Titres qui signalent une page sans contenu : connexion, erreur, site en panne. */
@@ -213,8 +224,14 @@ async function enParallele(elements, n, etiquette, travail) {
 
 const catalogue = lireCatalogue();
 const ressources = catalogue.ressources ?? [];
-const urlsCatalogue = [...new Set(ressources.flatMap((r) => [r.url, ...(r.chapitre && Array.isArray(r.chapitre) ? r.chapitre.map((c) => c.url) : [])]).filter((u) => /^https?:\/\//.test(u ?? "")))];
-const hotesCatalogue = new Set(urlsCatalogue.map(hoteDe));
+const adresses = (liste) => [...new Set(liste.flatMap((r) => [r.url, ...(r.parties ?? []).map((p) => p.url)]).filter((u) => /^https?:\/\//.test(u ?? "")))];
+const DEPUIS = argValue("--depuis");
+const anciennes = DEPUIS
+  ? new Set(JSON.parse(execFileSync("git", ["show", `${DEPUIS}:catalogue.json`], { cwd: repoRoot, maxBuffer: 1e8 }).toString()).ressources.map((r) => r.url))
+  : null;
+const urlsCatalogue = adresses(anciennes ? ressources.filter((r) => !anciennes.has(r.url)) : ressources);
+const hotesCatalogue = new Set(adresses(ressources).map(hoteDe));
+if (anciennes) console.error(`Ressources ajoutées depuis ${DEPUIS} : ${ressources.length - anciennes.size}.`);
 // Les sites hébergés sur une plateforme partagée (forge, github.io…) sont distincts par sous-domaine ;
 // on garde donc l'hôte complet comme identité d'un site.
 console.error(`${urlsCatalogue.length} pages du catalogue, ${hotesCatalogue.size} sites.`);
