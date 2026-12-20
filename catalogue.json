@@ -888,12 +888,20 @@
       "url": "https://www.afterclasse.fr/"
     },
     {
+      "nom": "Allemand facile",
+      "url": "https://www.allemandfacile.com/"
+    },
+    {
       "nom": "anglaisfacile.com",
       "url": "https://www.anglaisfacile.com/"
     },
     {
       "nom": "Animations scientifiques (forge des communs numériques éducatifs)",
       "url": "https://tlaurent.forge.apps.education.fr/animations/"
+    },
+    {
+      "nom": "Antoine Gentier, Aix-Marseille Université (HAL)",
+      "url": "https://hal.science/"
     },
     {
       "nom": "Anton Manrubia (professeur d'histoire-géographie)",
@@ -934,6 +942,10 @@
       "url": "https://www.bbc.co.uk/"
     },
     {
+      "nom": "Bernard Multon, ENS Rennes (HAL)",
+      "url": "https://cel.hal.science/"
+    },
+    {
       "nom": "Bibm@th",
       "url": "https://www.bibmath.net/"
     },
@@ -942,9 +954,17 @@
       "url": "https://learnenglishteens.britishcouncil.org/"
     },
     {
+      "nom": "Cahier de prépa",
+      "url": "https://cahier-de-prepa.fr/"
+    },
+    {
       "nom": "calcul@TICE (Académie de Lille)",
       "url": "https://calculatice.ac-lille.fr/",
       "etablissement": "Académie de Lille"
+    },
+    {
+      "nom": "Campus de l'innovation pour les lycées (Collège de France)",
+      "url": "https://campus-innovation-lycees.fr/"
     },
     {
       "nom": "Chaîne d’énergie (forge des communs numériques éducatifs)",
@@ -959,8 +979,20 @@
       "url": "https://christophebertault.fr/"
     },
     {
+      "nom": "Christophe Coste, Université Paris Cité (HAL)",
+      "url": "https://u-paris.hal.science/"
+    },
+    {
+      "nom": "Christophe Hurlin, Université d'Orléans (master ESA)",
+      "url": "https://sites.google.com/"
+    },
+    {
       "nom": "Circuits électriques 5e (forge des communs numériques éducatifs)",
       "url": "https://veilleurthierry.forge.apps.education.fr/circuits-electriques-5e/"
+    },
+    {
+      "nom": "Claire Marrache-Kikuchi, Université Paris-Saclay (IJCLab)",
+      "url": "https://users.ijclab.in2p3.fr/"
     },
     {
       "nom": "CodEx (forge des communs numériques éducatifs)",
@@ -988,6 +1020,18 @@
       "url": "https://www.cpge-paradise.com/"
     },
     {
+      "nom": "Cyber-maîtresse",
+      "url": "https://www.cybermaitresse.com/"
+    },
+    {
+      "nom": "Cyber-maîtresse (blog d'enseignante)",
+      "url": "https://www.cybermaitresse.com/"
+    },
+    {
+      "nom": "Deutsche Welle",
+      "url": "https://learngerman.dw.com/"
+    },
+    {
       "nom": "DNB Physique-Chimie (forge des communs numériques éducatifs)",
       "url": "https://dnb-sciences-physiques.forge.apps.education.fr/"
     },
@@ -1004,6 +1048,10 @@
       "nom": "École polytechnique (Jean-Christophe Filliâtre)",
       "url": "https://www.enseignement.polytechnique.fr/",
       "etablissement": "École polytechnique (l'X)"
+    },
+    {
+      "nom": "Éducadroit (Défenseur des droits)",
+      "url": "https://educadroit.fr/"
     },
     {
       "nom": "ELLLO",
@@ -1077,9 +1125,21 @@
       "url": "https://www.radiofrance.fr/"
     },
     {
+      "nom": "Frédéric Golay, Université de Toulon (SeaTech)",
+      "url": "https://freddy.univ-tln.fr/"
+    },
+    {
+      "nom": "G. Scorletti et J. Huillery, École Centrale de Lyon (HAL)",
+      "url": "https://cel.hal.science/"
+    },
+    {
       "nom": "Géoconfluences (ENS de Lyon)",
       "url": "https://geoconfluences.ens-lyon.fr/",
       "etablissement": "ENS de Lyon"
+    },
+    {
+      "nom": "Guillaume Blanc, Université Paris Cité (HAL)",
+      "url": "https://hal.science/"
     },
     {
       "nom": "HEC Paris (Coursera)",
@@ -1103,12 +1163,44 @@
       "url": "https://github.com/"
     },
     {
+      "nom": "J.-P. Basset, P. Cartraud et al., Université de Nantes (HAL)",
+      "url": "https://cel.hal.science/"
+    },
+    {
       "nom": "jaicompris.com",
       "url": "https://jaicompris.com/"
     },
     {
+      "nom": "Jean-François Sini, École Centrale de Nantes (HAL)",
+      "url": "https://cel.hal.science/"
+    },
+    {
+      "nom": "Jean-Jacques Marigo, École polytechnique (HAL)",
+      "url": "https://cel.hal.science/"
+    },
+    {
+      "nom": "Jean-Marie Le Page, Université Paris-Panthéon-Assas (HAL)",
+      "url": "https://hal.science/"
+    },
+    {
+      "nom": "Jean-Marie Malherbe, Observatoire de Paris - PSL (HAL)",
+      "url": "https://hal.science/"
+    },
+    {
       "nom": "jeuxpedago.com",
       "url": "https://www.jeuxpedago.com/"
+    },
+    {
+      "nom": "Kenneth Maussang, Université de Montpellier (HAL)",
+      "url": "https://hal.science/"
+    },
+    {
+      "nom": "La classe de Mallory",
+      "url": "https://laclassedemallory.net/"
+    },
+    {
+      "nom": "La classe de Mallory (Mallory, professeure des écoles)",
+      "url": "https://laclassedemallory.net/"
     },
     {
       "nom": "Lumni (France Télévisions)",
@@ -1163,6 +1255,10 @@
       "url": "https://www.melchior.fr/"
     },
     {
+      "nom": "Melchior (Institut de l'entreprise, avec l'Éducation nationale)",
+      "url": "https://www.melchior.fr/"
+    },
+    {
       "nom": "Michel Quercia",
       "url": "http://michel.quercia.free.fr/"
     },
@@ -1206,6 +1302,10 @@
       "url": "https://www.ortholud.com/"
     },
     {
+      "nom": "Paolo Vannucci, Université de Versailles Saint-Quentin / Paris-Saclay (HAL)",
+      "url": "https://hal.science/"
+    },
+    {
       "nom": "PCCL Physique Chimie Collège Lycée",
       "url": "https://www.pccl.fr/"
     },
@@ -1223,12 +1323,20 @@
       "url": "https://philo-lycee.forge.apps.education.fr/opale/"
     },
     {
+      "nom": "Philo-Lycée (M. Roux, professeur)",
+      "url": "https://philo-lycee.fr/"
+    },
+    {
       "nom": "PhiloLog (Simone Manon)",
       "url": "https://www.philolog.fr/"
     },
     {
       "nom": "Philopsis",
       "url": "https://philopsis.fr/"
+    },
+    {
+      "nom": "Philosophie pour le lycée (Étienne Martin)",
+      "url": "https://www.philosophie-lycee.com/"
     },
     {
       "nom": "Physique chimie au collège (forge des communs numériques éducatifs)",
@@ -1245,6 +1353,10 @@
     {
       "nom": "physique-en-prepas.fr",
       "url": "https://physique-en-prepas.fr/"
+    },
+    {
+      "nom": "Pierre Lidon, Université de Bordeaux (HAL)",
+      "url": "https://hal.science/"
     },
     {
       "nom": "Planet-Terre (ENS de Lyon)",
@@ -1277,6 +1389,10 @@
       "url": "https://ptable.com/"
     },
     {
+      "nom": "Ralentir travaux (Yann Houry, professeur de français)",
+      "url": "https://www.ralentirtravaux.com/"
+    },
+    {
       "nom": "Révisions 3e (forge des communs numériques éducatifs)",
       "url": "https://vienothauger.forge.apps.education.fr/fonctions-3eme/"
     },
@@ -1305,6 +1421,14 @@
       "nom": "Stanford University",
       "url": "https://cs229.stanford.edu/",
       "etablissement": "Stanford University"
+    },
+    {
+      "nom": "Stéphane Fontaine, professeur de lettres (académie de Besançon) - Forge des communs numériques éducatifs",
+      "url": "https://fontainestephane.forge.apps.education.fr/"
+    },
+    {
+      "nom": "Stéphane Vautier, Université Toulouse Jean Jaurès (HAL)",
+      "url": "https://hal.science/"
     },
     {
       "nom": "T'as qui en Histoire ? (Stéphane Genêt)",
@@ -1346,6 +1470,10 @@
     {
       "nom": "Victoire Hérin (forge des communs numériques éducatifs)",
       "url": "https://vimaths.forge.apps.education.fr/cours/4e/4e/"
+    },
+    {
+      "nom": "Victor Gay, Toulouse School of Economics (HAL)",
+      "url": "https://hal.science/"
     },
     {
       "nom": "Vive les SVT (association de professeurs)",
@@ -1690,6 +1818,214 @@
       ]
     },
     {
+      "url": "https://cahier-de-prepa.fr/bcpst1-fenelon/docs?pc",
+      "titre": "Cours de physique-chimie en BCPST 1 (Lycée Fénelon)",
+      "nature": "cours",
+      "source": "Cahier de prépa",
+      "titrePage": "Documents à télécharger - Physique-Chimie",
+      "classements": [
+        {
+          "niveau": "BCPST 1",
+          "matiere": "Physique-Chimie"
+        }
+      ]
+    },
+    {
+      "url": "https://cahier-de-prepa.fr/bcpst1c-berthelot/docs?rep=129",
+      "titre": "Cours de mathématiques en BCPST 1 (Lycée Berthelot, Mme Morel)",
+      "nature": "cours",
+      "source": "Cahier de prépa",
+      "titrePage": "Documents à télécharger - Mathématiques",
+      "classements": [
+        {
+          "niveau": "BCPST 1",
+          "matiere": "Mathématiques"
+        }
+      ]
+    },
+    {
+      "url": "https://cahier-de-prepa.fr/bcpst2-encpb/docs?rep=21",
+      "titre": "Cours de mathématiques en BCPST 2 (Lycée ENCPB)",
+      "nature": "cours",
+      "source": "Cahier de prépa",
+      "titrePage": "Documents à télécharger - Mathématiques",
+      "classements": [
+        {
+          "niveau": "BCPST 2",
+          "matiere": "Mathématiques"
+        }
+      ]
+    },
+    {
+      "url": "https://cahier-de-prepa.fr/bcpst2-jbsay/docs?maths",
+      "titre": "Cours de mathématiques en BCPST 2 (Lycée Jean-Baptiste Say)",
+      "nature": "cours",
+      "source": "Cahier de prépa",
+      "titrePage": "Documents à télécharger - Mathématiques",
+      "classements": [
+        {
+          "niveau": "BCPST 2",
+          "matiere": "Mathématiques"
+        }
+      ]
+    },
+    {
+      "url": "https://cahier-de-prepa.fr/ecg1-dupuy/docs?rep=3",
+      "titre": "Cours de mathématiques en ECG 1 (Lycée Dupuy)",
+      "nature": "cours",
+      "source": "Cahier de prépa",
+      "titrePage": "Documents à télécharger - Mathématiques",
+      "classements": [
+        {
+          "niveau": "ECG 1",
+          "matiere": "Mathématiques"
+        }
+      ]
+    },
+    {
+      "url": "https://cahier-de-prepa.fr/ecg1-pothier/docs?eco",
+      "titre": "Cours de sciences économiques en ECG 1 (Lycée Pothier)",
+      "nature": "cours",
+      "source": "Cahier de prépa",
+      "titrePage": "Documents à télécharger - Sciences économiques",
+      "classements": [
+        {
+          "niveau": "ECG 1",
+          "matiere": "ESH"
+        }
+      ]
+    },
+    {
+      "url": "https://cahier-de-prepa.fr/ecg1-thuillier/docs?rep=90",
+      "titre": "Cours de mathématiques appliquées en ECG 1 (Lycée Thuillier)",
+      "nature": "cours",
+      "source": "Cahier de prépa",
+      "titrePage": "Documents à télécharger - Mathématiques appliquées",
+      "classements": [
+        {
+          "niveau": "ECG 1",
+          "matiere": "Mathématiques"
+        }
+      ]
+    },
+    {
+      "url": "https://cahier-de-prepa.fr/ecg2-gerville-reache/docs?rep=4",
+      "titre": "Cours de mathématiques en ECG 2 (Lycée Gerville-Réache)",
+      "nature": "cours",
+      "source": "Cahier de prépa",
+      "titrePage": "Documents à télécharger - Mathématiques",
+      "classements": [
+        {
+          "niveau": "ECG 2",
+          "matiere": "Mathématiques"
+        }
+      ]
+    },
+    {
+      "url": "https://cahier-de-prepa.fr/ecg2-rabelais/docs?rep=70",
+      "titre": "Cours de mathématiques en ECG 2 (Lycée Rabelais)",
+      "nature": "cours",
+      "source": "Cahier de prépa",
+      "titrePage": "Documents à télécharger - Mathématiques",
+      "classements": [
+        {
+          "niveau": "ECG 2",
+          "matiere": "Mathématiques"
+        }
+      ]
+    },
+    {
+      "url": "https://cahier-de-prepa.fr/ecg2-voltaire/docs?rep=13",
+      "titre": "Cours de mathématiques appliquées en ECG 2 (Lycée Voltaire, Orléans)",
+      "nature": "cours",
+      "source": "Cahier de prépa",
+      "titrePage": "Documents à télécharger - Mathématiques Appliquées",
+      "classements": [
+        {
+          "niveau": "ECG 2",
+          "matiere": "Mathématiques"
+        }
+      ]
+    },
+    {
+      "url": "https://cahier-de-prepa.fr/ecs2-saint-just/docs?rep=135",
+      "titre": "Cours de mathématiques en ECG 2 (Lycée Saint-Just)",
+      "nature": "cours",
+      "source": "Cahier de prépa",
+      "titrePage": "Documents à télécharger - Mathématiques",
+      "classements": [
+        {
+          "niveau": "ECG 2",
+          "matiere": "Mathématiques"
+        }
+      ]
+    },
+    {
+      "url": "https://cahier-de-prepa.fr/mp2i-fermat/docs?rep=483",
+      "titre": "Cours de physique en MP2I (Lycée Pierre de Fermat)",
+      "nature": "cours",
+      "source": "Cahier de prépa",
+      "titrePage": "Documents à télécharger - Physique",
+      "classements": [
+        {
+          "niveau": "MP2I",
+          "matiere": "Physique-Chimie"
+        }
+      ]
+    },
+    {
+      "url": "https://cahier-de-prepa.fr/mpi-coeffin/docs?rep=270",
+      "titre": "Cours de physique-chimie en MPI (Lycée Charles Coëffin)",
+      "nature": "cours",
+      "source": "Cahier de prépa",
+      "titrePage": "Documents à télécharger - Physique-Chimie",
+      "classements": [
+        {
+          "niveau": "MPI",
+          "matiere": "Physique-Chimie"
+        }
+      ]
+    },
+    {
+      "url": "https://cahier-de-prepa.fr/mpi-faidherbe/docs?rep=335",
+      "titre": "Polycopiés d'informatique en MPI (Lycée Faidherbe)",
+      "nature": "cours",
+      "source": "Cahier de prépa",
+      "titrePage": "Documents à télécharger - Informatique",
+      "classements": [
+        {
+          "niveau": "MPI",
+          "matiere": "Informatique"
+        }
+      ]
+    },
+    {
+      "url": "https://cahier-de-prepa.fr/mpi-fermat/docs?info",
+      "titre": "Cours d'informatique en MPI (Lycée Pierre de Fermat)",
+      "nature": "cours",
+      "source": "Cahier de prépa",
+      "titrePage": "Documents à télécharger - Informatique",
+      "classements": [
+        {
+          "niveau": "MPI",
+          "matiere": "Informatique"
+        }
+      ]
+    },
+    {
+      "url": "https://cahier-de-prepa.fr/mpi-fermat/docs?rep=123",
+      "titre": "Cours de physique-chimie en MPI (Lycée Pierre de Fermat)",
+      "nature": "cours",
+      "source": "Cahier de prépa",
+      "titrePage": "Documents à télécharger - Physique-Chimie",
+      "classements": [
+        {
+          "niveau": "MPI",
+          "matiere": "Physique-Chimie"
+        }
+      ]
+    },
+    {
       "url": "https://calculatice.ac-lille.fr/",
       "titre": "Calcul mental : exercices et rallyes",
       "nature": "exercices",
@@ -1731,6 +2067,188 @@
         {
           "niveau": "3ème",
           "matiere": "Mathématiques"
+        }
+      ]
+    },
+    {
+      "url": "https://campus-innovation-lycees.fr/category/sciences-economiques-et-sociales/?tag=niveau-premiere",
+      "titre": "Cours de SES en Première (Campus de l'innovation pour les lycées)",
+      "nature": "cours",
+      "source": "Campus de l'innovation pour les lycées (Collège de France)",
+      "parties": [
+        {
+          "titre": "1. Comment un marché concurrentiel fonctionne-t-il ?",
+          "url": "https://campus-innovation-lycees.fr/comment-un-marche-concurrentiel-fonctionne-t-il/"
+        },
+        {
+          "titre": "2. Comment les marchés imparfaitement concurrentiels fonctionnent-ils ?",
+          "url": "https://campus-innovation-lycees.fr/chapitre-2-comment-les-marches-imparfaitement-concurrentiels-fonctionnent-ils/"
+        },
+        {
+          "titre": "3. Quelles sont les principales défaillances de marché ?",
+          "url": "https://campus-innovation-lycees.fr/chapitre-3-quelles-sont-les-principales-defaillances-de-marche/"
+        },
+        {
+          "titre": "4. Comment les agents économiques se financent-ils ?",
+          "url": "https://campus-innovation-lycees.fr/comment-les-agents-economiques-se-financent-ils/"
+        },
+        {
+          "titre": "5. Qu'est-ce que la monnaie et comment est-elle créée ?",
+          "url": "https://campus-innovation-lycees.fr/quest-ce-que-la-monnaie-et-comment-est-elle-creee/"
+        },
+        {
+          "titre": "6. Socialisation et différences de comportement",
+          "url": "https://campus-innovation-lycees.fr/chapitre-6-comment-la-socialisation-contribue-t-elle-a-expliquer-les-differences-de-comportement-entre-individus/"
+        },
+        {
+          "titre": "7. Liens sociaux",
+          "url": "https://campus-innovation-lycees.fr/chapitre-7-comment-se-construisent-et-evoluent-les-liens-sociaux/"
+        },
+        {
+          "titre": "8. Processus sociaux de la déviance",
+          "url": "https://campus-innovation-lycees.fr/chapitre-8-quels-sont-les-processus-sociaux-qui-contribuent-a-la-deviance/"
+        },
+        {
+          "titre": "9. Opinion publique",
+          "url": "https://campus-innovation-lycees.fr/chapitre-9-comment-se-forme-et-sexprime-lopinion-publique/"
+        },
+        {
+          "titre": "10. Voter : une affaire individuelle ou collective ?",
+          "url": "https://campus-innovation-lycees.fr/chapitre-10-voter-une-affaire-individuelle-ou-collective/"
+        }
+      ],
+      "titrePage": "Science économique (SES) Archives - Campus de l'innovation pour les lycées",
+      "classements": [
+        {
+          "niveau": "Première",
+          "matiere": "SES"
+        }
+      ]
+    },
+    {
+      "url": "https://campus-innovation-lycees.fr/category/sciences-economiques-et-sociales/?tag=niveau-seconde",
+      "titre": "Cours de SES en Seconde (Campus de l'innovation pour les lycées)",
+      "nature": "cours",
+      "source": "Campus de l'innovation pour les lycées (Collège de France)",
+      "parties": [
+        {
+          "titre": "Comment les économistes, sociologues et politistes raisonnent-ils ?",
+          "url": "https://campus-innovation-lycees.fr/comment-les-economistes-sociologues-et-politistes-raisonnent-ils/"
+        },
+        {
+          "titre": "Comment crée-t-on des richesses et comment les mesure-t-on ?",
+          "url": "https://campus-innovation-lycees.fr/comment-cree-t-on-des-richesses-et-comment-les-mesure-t-on/"
+        },
+        {
+          "titre": "Comment se forment les prix sur un marché ?",
+          "url": "https://campus-innovation-lycees.fr/comment-se-forment-les-prix-sur-un-marche/"
+        }
+      ],
+      "titrePage": "Science économique (SES) Archives - Campus de l'innovation pour les lycées",
+      "classements": [
+        {
+          "niveau": "Seconde",
+          "matiere": "SES"
+        }
+      ]
+    },
+    {
+      "url": "https://campus-innovation-lycees.fr/category/sciences-economiques-et-sociales/?tag=niveau-terminale",
+      "titre": "Cours de SES en Terminale (Campus de l'innovation pour les lycées)",
+      "nature": "cours",
+      "source": "Campus de l'innovation pour les lycées (Collège de France)",
+      "parties": [
+        {
+          "titre": "Sociologie 1. Comment est structurée la société française ?",
+          "url": "https://campus-innovation-lycees.fr/chapitre-1-comment-est-structuree-la-societe-francaise/"
+        },
+        {
+          "titre": "Sociologie 2. Action de l'École sur les destins individuels",
+          "url": "https://campus-innovation-lycees.fr/chapitre-2-quelle-est-laction-de-lecole-sur-les-destins-individuels-et-sur-levolution-de-la-societe/"
+        },
+        {
+          "titre": "Sociologie 3. Mobilité sociale",
+          "url": "https://campus-innovation-lycees.fr/chapitre-3-quels-sont-les-caracteristiques-contemporaines-et-les-facteurs-de-la-mobilite-sociale/"
+        },
+        {
+          "titre": "Sociologie 4. Mutations du travail et de l'emploi",
+          "url": "https://campus-innovation-lycees.fr/chapitre-4-quelles-mutations-du-travail-et-de-lemploi/"
+        },
+        {
+          "titre": "Sociologie 5. Engagement politique",
+          "url": "https://campus-innovation-lycees.fr/chapitre-5-comment-expliquer-lengagement-politique-dans-les-societes-democratiques/"
+        }
+      ],
+      "titrePage": "Science économique (SES) Archives - Campus de l'innovation pour les lycées",
+      "classements": [
+        {
+          "niveau": "Terminale",
+          "matiere": "SES"
+        }
+      ]
+    },
+    {
+      "url": "https://cel.hal.science/cel-00356205v1",
+      "titre": "Cours de mécanique des fluides, niveau licence 3 / ingénieur (École Centrale de Nantes)",
+      "nature": "cours",
+      "source": "Jean-François Sini, École Centrale de Nantes (HAL)",
+      "titrePage": "Cours de Mécanique des Fluides - CEL - Cours en ligne",
+      "classements": [
+        {
+          "niveau": "L3",
+          "matiere": "Sciences de l'ingénieur"
+        }
+      ]
+    },
+    {
+      "url": "https://cel.hal.science/cel-00594957v1",
+      "titre": "Introduction à la résistance des matériaux, niveau licence (Université de Nantes)",
+      "nature": "cours",
+      "source": "J.-P. Basset, P. Cartraud et al., Université de Nantes (HAL)",
+      "titrePage": "Introduction à la résistance des matériaux - CEL - Cours en ligne",
+      "classements": [
+        {
+          "niveau": "L2",
+          "matiere": "Sciences de l'ingénieur"
+        }
+      ]
+    },
+    {
+      "url": "https://cel.hal.science/cel-00673929v1",
+      "titre": "Cours de traitement du signal, niveau licence 3 / ingénieur (École Centrale de Lyon)",
+      "nature": "cours",
+      "source": "G. Scorletti et J. Huillery, École Centrale de Lyon (HAL)",
+      "titrePage": "Traitement du Signal - CEL - Cours en ligne",
+      "classements": [
+        {
+          "niveau": "L3",
+          "matiere": "Sciences de l'ingénieur"
+        }
+      ]
+    },
+    {
+      "url": "https://cel.hal.science/cel-01023392v1",
+      "titre": "Mécanique des milieux continus I, niveau master 1 (École polytechnique)",
+      "nature": "cours",
+      "source": "Jean-Jacques Marigo, École polytechnique (HAL)",
+      "titrePage": "Mécanique des Milieux Continus I - CEL - Cours en ligne",
+      "classements": [
+        {
+          "niveau": "M1",
+          "matiere": "Sciences de l'ingénieur"
+        }
+      ]
+    },
+    {
+      "url": "https://cel.hal.science/cel-01847437v1",
+      "titre": "Cours d'électronique de puissance, niveau master 1 (ENS Rennes)",
+      "nature": "cours",
+      "source": "Bernard Multon, ENS Rennes (HAL)",
+      "titrePage": "Electronique de puissance : - CEL - Cours en ligne",
+      "classements": [
+        {
+          "niveau": "M1",
+          "matiere": "Sciences de l'ingénieur"
         }
       ]
     },
@@ -1958,6 +2476,69 @@
       ]
     },
     {
+      "url": "https://educadroit.fr/parcours/1",
+      "titre": "Le droit pour les 6-11 ans : parcours d'éducation au droit (Éducadroit)",
+      "nature": "ressource",
+      "source": "Éducadroit (Défenseur des droits)",
+      "parties": [
+        {
+          "titre": "Épisode 1",
+          "url": "https://educadroit.fr/parcours/1/episode/1"
+        },
+        {
+          "titre": "Épisode 2",
+          "url": "https://educadroit.fr/parcours/1/episode/2"
+        },
+        {
+          "titre": "Épisode 3",
+          "url": "https://educadroit.fr/parcours/1/episode/3"
+        },
+        {
+          "titre": "Épisode 4",
+          "url": "https://educadroit.fr/parcours/1/episode/4"
+        },
+        {
+          "titre": "Épisode 5",
+          "url": "https://educadroit.fr/parcours/1/episode/5"
+        },
+        {
+          "titre": "Épisode 6",
+          "url": "https://educadroit.fr/parcours/1/episode/6"
+        },
+        {
+          "titre": "Épisode 7",
+          "url": "https://educadroit.fr/parcours/1/episode/7"
+        },
+        {
+          "titre": "Épisode 8",
+          "url": "https://educadroit.fr/parcours/1/episode/8"
+        },
+        {
+          "titre": "Épisode 9",
+          "url": "https://educadroit.fr/parcours/1/episode/9"
+        },
+        {
+          "titre": "Épisode 10",
+          "url": "https://educadroit.fr/parcours/1/episode/10"
+        },
+        {
+          "titre": "Épisode 11",
+          "url": "https://educadroit.fr/parcours/1/episode/11"
+        }
+      ],
+      "titrePage": "Le droit pour les 6-11 ans",
+      "classements": [
+        {
+          "niveau": "CM1",
+          "matiere": "EMC"
+        },
+        {
+          "niveau": "CM2",
+          "matiere": "EMC"
+        }
+      ]
+    },
+    {
       "url": "https://exo7.emath.fr/deux.html",
       "titre": "Cours et exercices de maths de deuxième année (Exo7, Université de Lille)",
       "nature": "cours",
@@ -2062,6 +2643,84 @@
       ]
     },
     {
+      "url": "https://fontainestephane.forge.apps.education.fr/mon-carnet-ce-cours-en-lettres-au-lycee/PremiereGenerale/",
+      "titre": "Cours de lettres en Première générale (Mon carnet de cours en lettres)",
+      "nature": "cours",
+      "source": "Stéphane Fontaine, professeur de lettres (académie de Besançon) - Forge des communs numériques éducatifs",
+      "parties": [
+        {
+          "titre": "Programme et examen 2026/27",
+          "url": "https://fontainestephane.forge.apps.education.fr/mon-carnet-ce-cours-en-lettres-au-lycee/PremiereGenerale-Programme2026-27/"
+        },
+        {
+          "titre": "L'explication linéaire",
+          "url": "https://fontainestephane.forge.apps.education.fr/mon-carnet-ce-cours-en-lettres-au-lycee/Methodes-ExplicationLineaire/"
+        },
+        {
+          "titre": "Le commentaire",
+          "url": "https://fontainestephane.forge.apps.education.fr/mon-carnet-ce-cours-en-lettres-au-lycee/Methodes-Commentaire/"
+        },
+        {
+          "titre": "La dissertation",
+          "url": "https://fontainestephane.forge.apps.education.fr/mon-carnet-ce-cours-en-lettres-au-lycee/Methodes-DissertationLitteraire/"
+        },
+        {
+          "titre": "La question de grammaire",
+          "url": "https://fontainestephane.forge.apps.education.fr/mon-carnet-ce-cours-en-lettres-au-lycee/Methodes-QuestionGrammaire/"
+        },
+        {
+          "titre": "Les figures de style",
+          "url": "https://fontainestephane.forge.apps.education.fr/mon-carnet-ce-cours-en-lettres-au-lycee/Ressources-FiguresRhetorique/"
+        }
+      ],
+      "titrePage": "Pour la classe de première générale - Mon carnet de cours en lettres au lycée",
+      "classements": [
+        {
+          "niveau": "Première",
+          "matiere": "Français"
+        }
+      ]
+    },
+    {
+      "url": "https://fontainestephane.forge.apps.education.fr/mon-carnet-ce-cours-en-lettres-au-lycee/Seconde/",
+      "titre": "Cours de lettres en Seconde (Mon carnet de cours en lettres)",
+      "nature": "cours",
+      "source": "Stéphane Fontaine, professeur de lettres (académie de Besançon) - Forge des communs numériques éducatifs",
+      "parties": [
+        {
+          "titre": "Présentation du programme et des modalités de travail",
+          "url": "https://fontainestephane.forge.apps.education.fr/mon-carnet-ce-cours-en-lettres-au-lycee/Seconde-Programme/"
+        },
+        {
+          "titre": "Les figures de style",
+          "url": "https://fontainestephane.forge.apps.education.fr/mon-carnet-ce-cours-en-lettres-au-lycee/Ressources-FiguresRhetorique/"
+        },
+        {
+          "titre": "Les éléments de versification",
+          "url": "https://fontainestephane.forge.apps.education.fr/mon-carnet-ce-cours-en-lettres-au-lycee/Ressources-Versification/"
+        },
+        {
+          "titre": "Le texte argumentatif",
+          "url": "https://fontainestephane.forge.apps.education.fr/mon-carnet-ce-cours-en-lettres-au-lycee/Ressources-TexteArgumentatif/"
+        },
+        {
+          "titre": "Développer une lecture analytique",
+          "url": "https://fontainestephane.forge.apps.education.fr/mon-carnet-ce-cours-en-lettres-au-lycee/Methodes-LectureAnalytique/"
+        },
+        {
+          "titre": "Les focalisations",
+          "url": "https://fontainestephane.forge.apps.education.fr/mon-carnet-ce-cours-en-lettres-au-lycee/Ressources-Focalisations/"
+        }
+      ],
+      "titrePage": "Pour la classe de seconde - Mon carnet de cours en lettres au lycée",
+      "classements": [
+        {
+          "niveau": "Seconde",
+          "matiere": "Français"
+        }
+      ]
+    },
+    {
       "url": "https://fr.wikisource.org/wiki/Wikisource:Accueil",
       "titre": "Wikisource : les œuvres littéraires du programme en texte intégral",
       "nature": "ressource",
@@ -2075,6 +2734,72 @@
         {
           "niveau": "Première",
           "matiere": "Français"
+        }
+      ]
+    },
+    {
+      "url": "https://freddy.univ-tln.fr/Doc/mmc_fr/index.html",
+      "titre": "Cours de mécanique des milieux continus, niveau licence 3 (SeaTech, Université de Toulon)",
+      "nature": "cours",
+      "source": "Frédéric Golay, Université de Toulon (SeaTech)",
+      "parties": [
+        {
+          "titre": "Notations tensorielles",
+          "url": "https://freddy.univ-tln.fr/Doc/mmc_fr/Notations.html"
+        },
+        {
+          "titre": "Cinématique",
+          "url": "https://freddy.univ-tln.fr/Doc/mmc_fr/Cinematique.html"
+        },
+        {
+          "titre": "Efforts dans les milieux continus",
+          "url": "https://freddy.univ-tln.fr/Doc/mmc_fr/Contrainte.html"
+        },
+        {
+          "titre": "Élasticité",
+          "url": "https://freddy.univ-tln.fr/Doc/mmc_fr/Elasticite.html"
+        },
+        {
+          "titre": "Introduction à la mécanique des fluides",
+          "url": "https://freddy.univ-tln.fr/Doc/mmc_fr/Fluide.html"
+        }
+      ],
+      "titrePage": "Mécanique des Milieux Continus",
+      "classements": [
+        {
+          "niveau": "L3",
+          "matiere": "Sciences de l'ingénieur"
+        }
+      ]
+    },
+    {
+      "url": "https://freddy.univ-tln.fr/Doc/rdm_fr/index.html",
+      "titre": "Cours de résistance des matériaux, niveau master 1 (SeaTech, Université de Toulon)",
+      "nature": "cours",
+      "source": "Frédéric Golay, Université de Toulon (SeaTech)",
+      "parties": [
+        {
+          "titre": "Théorie des poutres",
+          "url": "https://freddy.univ-tln.fr/Doc/rdm_fr/1_Theorie.html"
+        },
+        {
+          "titre": "Étude de cas simples (traction, torsion, flexion)",
+          "url": "https://freddy.univ-tln.fr/Doc/rdm_fr/2_Simple.html"
+        },
+        {
+          "titre": "Méthodes énergétiques",
+          "url": "https://freddy.univ-tln.fr/Doc/rdm_fr/3_Energie.html"
+        },
+        {
+          "titre": "Exercices corrigés",
+          "url": "https://freddy.univ-tln.fr/Doc/rdm_fr/4_Exercices.html"
+        }
+      ],
+      "titrePage": "Résistance des Matériaux",
+      "classements": [
+        {
+          "niveau": "M1",
+          "matiere": "Sciences de l'ingénieur"
         }
       ]
     },
@@ -2157,6 +2882,151 @@
         {
           "niveau": "MPI",
           "matiere": "Informatique"
+        }
+      ]
+    },
+    {
+      "url": "https://hal.science/cel-01529026v1",
+      "titre": "Matériaux composites structuraux : mécanique des composites, niveau master 2",
+      "nature": "cours",
+      "source": "Paolo Vannucci, Université de Versailles Saint-Quentin / Paris-Saclay (HAL)",
+      "titrePage": "Matériaux composites structuraux - Archive ouverte HAL",
+      "classements": [
+        {
+          "niveau": "M2",
+          "matiere": "Sciences de l'ingénieur"
+        }
+      ]
+    },
+    {
+      "url": "https://hal.science/hal-03154292v1",
+      "titre": "Institutions et développement de long terme, master 2 (Toulouse School of Economics) (en anglais)",
+      "nature": "cours",
+      "source": "Victor Gay, Toulouse School of Economics (HAL)",
+      "langue": "en",
+      "titrePage": "TSE M2 PPD Institutions and Long-Run Development (2021) - Archive ouverte HAL",
+      "classements": [
+        {
+          "niveau": "M2",
+          "matiere": "Économie-Gestion"
+        }
+      ]
+    },
+    {
+      "url": "https://hal.science/hal-03390221v1",
+      "titre": "Épistémologie appliquée à la psychologie, cours de licence 3 (Université Toulouse Jean Jaurès)",
+      "nature": "cours",
+      "source": "Stéphane Vautier, Université Toulouse Jean Jaurès (HAL)",
+      "titrePage": "Épistémologie appliquée à la psychologie. Cours de troisième année de Licence de psychologie - Archive ouverte HAL",
+      "classements": [
+        {
+          "niveau": "L3",
+          "matiere": "Lettres et sciences humaines"
+        }
+      ]
+    },
+    {
+      "url": "https://hal.science/hal-04051222v1",
+      "titre": "Théorie du commerce international, cours de licence 3 (Université Paris-Panthéon-Assas)",
+      "nature": "cours",
+      "source": "Jean-Marie Le Page, Université Paris-Panthéon-Assas (HAL)",
+      "titrePage": "COURS DE THÉORIE DU COMMERCE INTERNATIONAL - Archive ouverte HAL",
+      "classements": [
+        {
+          "niveau": "L3",
+          "matiere": "Économie-Gestion"
+        }
+      ]
+    },
+    {
+      "url": "https://hal.science/hal-04063637v1",
+      "titre": "Développement et histoire économique, master 2 (Toulouse School of Economics) (en anglais)",
+      "nature": "cours",
+      "source": "Victor Gay, Toulouse School of Economics (HAL)",
+      "langue": "en",
+      "titrePage": "TSE M2 ETE Development: Theory, Public Policy, and Historical Perspectives (2022-2023) Topics in Economic History - Archive ouverte HAL",
+      "classements": [
+        {
+          "niveau": "M2",
+          "matiere": "Économie-Gestion"
+        }
+      ]
+    },
+    {
+      "url": "https://hal.science/hal-04084140v1",
+      "titre": "Électromagnétisme quasi-statique et électrocinétique, licence de physique 2e année (Université Paris Cité)",
+      "nature": "cours",
+      "source": "Guillaume Blanc, Université Paris Cité (HAL)",
+      "titrePage": "Électromagnétisme en régime quasi-statique et électrocinétique - Licence de Physique 2 e année - Archive ouverte HAL",
+      "classements": [
+        {
+          "niveau": "L2",
+          "matiere": "Physique-Chimie"
+        }
+      ]
+    },
+    {
+      "url": "https://hal.science/hal-04180111v1",
+      "titre": "Physique générale L2 : électromagnétisme, ondes, optique (Polytech, Université de Montpellier)",
+      "nature": "cours",
+      "source": "Kenneth Maussang, Université de Montpellier (HAL)",
+      "titrePage": "Physique générale L2 (Electromagnétisme, Ondes, Optique) - Archive ouverte HAL",
+      "classements": [
+        {
+          "niveau": "L2",
+          "matiere": "Physique-Chimie"
+        }
+      ]
+    },
+    {
+      "url": "https://hal.science/hal-04855435v1",
+      "titre": "Cours d'électromagnétisme, niveau licence 2-3 (Observatoire de Paris, PSL)",
+      "nature": "cours",
+      "source": "Jean-Marie Malherbe, Observatoire de Paris - PSL (HAL)",
+      "titrePage": "Cours d'électromagnétisme niveau L2 L3 et quelques applications astronomiques - Archive ouverte HAL",
+      "classements": [
+        {
+          "niveau": "L2",
+          "matiere": "Physique-Chimie"
+        }
+      ]
+    },
+    {
+      "url": "https://hal.science/hal-05090464v1",
+      "titre": "Histoire de la pensée économique, cours de licence 2-3 (Aix-Marseille Université)",
+      "nature": "cours",
+      "source": "Antoine Gentier, Aix-Marseille Université (HAL)",
+      "titrePage": "Histoire de la pensée économique I - Archive ouverte HAL",
+      "classements": [
+        {
+          "niveau": "L3",
+          "matiere": "Économie-Gestion"
+        }
+      ]
+    },
+    {
+      "url": "https://hal.science/hal-05645849v1",
+      "titre": "Cours de thermodynamique chimique, niveau licence 2 (Université de Bordeaux)",
+      "nature": "cours",
+      "source": "Pierre Lidon, Université de Bordeaux (HAL)",
+      "titrePage": "Cours de thermodynamique, L2 Chimie - Archive ouverte HAL",
+      "classements": [
+        {
+          "niveau": "L2",
+          "matiere": "Physique-Chimie"
+        }
+      ]
+    },
+    {
+      "url": "https://hal.science/hal-05645869v1",
+      "titre": "Cours de cinétique chimique, niveau licence 2 (Université de Bordeaux)",
+      "nature": "cours",
+      "source": "Pierre Lidon, Université de Bordeaux (HAL)",
+      "titrePage": "Cours de cinétique chimique, L2 Chimie - Archive ouverte HAL",
+      "classements": [
+        {
+          "niveau": "L2",
+          "matiere": "Physique-Chimie"
         }
       ]
     },
@@ -2648,6 +3518,58 @@
       ]
     },
     {
+      "url": "https://laclassedemallory.net/2025/07/19/francais-cm1-programmes-2025-memo-lecons-exercices/",
+      "titre": "Cours de français en CM1, programmes 2025 (La classe de Mallory)",
+      "nature": "cours",
+      "source": "La classe de Mallory (Mallory, professeure des écoles)",
+      "titrePage": "Français CM1 – Programmes 2025 – Mémo leçons + exercices – La classe de Mallory",
+      "classements": [
+        {
+          "niveau": "CM1",
+          "matiere": "Français"
+        }
+      ]
+    },
+    {
+      "url": "https://laclassedemallory.net/2025/07/19/maths-cm1-programmes-2025-memo-lecons-exercices/",
+      "titre": "Leçons de mathématiques en CM1, programmes 2025 (La classe de Mallory)",
+      "nature": "cours",
+      "source": "La classe de Mallory",
+      "titrePage": "Maths CM1 – Programmes 2025 – Mémo leçons + exercices – La classe de Mallory",
+      "classements": [
+        {
+          "niveau": "CM1",
+          "matiere": "Mathématiques"
+        }
+      ]
+    },
+    {
+      "url": "https://laclassedemallory.net/2025/07/24/francais-cm2-programmes-2025-memo-lecons-exercices/",
+      "titre": "Cours de français en CM2, programmes 2025 (La classe de Mallory)",
+      "nature": "cours",
+      "source": "La classe de Mallory (Mallory, professeure des écoles)",
+      "titrePage": "Français CM2 – Programmes 2025 – Mémo leçons + exercices – La classe de Mallory",
+      "classements": [
+        {
+          "niveau": "CM2",
+          "matiere": "Français"
+        }
+      ]
+    },
+    {
+      "url": "https://laclassedemallory.net/2025/07/24/maths-cm2-programmes-2025-memo-lecons-exercices/",
+      "titre": "Leçons de mathématiques en CM2, programmes 2025 (La classe de Mallory)",
+      "nature": "cours",
+      "source": "La classe de Mallory",
+      "titrePage": "Maths CM2 – Programmes 2025 – Mémo leçons + exercices – La classe de Mallory",
+      "classements": [
+        {
+          "niveau": "CM2",
+          "matiere": "Mathématiques"
+        }
+      ]
+    },
+    {
       "url": "https://learnenglishkids.britishcouncil.org/",
       "titre": "LearnEnglish Kids : chansons, histoires et jeux en anglais",
       "nature": "ressource",
@@ -2710,6 +3632,33 @@
         {
           "niveau": "Terminale",
           "matiere": "Anglais"
+        }
+      ]
+    },
+    {
+      "url": "https://learngerman.dw.com/fr/nicos-weg/c-47994036",
+      "titre": "Nicos Weg : cours d'allemand A1-A2 (Deutsche Welle)",
+      "nature": "cours",
+      "source": "Deutsche Welle",
+      "parties": [
+        {
+          "titre": "Apprendre l'allemand (interface en français)",
+          "url": "https://learngerman.dw.com/fr/apprendre-lallemand/s-47990985"
+        }
+      ],
+      "titrePage": "Nicos Weg",
+      "classements": [
+        {
+          "niveau": "5ème",
+          "matiere": "Allemand"
+        },
+        {
+          "niveau": "4ème",
+          "matiere": "Allemand"
+        },
+        {
+          "niveau": "3ème",
+          "matiere": "Allemand"
         }
       ]
     },
@@ -3530,6 +4479,44 @@
       ]
     },
     {
+      "url": "https://philo-lycee.fr/pages/1HLP-semestre1.php",
+      "titre": "Cours de HLP en Première, côté philosophie (Philo-Lycée)",
+      "nature": "cours",
+      "source": "Philo-Lycée (M. Roux, professeur)",
+      "parties": [
+        {
+          "titre": "Semestre 2 : Les représentations du monde",
+          "url": "https://philo-lycee.fr/pages/1HLP-semestre2.php"
+        }
+      ],
+      "titrePage": "Semestre 1 : Les pouvoirs de la parole - Première HLP",
+      "classements": [
+        {
+          "niveau": "Première",
+          "matiere": "HLP"
+        }
+      ]
+    },
+    {
+      "url": "https://philo-lycee.fr/pages/THLP-semestre1.php",
+      "titre": "Cours de HLP en Terminale, côté philosophie (Philo-Lycée)",
+      "nature": "cours",
+      "source": "Philo-Lycée (M. Roux, professeur)",
+      "parties": [
+        {
+          "titre": "Semestre 2 : L'Humanité en question",
+          "url": "https://philo-lycee.fr/pages/THLP-semestre2.php"
+        }
+      ],
+      "titrePage": "Semestre 1 : La recherche de soi - Terminale HLP",
+      "classements": [
+        {
+          "niveau": "Terminale",
+          "matiere": "HLP"
+        }
+      ]
+    },
+    {
       "url": "https://philopsis.fr/",
       "titre": "Philopsis : textes et cours de philosophie pour les concours",
       "nature": "ressource",
@@ -3817,6 +4804,19 @@
       ]
     },
     {
+      "url": "https://sites.google.com/view/christophe-hurlin/teaching-resources/variables-qualitatives",
+      "titre": "Économétrie des variables qualitatives, master 1 (Université d'Orléans)",
+      "nature": "cours",
+      "source": "Christophe Hurlin, Université d'Orléans (master ESA)",
+      "titrePage": "Christophe Hurlin - Variables Qualitatives",
+      "classements": [
+        {
+          "niveau": "M1",
+          "matiere": "Économie-Gestion"
+        }
+      ]
+    },
+    {
       "url": "https://soupremanienrony.forge.apps.education.fr/revisions-eco-conception-sti2d-2/",
       "titre": "STI2D : révisions sur l'éco-conception (fiches, quiz, calculs)",
       "nature": "exercices",
@@ -3903,6 +4903,23 @@
       ]
     },
     {
+      "url": "https://u-paris.hal.science/cel-01405740v1",
+      "titre": "Mécanique du solide indéformable, niveau licence 2 (Université Paris Cité)",
+      "nature": "cours",
+      "source": "Christophe Coste, Université Paris Cité (HAL)",
+      "titrePage": "Mécanique du Solide - Université Paris Cité",
+      "classements": [
+        {
+          "niveau": "L2",
+          "matiere": "Physique-Chimie"
+        },
+        {
+          "niveau": "L2",
+          "matiere": "Sciences de l'ingénieur"
+        }
+      ]
+    },
+    {
       "url": "https://uel.unisciel.fr/",
       "titre": "Université en Ligne : cours de L1 en maths, physique, chimie et biologie (Unisciel)",
       "nature": "cours",
@@ -3966,6 +4983,33 @@
         {
           "niveau": "L3",
           "matiere": "Lettres et sciences humaines"
+        }
+      ]
+    },
+    {
+      "url": "https://users.ijclab.in2p3.fr/claire-marrache/fr/page2-2/l2-institut-villebon-georges-charpak-thermodynamique/",
+      "titre": "Cours de thermodynamique, niveau licence 2 (Université Paris-Saclay)",
+      "nature": "cours",
+      "source": "Claire Marrache-Kikuchi, Université Paris-Saclay (IJCLab)",
+      "parties": [
+        {
+          "titre": "Cours en autonomie 2025-2026 (PDF)",
+          "url": "https://users.ijclab.in2p3.fr/claire-marrache/files/2026/03/2025-2026_Cours_thermo_L2_IVGC.pdf"
+        },
+        {
+          "titre": "TD 1",
+          "url": "https://users.ijclab.in2p3.fr/claire-marrache/files/2026/03/IVGC_L2_Feuille_TD1.pdf"
+        },
+        {
+          "titre": "TD 2",
+          "url": "https://users.ijclab.in2p3.fr/claire-marrache/files/2025/02/IVGC_L2_Thermo_TD2.pdf"
+        }
+      ],
+      "titrePage": "L2 – Institut Villebon Georges Charpak – Thermodynamique | Claire Marrache-Kikuchi",
+      "classements": [
+        {
+          "niveau": "L2",
+          "matiere": "Physique-Chimie"
         }
       ]
     },
@@ -4108,6 +5152,27 @@
         {
           "niveau": "Terminale",
           "matiere": "Histoire-Géographie"
+        }
+      ]
+    },
+    {
+      "url": "https://www.allemandfacile.com/",
+      "titre": "Cours d'allemand en français (Allemand facile)",
+      "nature": "cours",
+      "source": "Allemand facile",
+      "titrePage": "Apprendre l'allemand - cours d'allemand gratuits",
+      "classements": [
+        {
+          "niveau": "5ème",
+          "matiere": "Allemand"
+        },
+        {
+          "niveau": "4ème",
+          "matiere": "Allemand"
+        },
+        {
+          "niveau": "3ème",
+          "matiere": "Allemand"
         }
       ]
     },
@@ -4481,6 +5546,40 @@
         {
           "niveau": "MP",
           "matiere": "Physique-Chimie"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cybermaitresse.com/post/le%C3%A7ons-de-maths-ce1-ce2-nouveaux-programmes",
+      "titre": "Leçons de mathématiques en CE1 et CE2, nouveaux programmes (Cyber-maîtresse)",
+      "nature": "cours",
+      "source": "Cyber-maîtresse",
+      "titrePage": "Leçons de maths CE1/CE2 nouveaux programmes",
+      "classements": [
+        {
+          "niveau": "CE1",
+          "matiere": "Mathématiques"
+        },
+        {
+          "niveau": "CE2",
+          "matiere": "Mathématiques"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cybermaitresse.com/post/livret-de-grammaire-conjugaison-le%C3%A7ons-de-fran%C3%A7ais",
+      "titre": "Livret de leçons de français en CE1 et CE2, nouveaux programmes (Cyber-maîtresse)",
+      "nature": "cours",
+      "source": "Cyber-maîtresse (blog d'enseignante)",
+      "titrePage": "Livret de leçons CE1/CE2",
+      "classements": [
+        {
+          "niveau": "CE1",
+          "matiere": "Français"
+        },
+        {
+          "niveau": "CE2",
+          "matiere": "Français"
         }
       ]
     },
@@ -7612,6 +8711,45 @@
       ]
     },
     {
+      "url": "https://www.melchior.fr/espace-premiere",
+      "titre": "Cours de SES en Première (Melchior)",
+      "nature": "cours",
+      "source": "Melchior (Institut de l'entreprise, avec l'Éducation nationale)",
+      "titrePage": "Espace Première",
+      "classements": [
+        {
+          "niveau": "Première",
+          "matiere": "SES"
+        }
+      ]
+    },
+    {
+      "url": "https://www.melchior.fr/espace-seconde",
+      "titre": "Cours de SES en Seconde (Melchior)",
+      "nature": "cours",
+      "source": "Melchior (Institut de l'entreprise, avec l'Éducation nationale)",
+      "titrePage": "Espace Seconde",
+      "classements": [
+        {
+          "niveau": "Seconde",
+          "matiere": "SES"
+        }
+      ]
+    },
+    {
+      "url": "https://www.melchior.fr/espace-terminale",
+      "titre": "Cours de SES en Terminale (Melchior)",
+      "nature": "cours",
+      "source": "Melchior (Institut de l'entreprise, avec l'Éducation nationale)",
+      "titrePage": "Espace Terminale",
+      "classements": [
+        {
+          "niveau": "Terminale",
+          "matiere": "SES"
+        }
+      ]
+    },
+    {
       "url": "https://www.moncoursdesvt.com/College/Cycle3",
       "titre": "Cours de SVT 6eme",
       "nature": "cours",
@@ -7783,6 +8921,45 @@
       ]
     },
     {
+      "url": "https://www.philosophie-lycee.com/index.php/hlp-premiere/",
+      "titre": "Cours de HLP en Première, côté philosophie (Philosophie pour le lycée)",
+      "nature": "cours",
+      "source": "Philosophie pour le lycée (Étienne Martin)",
+      "parties": [
+        {
+          "titre": "L'Art de la parole",
+          "url": "https://www.philosophie-lycee.com/index.php/hlp-premiere/hlp-artdelaparole/"
+        },
+        {
+          "titre": "L'Autorité de la parole",
+          "url": "https://www.philosophie-lycee.com/index.php/hlp-premiere/hlp-autoriteparole/"
+        },
+        {
+          "titre": "Les Séductions de la parole",
+          "url": "https://www.philosophie-lycee.com/index.php/hlp-premiere/hlp-seductiondelaparole/"
+        },
+        {
+          "titre": "Découverte du monde, pluralité des cultures",
+          "url": "https://www.philosophie-lycee.com/index.php/hlp-premiere/hlp-decouvertemondeetpluralitecultures/"
+        },
+        {
+          "titre": "Décrire, figurer, imaginer",
+          "url": "https://www.philosophie-lycee.com/index.php/hlp-premiere/hlp-decrirefigurerimaginer/"
+        },
+        {
+          "titre": "L'Homme et l'animal",
+          "url": "https://www.philosophie-lycee.com/index.php/hlp-premiere/hlp-hommeetanimal/"
+        }
+      ],
+      "titrePage": "HLP-Première – Philosophie pour le lycée",
+      "classements": [
+        {
+          "niveau": "Première",
+          "matiere": "HLP"
+        }
+      ]
+    },
+    {
       "url": "https://www.radiofrance.fr/franceculture/podcasts/les-chemins-de-la-philosophie",
       "titre": "Les Chemins de la philosophie (podcast)",
       "nature": "ressource",
@@ -7792,6 +8969,84 @@
         {
           "niveau": "Terminale",
           "matiere": "Philosophie"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ralentirtravaux.com/lettres/lycee/premiere/index.php",
+      "titre": "Cours de français en Première (Ralentir travaux)",
+      "nature": "cours",
+      "source": "Ralentir travaux (Yann Houry, professeur de français)",
+      "titrePage": "Séquences (première)",
+      "classements": [
+        {
+          "niveau": "Première",
+          "matiere": "Français"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ralentirtravaux.com/lettres/lycee/seconde/index.php",
+      "titre": "Cours de français en Seconde (Ralentir travaux)",
+      "nature": "cours",
+      "source": "Ralentir travaux (Yann Houry, professeur de français)",
+      "titrePage": "Séquences (seconde)",
+      "classements": [
+        {
+          "niveau": "Seconde",
+          "matiere": "Français"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ralentirtravaux.com/lettres/sequences/cinquieme/index.php",
+      "titre": "Cours de français en 5ème (Ralentir travaux)",
+      "nature": "cours",
+      "source": "Ralentir travaux (Yann Houry, professeur de français)",
+      "titrePage": "Séquences Cinquième",
+      "classements": [
+        {
+          "niveau": "5ème",
+          "matiere": "Français"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ralentirtravaux.com/lettres/sequences/quatrieme/index.php",
+      "titre": "Cours de français en 4ème (Ralentir travaux)",
+      "nature": "cours",
+      "source": "Ralentir travaux (Yann Houry, professeur de français)",
+      "titrePage": "Séquences Quatrième",
+      "classements": [
+        {
+          "niveau": "4ème",
+          "matiere": "Français"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ralentirtravaux.com/lettres/sequences/sixieme/index.php",
+      "titre": "Cours de français en 6ème (Ralentir travaux)",
+      "nature": "cours",
+      "source": "Ralentir travaux (Yann Houry, professeur de français)",
+      "titrePage": "Séquences Sixième",
+      "classements": [
+        {
+          "niveau": "6ème",
+          "matiere": "Français"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ralentirtravaux.com/lettres/sequences/troisieme/index.php",
+      "titre": "Cours de français en 3ème (Ralentir travaux)",
+      "nature": "cours",
+      "source": "Ralentir travaux (Yann Houry, professeur de français)",
+      "titrePage": "Séquences Troisième",
+      "classements": [
+        {
+          "niveau": "3ème",
+          "matiere": "Français"
         }
       ]
     },
