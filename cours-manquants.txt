@@ -1,5 +1,5 @@
 COURS MANQUANTS
-Généré le 18/12/2026 par tools/missing-courses.mjs à partir de catalogue.json.
+Généré le 20/12/2026 par tools/missing-courses.mjs à partir de catalogue.json.
 
 Une matière n'est couverte que si elle a au moins un vrai cours (nature « cours », page ou
 document, hors vidéo). Les exercices seuls, les vidéos et les ressources générales (Lumni…)
@@ -96,35 +96,30 @@ CM2
   · Hors programme attendu, sans cours : Arts : 1 ressource ; EPS : 1 ressource
 
 Seconde
-  ✓ Avec cours : Mathématiques (3), Histoire-Géographie (7), EMC (1), Physique-Chimie (2), SNT (1)
+  ✓ Avec cours : Mathématiques (3), Histoire-Géographie (7), EMC (1), Physique-Chimie (2), SVT (1), SNT (1)
   ✗ Pas de vrai cours (seulement exercices ou vidéos) :
       - Français : 4 ressources
       - Anglais : 5 ressources
       - Espagnol : 1 exercice, 3 ressources
-      - SVT : 1 vidéo, 3 ressources
       - SES : 1 ressource
   · Hors programme attendu, sans cours : Arts : 1 ressource ; Enseignements technologiques : 4 ressources ; EPS : 1 ressource ; Langues anciennes : 1 ressource
 
 Première
-  ✓ Avec cours : Mathématiques (5), Histoire-Géographie (8), EMC (2), Physique-Chimie (2), NSI (option) (3)
+  ✓ Avec cours : Mathématiques (5), Histoire-Géographie (8), EMC (2), Enseignement scientifique (1), Physique-Chimie (2), SVT (1), NSI (option) (3)
   ✗ Pas de vrai cours (seulement exercices ou vidéos) :
       - Français : 4 ressources
       - Anglais : 5 ressources
       - Espagnol : 1 exercice, 3 ressources
-      - Enseignement scientifique : 1 ressource
-      - SVT : 2 vidéos, 3 ressources
       - SES : 1 ressource
       - HLP : 1 ressource
   · Hors programme attendu, sans cours : Allemand : 1 ressource ; Arts : 1 ressource ; Enseignements technologiques : 1 exercice, 4 ressources ; EPS : 2 ressources ; Langues anciennes : 1 ressource ; LLCER : 1 ressource ; Sciences de l'ingénieur : 1 ressource
 
 Terminale
-  ✓ Avec cours : Mathématiques (10), Histoire-Géographie (6), Philosophie (2), Physique-Chimie (2), NSI (option) (4)
+  ✓ Avec cours : Mathématiques (10), Histoire-Géographie (6), Philosophie (2), Enseignement scientifique (1), Physique-Chimie (2), SVT (1), NSI (option) (4)
   ✗ Pas de vrai cours (seulement exercices ou vidéos) :
       - Anglais : 5 ressources
       - Espagnol : 1 exercice, 3 ressources
       - EMC : 1 ressource
-      - Enseignement scientifique : 1 ressource
-      - SVT : 1 exercice, 1 vidéo, 3 ressources
       - SES : 1 ressource
       - HLP : 1 ressource
   · Hors programme attendu, sans cours : Allemand : 1 ressource ; Arts : 1 ressource ; Enseignements technologiques : 5 ressources ; EPS : 2 ressources ; Langues anciennes : 1 ressource ; LLCER : 1 ressource ; Sciences de l'ingénieur : 1 ressource
@@ -254,7 +249,6 @@ RÉCAPITULATIF PAR MATIÈRE (niveaux sans vrai cours)
   Sciences de l'ingénieur (8) : MPSI, MP2I, PCSI, L1, L2, L3, M1, M2
   Espagnol (6) : 5ème, 4ème, 3ème, Seconde, Première, Terminale
   Physique-Chimie (5) : MP2I, BCPST 1, MPI, BCPST 2, L2
-  SVT (5) : Seconde, Première, Terminale, BCPST 1, BCPST 2
   Histoire-Géographie (4) : ECG 1, ECG 2, Hypokhâgne, Khâgne
   Philosophie (4) : ECG 1, ECG 2, Hypokhâgne, Khâgne
   Sciences (4) : CE1, CE2, CM1, CM2
@@ -262,10 +256,10 @@ RÉCAPITULATIF PAR MATIÈRE (niveaux sans vrai cours)
   Lettres et sciences humaines (3) : L1, L2, L3
   SES (3) : Seconde, Première, Terminale
   Économie-Gestion (2) : L3, M2
-  Enseignement scientifique (2) : Première, Terminale
   ESH (2) : ECG 1, ECG 2
   HLP (2) : Première, Terminale
   Langues anciennes (2) : Hypokhâgne, Khâgne
+  SVT (2) : BCPST 1, BCPST 2
   Technologie (1) : 6ème
 
-Total : 112 cours manquants (90 avec seulement exercices ou vidéos, 22 sans aucune ressource).
+Total : 107 cours manquants (85 avec seulement exercices ou vidéos, 22 sans aucune ressource).

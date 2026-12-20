@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T15:05:17.296Z",
+  "generatedAt": "2026-12-20T19:59:59.396Z",
   "ordreNiveaux": [
     "CP",
     "CE1",
@@ -5291,6 +5291,70 @@
       "niveau": "Seconde",
       "matiere": "SVT",
       "chapitre": "",
+      "titre": "Cours de SVT en Seconde, chapitre par chapitre (Vive les SVT)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Vive les SVT (association de professeurs)",
+      "url": "https://www.vivelessvt.com/lycee/le-programme-de-2nde/",
+      "langue": "fr",
+      "titrePage": "Le programme de seconde en SVT",
+      "sousRessources": [
+        {
+          "titre": "L'organisme pluricellulaire, un ensemble de cellules spécialisées",
+          "url": "https://www.vivelessvt.com/lycee/lorganisme-pluricellulaire-un-ensemble-de-cellules-specialisees-svt-2nde/"
+        },
+        {
+          "titre": "Le métabolisme des cellules",
+          "url": "https://www.vivelessvt.com/lycee/le-metabolisme-des-cellules/"
+        },
+        {
+          "titre": "Les échelles de la biodiversité",
+          "url": "https://www.vivelessvt.com/lycee/la-biodiversite/"
+        },
+        {
+          "titre": "Les mécanismes de l'évolution",
+          "url": "https://www.vivelessvt.com/lycee/les-forces-evolutives-svt-2nde/"
+        },
+        {
+          "titre": "Communication intra-spécifique et sélection sexuelle",
+          "url": "https://www.vivelessvt.com/lycee/communication-intra-specifique-et-selection-sexuelle-svt-2nde/"
+        },
+        {
+          "titre": "L'érosion des roches : processus et conséquences",
+          "url": "https://www.vivelessvt.com/lycee/lerosion-des-roches-processus-et-consequences/"
+        },
+        {
+          "titre": "La sédimentation",
+          "url": "https://www.vivelessvt.com/lycee/la-sedimentation-svt-seconde/"
+        },
+        {
+          "titre": "Les sols et la production de biomasse",
+          "url": "https://www.vivelessvt.com/lycee/le-sol-2/"
+        },
+        {
+          "titre": "Corps humain : de la fécondation à la puberté",
+          "url": "https://www.vivelessvt.com/lycee/de-la-fecondation-a-la-puberte-svt-2nde/"
+        },
+        {
+          "titre": "Procréation, plaisir, sexualité",
+          "url": "https://www.vivelessvt.com/lycee/procreation-plaisir-sexualite-svt-2nde/"
+        },
+        {
+          "titre": "Les agents pathogènes et les maladies vectorielles",
+          "url": "https://www.vivelessvt.com/lycee/les-agents-pathogenes-et-les-maladies-vectorielles/"
+        },
+        {
+          "titre": "Le microbiote humain et la santé",
+          "url": "https://www.vivelessvt.com/lycee/microbiote-humain-et-sante-svt-seconde/"
+        }
+      ],
+      "sourceFile": "Seconde/SVT",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "Seconde",
+      "matiere": "SVT",
+      "chapitre": "",
       "titre": "Playlist de Seconde SVT",
       "type": "video",
       "nature": "cours",
@@ -5490,6 +5554,20 @@
       "langue": "fr",
       "titrePage": "EMC en Première - Révisions & vidéos | Lumni",
       "sourceFile": "Première/EMC",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "Première",
+      "matiere": "Enseignement scientifique",
+      "chapitre": "",
+      "titre": "Cours d'enseignement scientifique en Première (Vive les SVT)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Vive les SVT (association de professeurs)",
+      "url": "https://www.vivelessvt.com/lycee/enseignement-scientifique-en-1ere/",
+      "langue": "fr",
+      "titrePage": "Enseignement scientifique en classe de 1ère - Programme et cours en ligne",
+      "sourceFile": "Première/Enseignement scientifique",
       "courseLabel": "cours"
     },
     {
@@ -6521,6 +6599,42 @@
       "niveau": "Première",
       "matiere": "SVT",
       "chapitre": "",
+      "titre": "Cours de spécialité SVT en Première (Vive les SVT)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Vive les SVT (association de professeurs)",
+      "url": "https://www.vivelessvt.com/lycee/programme-de-1ere-specialite-svt/",
+      "langue": "fr",
+      "titrePage": "Programme de 1ère spécialité SVT – Cours en ligne",
+      "sousRessources": [
+        {
+          "titre": "Divisions cellulaires et réplication de l'ADN",
+          "url": "https://www.vivelessvt.com/lycee/reproduction-conforme-de-la-cellule-et-replication-de-ladn/"
+        },
+        {
+          "titre": "Mutations de l'ADN et variabilité génétique",
+          "url": "https://www.vivelessvt.com/lycee/les-mutations-genetiques-1ere-s/"
+        },
+        {
+          "titre": "L'histoire humaine lue dans son génome",
+          "url": "https://www.vivelessvt.com/lycee/lhistoire-humaine-lue-dans-son-genome/"
+        },
+        {
+          "titre": "L'expression du patrimoine génétique",
+          "url": "https://www.vivelessvt.com/lycee/lexpression-du-patrimoine-genetique-1ere-s/"
+        },
+        {
+          "titre": "Les enzymes, des biomolécules aux propriétés catalytiques",
+          "url": "https://www.vivelessvt.com/lycee/les-enzymes-des-biomolecules-aux-proprietes-catalytiques/"
+        }
+      ],
+      "sourceFile": "Première/SVT",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "Première",
+      "matiere": "SVT",
+      "chapitre": "",
       "titre": "Cours première SVT",
       "type": "video",
       "nature": "cours",
@@ -6706,6 +6820,20 @@
       "langue": "fr",
       "titrePage": "EMC en Terminale - Révisions & vidéos | Lumni",
       "sourceFile": "Terminale/EMC",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "Terminale",
+      "matiere": "Enseignement scientifique",
+      "chapitre": "",
+      "titre": "Cours d'enseignement scientifique en Terminale (Vive les SVT)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Vive les SVT (association de professeurs)",
+      "url": "https://www.vivelessvt.com/lycee/enseignement-scientifique-en-terminale/",
+      "langue": "fr",
+      "titrePage": "Enseignement scientifique en classe de Terminale",
+      "sourceFile": "Terminale/Enseignement scientifique",
       "courseLabel": "cours"
     },
     {
@@ -7885,6 +8013,20 @@
       "langue": "fr",
       "titrePage": "SES en Terminale - Révisions & vidéos | Lumni",
       "sourceFile": "Terminale/SES",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "Terminale",
+      "matiere": "SVT",
+      "chapitre": "",
+      "titre": "Cours de spécialité SVT en Terminale (Vive les SVT)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Vive les SVT (association de professeurs)",
+      "url": "https://www.vivelessvt.com/lycee/programme-de-specialite-svt-en-classe-de-terminale/",
+      "langue": "fr",
+      "titrePage": "Programme de spécialité SVT en classe de terminale",
+      "sourceFile": "Terminale/SVT",
       "courseLabel": "cours"
     },
     {
