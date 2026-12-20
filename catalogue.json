@@ -5687,6 +5687,20 @@
       "titre": "Sujets du bac de maths (spécialité) corrigés en vidéo (jaicompris.com)",
       "nature": "exercices",
       "source": "jaicompris.com",
+      "parties": [
+        {
+          "titre": "Amérique du Nord – Bac 2024",
+          "url": "https://jaicompris.com/lycee/math/bac_spe/bac_spe_2024_amerique_nord.php"
+        },
+        {
+          "titre": "Centres étrangers – Bac 2024",
+          "url": "https://jaicompris.com/lycee/math/bac_spe/bac_spe_2024_centre_etranger.php"
+        },
+        {
+          "titre": "Métropole – Bac 2022",
+          "url": "https://jaicompris.com/lycee/math/bac_spe/bac_spe_2022_metropole.php"
+        }
+      ],
       "titrePage": "Corrigés Sujets de bac - Terminale spécialité mathématique",
       "classements": [
         {
@@ -8350,6 +8364,48 @@
       "titre": "Sujets de concours toutes filières (CPGE Paradise)",
       "nature": "exercices",
       "source": "CPGE Paradise",
+      "parties": [
+        {
+          "titre": "Sujets de concours CNC 2026",
+          "url": "https://www.cpge-paradise.com/SujetsCNC2026.php"
+        },
+        {
+          "titre": "Sujets de concours 2026",
+          "url": "https://www.cpge-paradise.com/Sujets2026.php"
+        },
+        {
+          "titre": "Sujets de concours 2025",
+          "url": "https://www.cpge-paradise.com/Sujets2025.php"
+        },
+        {
+          "titre": "Sujets de concours 2024",
+          "url": "https://www.cpge-paradise.com/Sujets2024.php"
+        },
+        {
+          "titre": "Sujets de concours CNC 2023",
+          "url": "https://www.cpge-paradise.com/SujetsCNC2023.php"
+        },
+        {
+          "titre": "Sujets de concours 2023",
+          "url": "https://www.cpge-paradise.com/Sujets2023.php"
+        },
+        {
+          "titre": "Sujets de concours 2022",
+          "url": "https://www.cpge-paradise.com/Sujets2022.php"
+        },
+        {
+          "titre": "Sujets de concours 2021",
+          "url": "https://www.cpge-paradise.com/Sujets2021.php"
+        },
+        {
+          "titre": "Sujets de concours 2020",
+          "url": "https://www.cpge-paradise.com/Sujets2020.php"
+        },
+        {
+          "titre": "Sujets de concours 2019",
+          "url": "https://www.cpge-paradise.com/Sujets2019.php"
+        }
+      ],
       "titrePage": "Sujets de concours",
       "classements": [
         {
@@ -14482,6 +14538,36 @@
       "titre": "Ver-taal : exercices sur des vidéos, chansons et reportages",
       "nature": "exercices",
       "source": "ver-taal.com",
+      "parties": [
+        {
+          "titre": "ejercicios de vocabulario",
+          "url": "https://www.ver-taal.com/vocabulario.htm"
+        },
+        {
+          "titre": "reportajes del telediario",
+          "url": "https://www.ver-taal.com/telediario.htm"
+        },
+        {
+          "titre": "vídeos culturales",
+          "url": "https://www.ver-taal.com/cultura.htm"
+        },
+        {
+          "titre": "trailers de película",
+          "url": "https://www.ver-taal.com/trailers.htm"
+        },
+        {
+          "titre": "canciones",
+          "url": "https://www.ver-taal.com/canciones.htm"
+        },
+        {
+          "titre": "anuncios",
+          "url": "https://www.ver-taal.com/anuncios.htm"
+        },
+        {
+          "titre": "ejercicios de gramática",
+          "url": "https://www.ver-taal.com/gramatica.htm"
+        }
+      ],
       "titrePage": "Ejercicios de español",
       "classements": [
         {
@@ -14692,6 +14778,84 @@
       "type": "video",
       "nature": "cours",
       "source": "Mon Cours De SVT",
+      "parties": [
+        {
+          "titre": "L'inégale répartition de de l'énergie solaire et les climats",
+          "url": "https://www.youtube.com/watch?v=QEHiFedTY1E&list=PLZVm1WQzNgrogv6Qefmd3j2tDjs0OWyjI"
+        },
+        {
+          "titre": "Notion de risque",
+          "url": "https://www.youtube.com/watch?v=n1ZbuOw7fxI&list=PLZVm1WQzNgrogv6Qefmd3j2tDjs0OWyjI"
+        },
+        {
+          "titre": "Le risque inondation",
+          "url": "https://www.youtube.com/watch?v=JsO-_QpmXr4&list=PLZVm1WQzNgrogv6Qefmd3j2tDjs0OWyjI"
+        },
+        {
+          "titre": "Le risque sismique",
+          "url": "https://www.youtube.com/watch?v=_XzE83esZvU&list=PLZVm1WQzNgrogv6Qefmd3j2tDjs0OWyjI"
+        },
+        {
+          "titre": "La structure de la Terre",
+          "url": "https://www.youtube.com/watch?v=onzhFXlmt0o&list=PLZVm1WQzNgrogv6Qefmd3j2tDjs0OWyjI"
+        },
+        {
+          "titre": "Les mouvements des plaques tectoniques - Collège SVT",
+          "url": "https://www.youtube.com/watch?v=kdBgz_MY0r8&list=PLZVm1WQzNgrogv6Qefmd3j2tDjs0OWyjI"
+        },
+        {
+          "titre": "Le risque volcanique",
+          "url": "https://www.youtube.com/watch?v=JcEmtwncXns&list=PLZVm1WQzNgrogv6Qefmd3j2tDjs0OWyjI"
+        },
+        {
+          "titre": "La fonction de nutrition chez les êtres vivants",
+          "url": "https://www.youtube.com/watch?v=tVLGgyB12fE&list=PLZVm1WQzNgrogv6Qefmd3j2tDjs0OWyjI"
+        },
+        {
+          "titre": "Poumons (surfaces d'échanges de gaz)",
+          "url": "https://www.youtube.com/watch?v=9iop8Joss9Q&list=PLZVm1WQzNgrogv6Qefmd3j2tDjs0OWyjI"
+        },
+        {
+          "titre": "Branchies des poissons (surfaces d'échanges de gaz)",
+          "url": "https://www.youtube.com/watch?v=gw1BdrOYIRs&list=PLZVm1WQzNgrogv6Qefmd3j2tDjs0OWyjI"
+        },
+        {
+          "titre": "Les surfaces d'échanges de gaz (feuilles des arbres)",
+          "url": "https://www.youtube.com/watch?v=Qn235xBytHY&list=PLZVm1WQzNgrogv6Qefmd3j2tDjs0OWyjI"
+        },
+        {
+          "titre": "Digestion : analyse de l'expérience historique de Réaumur",
+          "url": "https://www.youtube.com/watch?v=l2l61BKJ1bw&list=PLZVm1WQzNgrogv6Qefmd3j2tDjs0OWyjI"
+        },
+        {
+          "titre": "Digestion : analyse de l'expérience sur le rôle de l'amylase",
+          "url": "https://www.youtube.com/watch?v=5nC4blZE7nc&list=PLZVm1WQzNgrogv6Qefmd3j2tDjs0OWyjI"
+        },
+        {
+          "titre": "La digestion",
+          "url": "https://www.youtube.com/watch?v=TLj3zLVJa3w&list=PLZVm1WQzNgrogv6Qefmd3j2tDjs0OWyjI"
+        },
+        {
+          "titre": "L'absorption intestinale",
+          "url": "https://www.youtube.com/watch?v=ItdxzdhvtkE&list=PLZVm1WQzNgrogv6Qefmd3j2tDjs0OWyjI"
+        },
+        {
+          "titre": "Comparaison des systèmes digestifs des phytophages et des zoophages",
+          "url": "https://www.youtube.com/watch?v=zegSG-legeo&list=PLZVm1WQzNgrogv6Qefmd3j2tDjs0OWyjI"
+        },
+        {
+          "titre": "Le microbiote intestinal",
+          "url": "https://www.youtube.com/watch?v=iBI55ihcs94&list=PLZVm1WQzNgrogv6Qefmd3j2tDjs0OWyjI"
+        },
+        {
+          "titre": "L'équilibre alimentaire de l'être humain",
+          "url": "https://www.youtube.com/watch?v=BffaTtuWV8E&list=PLZVm1WQzNgrogv6Qefmd3j2tDjs0OWyjI"
+        },
+        {
+          "titre": "Évaluer la biodiversité",
+          "url": "https://www.youtube.com/watch?v=Q2wcnuGRb24&list=PLZVm1WQzNgrogv6Qefmd3j2tDjs0OWyjI"
+        }
+      ],
       "titrePage": "Cycle 4 (5ème, 4ème, 3ème)",
       "classements": [
         {
@@ -14714,6 +14878,56 @@
       "type": "video",
       "nature": "cours",
       "source": "Mon Cours De SVT",
+      "parties": [
+        {
+          "titre": "L'organisation des organismes pluricellulaire",
+          "url": "https://www.youtube.com/watch?v=CQ4V_NgfVP8&list=PLZVm1WQzNgrqTI2Ya-TxNiXKjGmGbGXv8"
+        },
+        {
+          "titre": "La spécialisation cellulaire",
+          "url": "https://www.youtube.com/watch?v=5eIEN5f6nLc&list=PLZVm1WQzNgrqTI2Ya-TxNiXKjGmGbGXv8"
+        },
+        {
+          "titre": "Le métabolisme des cellules",
+          "url": "https://www.youtube.com/watch?v=hW8SxpAwpBA&list=PLZVm1WQzNgrqTI2Ya-TxNiXKjGmGbGXv8"
+        },
+        {
+          "titre": "Les échelles de la biodiversité",
+          "url": "https://www.youtube.com/watch?v=M4VS9dgf7s8&list=PLZVm1WQzNgrqTI2Ya-TxNiXKjGmGbGXv8"
+        },
+        {
+          "titre": "La biodiversité change au cours du temps",
+          "url": "https://www.youtube.com/watch?v=hvFBqnF0rdg&list=PLZVm1WQzNgrqTI2Ya-TxNiXKjGmGbGXv8"
+        },
+        {
+          "titre": "La sélection naturelle - SVT - Seconde & Terminale",
+          "url": "https://www.youtube.com/watch?v=HpGKPi9v4cA&list=PLZVm1WQzNgrqTI2Ya-TxNiXKjGmGbGXv8"
+        },
+        {
+          "titre": "La sélection naturelle et sélection sexuelle",
+          "url": "https://www.youtube.com/watch?v=pTvwPaS0q8s&list=PLZVm1WQzNgrqTI2Ya-TxNiXKjGmGbGXv8"
+        },
+        {
+          "titre": "Dérive génétique et sélection naturelle - SVT - Seconde & Terminale",
+          "url": "https://www.youtube.com/watch?v=G7ResO61Qy0&list=PLZVm1WQzNgrqTI2Ya-TxNiXKjGmGbGXv8"
+        },
+        {
+          "titre": "La spéciation - SVT - Seconde & Terminale",
+          "url": "https://www.youtube.com/watch?v=P1XlvXINOPM&list=PLZVm1WQzNgrqTI2Ya-TxNiXKjGmGbGXv8"
+        },
+        {
+          "titre": "Dérive génétique",
+          "url": "https://www.youtube.com/watch?v=PuZwwdtFXyY&list=PLZVm1WQzNgrqTI2Ya-TxNiXKjGmGbGXv8"
+        },
+        {
+          "titre": "De la fécondation à la puberté",
+          "url": "https://www.youtube.com/watch?v=b2ae0eV1HHI&list=PLZVm1WQzNgrqTI2Ya-TxNiXKjGmGbGXv8"
+        },
+        {
+          "titre": "La sexualité humaine",
+          "url": "https://www.youtube.com/watch?v=9g3JjiP1q0E&list=PLZVm1WQzNgrqTI2Ya-TxNiXKjGmGbGXv8"
+        }
+      ],
       "titrePage": "L'organisation des organismes pluricellulaire - Seconde",
       "classements": [
         {
@@ -14728,6 +14942,52 @@
       "type": "video",
       "nature": "cours",
       "source": "Mon Cours De SVT",
+      "parties": [
+        {
+          "titre": "De l'atmosphère primitive à l'atmosphère actuelle",
+          "url": "https://www.youtube.com/watch?v=TyI3uZC8Dh0&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
+        },
+        {
+          "titre": "La couche d'ozone",
+          "url": "https://www.youtube.com/watch?v=YgCtFwiKOMk&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
+        },
+        {
+          "titre": "Le cycle du carbone",
+          "url": "https://www.youtube.com/watch?v=1lav2jCzXQU&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
+        },
+        {
+          "titre": "La distinction entre météorologie et climatologie",
+          "url": "https://www.youtube.com/watch?v=cGCYEXevHzI&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
+        },
+        {
+          "titre": "Les climats du passé et le changement climatique actuel",
+          "url": "https://www.youtube.com/watch?v=TuSEAWHdMp0&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
+        },
+        {
+          "titre": "Effet de serre et réchauffement climatique actuel",
+          "url": "https://www.youtube.com/watch?v=-S-UL6okpcs&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
+        },
+        {
+          "titre": "L'albédo, un paramètre climatique majeur - Enseignement scientifique - 1ère et Terminale",
+          "url": "https://www.youtube.com/watch?v=LjzuNZTgls8&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
+        },
+        {
+          "titre": "Réchauffement climatique actuel et rétroactions climatiques",
+          "url": "https://www.youtube.com/watch?v=xK0hRmObo3U&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
+        },
+        {
+          "titre": "Évaluer la biodiversité",
+          "url": "https://www.youtube.com/watch?v=Q2wcnuGRb24&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
+        },
+        {
+          "titre": "Conclusion Cours Hardy Weinberg - Terminale Enseignement Scientifique",
+          "url": "https://www.youtube.com/watch?v=xbelRqrohwc&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
+        },
+        {
+          "titre": "Modèle de Hardy Weinberg et exercice d'application - Terminale Enseignement scientifique",
+          "url": "https://www.youtube.com/watch?v=n2dAynAm4bo&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
+        }
+      ],
       "titrePage": "De l'atmosphère primitive à l'atmosphère actuelle - Enseignement scientifique - Terminale",
       "classements": [
         {
@@ -14742,6 +15002,184 @@
       "type": "video",
       "nature": "cours",
       "source": "Mon Cours De SVT",
+      "parties": [
+        {
+          "titre": "Place de la mitose et de la méiose dans le cycle de vie de l'humain",
+          "url": "https://www.youtube.com/watch?v=nCvW6mIOX-s&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "La mitose et le cycle cellulaire",
+          "url": "https://www.youtube.com/watch?v=H-EOh3wdIZw&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "La méiose",
+          "url": "https://www.youtube.com/watch?v=AONNMBArDis&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "Évolution de la quantité d'ADN au cours de la méiose",
+          "url": "https://www.youtube.com/watch?v=yOEafnPcPNQ&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "La réplication de l'ADN",
+          "url": "https://www.youtube.com/watch?v=oUzkBSqzPy0&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "Les mutations",
+          "url": "https://www.youtube.com/watch?v=gQT9ZdviEtU&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "L'histoire humaine lue dans son génome",
+          "url": "https://www.youtube.com/watch?v=OQFHNlJ-bw4&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "L'expression du patrimoine génétique (transcription et traduction)",
+          "url": "https://www.youtube.com/watch?v=6QDu6INLguk&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "La transcription",
+          "url": "https://www.youtube.com/watch?v=d3DyE2rMPiY&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "La traduction",
+          "url": "https://www.youtube.com/watch?v=LOBTGBl9psk&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "Du génotype au phénotype (ex. de la drépanocytose et de la mucoviscidose)",
+          "url": "https://www.youtube.com/watch?v=h-ifvDrJOgs&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "Les enzymes",
+          "url": "https://www.youtube.com/watch?v=ptWK2KI3xqU&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "Écosystème et interactions au sein de l'écosystème",
+          "url": "https://www.youtube.com/watch?v=V0Dr-RQy0EQ&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "Flux de matière et d'énergie dans un écosystème",
+          "url": "https://www.youtube.com/watch?v=eN_M8vNrVlg&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "La dynamique des écosystème",
+          "url": "https://www.youtube.com/watch?v=9VY5uBVh9mk&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "Services écosystémiques et dégradation des écosystème",
+          "url": "https://www.youtube.com/watch?v=7f4TdVYqbmM&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "Des contrastes entre les océans et les continents   Première Spécialité SVT",
+          "url": "https://www.youtube.com/watch?v=sC-kijFySCw&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "La structure interne de la Terre",
+          "url": "https://www.youtube.com/watch?v=9T17LRhiTKQ&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "Le géotherme et le gradient géothermique de la Terre   Première Spécialité SVT",
+          "url": "https://www.youtube.com/watch?v=d8qyWRg3ZC4&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "La mobilité horizontale de la lithosphère",
+          "url": "https://www.youtube.com/watch?v=Kku9VA-4eK8&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "Contextes, contraintes, comportements et déformations des roches",
+          "url": "https://www.youtube.com/watch?v=NycoWD-uEVg&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "Le magmatisme des zones de dorsale",
+          "url": "https://www.youtube.com/watch?v=MQzyLr_6Ttg&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "Deux types de dorsales : les dorsales rapides et les dorsales lentes",
+          "url": "https://www.youtube.com/watch?v=hekUl9DwIEA&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "L'évolution de la lithosphère océanique",
+          "url": "https://www.youtube.com/watch?v=e5GsBqGLZBI&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "Les zones de subduction",
+          "url": "https://www.youtube.com/watch?v=ol6r22I0MHw&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "Les zones de collision",
+          "url": "https://www.youtube.com/watch?v=ZIivxC-TNhY&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "Résumé de tout le thème de géologie",
+          "url": "https://www.youtube.com/watch?v=mj7LwImZFiw&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "La réponse immunitaire innée : l'inflammation",
+          "url": "https://www.youtube.com/watch?v=KrpeH6ccExU&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "La réponse immunitaire innée : la phagocytose",
+          "url": "https://www.youtube.com/watch?v=KVQf7vgUcQs&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "La réponse immunitaire adaptative",
+          "url": "https://www.youtube.com/watch?v=L6k0-psWdlo&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "Mémoire immunitaire et vaccination",
+          "url": "https://www.youtube.com/watch?v=-CvTEot8QM0&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "Variation génétique bactérienne et résistance aux antibiotiques",
+          "url": "https://www.youtube.com/watch?v=pSeoyD9m6ts&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "La cancérisation",
+          "url": "https://www.youtube.com/watch?v=ZSQHljCqwBQ&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "La maladies multifactorielles (cardio-vasculaires et cancers)",
+          "url": "https://www.youtube.com/watch?v=m8EgK9KFeK4&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "Cristallisation de la vanilline dans deux conditions expérimentales",
+          "url": "https://www.youtube.com/watch?v=K9Dok8SO430&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "SVT - Première - L'origine de la subduction",
+          "url": "https://www.youtube.com/watch?v=2j10VQvYzpo&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "SVT - Première - La fusion partielle des péridotites dans les zones de subduction",
+          "url": "https://www.youtube.com/watch?v=l7Jjspw-TFM&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "SVT - Première - Le magmatisme des zones de subduction",
+          "url": "https://www.youtube.com/watch?v=N9ZUzQcoTsQ&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "SVT - COURS - La structure et la fonction des anticorps",
+          "url": "https://www.youtube.com/watch?v=zwu705QkWfM&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "SVT - Première - Rôle des lymphocytes B dans la production d'anticorps",
+          "url": "https://www.youtube.com/watch?v=i40plJC5zMI&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "SVT - Première - Rôle des lymphocytes T cytotoxiques (mise en évidence expérimentale)",
+          "url": "https://www.youtube.com/watch?v=1j-8FEqM-Oo&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "SVT - Première - Rôle des lymphocytes T CD4 (mise en évidence expérimentale)",
+          "url": "https://www.youtube.com/watch?v=Pxi8WUwqnZ4&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "SVT - Première - Vaccins, réponse immunitaire secondaire et phénotype immunitaire (2ème partie)",
+          "url": "https://www.youtube.com/watch?v=Im9DZppQeFE&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        },
+        {
+          "titre": "SVT - Première - Vaccins, réponse immunitaire secondaire et phénotype immunitaire (1ère partie)",
+          "url": "https://www.youtube.com/watch?v=LfFEGHFADY0&list=PLZVm1WQzNgrrPzysCsO5wsVUlg5D0RR5u"
+        }
+      ],
       "titrePage": "Place de la mitose et de la méiose dans le cycle de vie de l'humain - Première Spécialité SVT",
       "classements": [
         {
@@ -14756,6 +15194,72 @@
       "type": "video",
       "nature": "cours",
       "source": "Mon Cours De SVT",
+      "parties": [
+        {
+          "titre": "Cristaux : les roches, des associations de cristaux",
+          "url": "https://www.youtube.com/watch?v=yU77o4g1udo&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "Cristaux : la formation de la halite - chlorure de sodium",
+          "url": "https://www.youtube.com/watch?v=5Lb9M4R27sg&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "Cristaux : roches magmatiques, cristal VS verre",
+          "url": "https://www.youtube.com/watch?v=zNX80e8Pbjs&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "Cristaux : une formule chimique, plusieurs cristaux",
+          "url": "https://www.youtube.com/watch?v=ucgXQyXiPHo&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "Cristaux : structures cristallines des êtres vivants",
+          "url": "https://www.youtube.com/watch?v=cKdpD_mk4Ng&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "Les cellules et l'histoire de la théorie cellulaire",
+          "url": "https://www.youtube.com/watch?v=tq1dmwgs-aY&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "La membrane plasmique - Première Enseignement scientifique",
+          "url": "https://www.youtube.com/watch?v=RBXMkPMgh2Y&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "La puissance solaire reçue par la Terre (calcul expliqué)",
+          "url": "https://www.youtube.com/watch?v=X9AEHEMl5LY&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "Le bilan radiatif de la Terre",
+          "url": "https://www.youtube.com/watch?v=Xglp9tkrsM0&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "Le spectre d'absorption de l'atmosphère",
+          "url": "https://www.youtube.com/watch?v=MOlkgbN49ws&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "L'albédo, un paramètre climatique majeur - Enseignement scientifique - 1ère et Terminale",
+          "url": "https://www.youtube.com/watch?v=LjzuNZTgls8&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "Photosynthèse et puissance solaire reçue par les feuilles",
+          "url": "https://www.youtube.com/watch?v=n3g9qgDWnEE&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "Importance planétaire de la photosynthèse",
+          "url": "https://www.youtube.com/watch?v=ZA9SWShop74&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "Formation du charbon et du pétrole",
+          "url": "https://www.youtube.com/watch?v=wJ0Fm41-zwI&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "Le bilan thermique du corps humain",
+          "url": "https://www.youtube.com/watch?v=CPkmN5eKuz0&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "L'histoire des estimations de l'âge de la Terre",
+          "url": "https://www.youtube.com/watch?v=YnGalatOuoE&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        }
+      ],
       "titrePage": "Cristaux : les roches, des associations de cristaux - Enseignement scientifique - 1ère",
       "classements": [
         {
