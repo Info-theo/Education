@@ -681,42 +681,92 @@ button {
 
 .parts summary {
   cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  margin: 0 -10px;
+  border-radius: 10px;
   font-weight: 700;
   color: var(--resource-link, var(--accent));
   list-style: none;
+}
+
+.parts summary:hover {
+  background: var(--resource-badge-bg, var(--accent-soft));
 }
 
 .parts summary::-webkit-details-marker {
   display: none;
 }
 
-.parts summary::before {
-  content: "▸ ";
-  display: inline-block;
-  transition: transform 0.2s ease;
+.parts-hint {
+  margin-left: auto;
+  font-size: 0.82rem;
+  font-weight: 600;
+  opacity: 0.8;
 }
 
-.parts[open] summary::before {
-  transform: rotate(90deg);
+.parts-hint::after {
+  content: "Afficher ▾";
 }
 
-.parts ul {
-  margin: 8px 0 0;
+.parts[open] .parts-hint::after {
+  content: "Masquer ▴";
+}
+
+.parts ol {
+  margin: 6px 0 0;
   padding: 0;
   list-style: none;
+  counter-reset: chapitre;
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 2px;
+}
+
+.parts ol.parts-long {
+  max-height: 320px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.parts li {
+  counter-increment: chapitre;
 }
 
 .parts a {
-  display: block;
-  padding: 8px 10px;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 7px 10px;
   border-radius: 10px;
   color: var(--ink);
   text-decoration: none;
   font-size: 0.92rem;
   font-weight: 600;
+}
+
+.parts a::before {
+  content: counter(chapitre);
+  flex: 0 0 auto;
+  min-width: 1.6em;
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--resource-link, var(--accent));
+  opacity: 0.75;
+}
+
+.parts a span {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.parts a svg {
+  flex: 0 0 auto;
+  align-self: center;
+  opacity: 0.5;
 }
 
 .parts a:hover {

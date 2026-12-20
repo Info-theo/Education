@@ -12,7 +12,7 @@ import { rechercher } from "../lib/recherche";
 import StarRating from "../components/StarRating";
 import FavoriButton from "../components/FavoriButton";
 import { CycleIcon, IntegreIcon, KindIcon, MatiereIcon, NiveauIcon, SiteIcon, ToutIcon } from "../components/Icon";
-import { ArrowLeft, Building2, ExternalLink, Globe, House, Lightbulb, Pin, Search, SearchX } from "lucide-react";
+import { ArrowLeft, Building2, ExternalLink, Globe, House, Lightbulb, ListOrdered, Pin, Search, SearchX } from "lucide-react";
 import { KINDS, byNature, kindInfo, matchesKind, natureOf, type Kind } from "../lib/kinds";
 import { codeLangue, langueOf, languesPresentes, nomLangue } from "../lib/langues";
 
@@ -1041,16 +1041,22 @@ export function ResourceCard({
 
         {r.sousRessources?.length ? (
           <details className="parts">
-            <summary>{plural(r.sousRessources.length, "partie")}</summary>
-            <ul>
+            <summary>
+              <ListOrdered size="1em" aria-hidden="true" />
+              <span className="parts-label">
+                {plural(r.sousRessources.length, r.nature === "cours" ? "chapitre" : "partie")}
+              </span>
+              <span className="parts-hint" aria-hidden="true" />
+            </summary>
+            <ol className={r.sousRessources.length > 12 ? "parts-long" : undefined}>
               {r.sousRessources.map((sub) => (
                 <li key={sub.url}>
                   <a href={sub.url} target="_blank" rel="noreferrer">
-                    {sub.titre} <ExternalLink size="0.9em" aria-hidden="true" />
+                    <span>{sub.titre}</span> <ExternalLink size="0.9em" aria-hidden="true" />
                   </a>
                 </li>
               ))}
-            </ul>
+            </ol>
           </details>
         ) : null}
 
