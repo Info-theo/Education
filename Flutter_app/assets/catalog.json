@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T21:16:24.224Z",
+  "generatedAt": "2026-12-20T21:22:23.579Z",
   "ordreNiveaux": [
     "CP",
     "CE1",
@@ -8402,6 +8402,86 @@
       "niveau": "Première",
       "matiere": "Enseignement scientifique",
       "chapitre": "",
+      "titre": "Enseignement scientifique en Première : playlist de cours en vidéo (Mon Cours De SVT)",
+      "type": "video",
+      "nature": "cours",
+      "source": "Mon Cours De SVT",
+      "url": "https://www.youtube.com/watch?v=yU77o4g1udo&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF",
+      "langue": "fr",
+      "titrePage": "Cristaux : les roches, des associations de cristaux - Enseignement scientifique - 1ère",
+      "sousRessources": [
+        {
+          "titre": "Cristaux : les roches, des associations de cristaux",
+          "url": "https://www.youtube.com/watch?v=yU77o4g1udo&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "Cristaux : la formation de la halite - chlorure de sodium",
+          "url": "https://www.youtube.com/watch?v=5Lb9M4R27sg&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "Cristaux : roches magmatiques, cristal VS verre",
+          "url": "https://www.youtube.com/watch?v=zNX80e8Pbjs&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "Cristaux : une formule chimique, plusieurs cristaux",
+          "url": "https://www.youtube.com/watch?v=ucgXQyXiPHo&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "Cristaux : structures cristallines des êtres vivants",
+          "url": "https://www.youtube.com/watch?v=cKdpD_mk4Ng&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "Les cellules et l'histoire de la théorie cellulaire",
+          "url": "https://www.youtube.com/watch?v=tq1dmwgs-aY&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "La membrane plasmique - Première Enseignement scientifique",
+          "url": "https://www.youtube.com/watch?v=RBXMkPMgh2Y&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "La puissance solaire reçue par la Terre (calcul expliqué)",
+          "url": "https://www.youtube.com/watch?v=X9AEHEMl5LY&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "Le bilan radiatif de la Terre",
+          "url": "https://www.youtube.com/watch?v=Xglp9tkrsM0&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "Le spectre d'absorption de l'atmosphère",
+          "url": "https://www.youtube.com/watch?v=MOlkgbN49ws&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "L'albédo, un paramètre climatique majeur - Enseignement scientifique - 1ère et Terminale",
+          "url": "https://www.youtube.com/watch?v=LjzuNZTgls8&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "Photosynthèse et puissance solaire reçue par les feuilles",
+          "url": "https://www.youtube.com/watch?v=n3g9qgDWnEE&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "Importance planétaire de la photosynthèse",
+          "url": "https://www.youtube.com/watch?v=ZA9SWShop74&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "Formation du charbon et du pétrole",
+          "url": "https://www.youtube.com/watch?v=wJ0Fm41-zwI&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "Le bilan thermique du corps humain",
+          "url": "https://www.youtube.com/watch?v=CPkmN5eKuz0&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        },
+        {
+          "titre": "L'histoire des estimations de l'âge de la Terre",
+          "url": "https://www.youtube.com/watch?v=YnGalatOuoE&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
+        }
+      ],
+      "sourceFile": "Première/Enseignement scientifique",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "Première",
+      "matiere": "Enseignement scientifique",
+      "chapitre": "",
       "titre": "Enseignement scientifique en Première : vidéos et révisions",
       "type": "link",
       "nature": "ressource",
@@ -10633,86 +10713,6 @@
       "niveau": "Première",
       "matiere": "SVT",
       "chapitre": "",
-      "titre": "Cours première SVT",
-      "type": "video",
-      "nature": "cours",
-      "source": "Mon Cours De SVT",
-      "url": "https://www.youtube.com/watch?v=yU77o4g1udo&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF",
-      "langue": "fr",
-      "titrePage": "Cristaux : les roches, des associations de cristaux - Enseignement scientifique - 1ère",
-      "sousRessources": [
-        {
-          "titre": "Cristaux : les roches, des associations de cristaux",
-          "url": "https://www.youtube.com/watch?v=yU77o4g1udo&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
-        },
-        {
-          "titre": "Cristaux : la formation de la halite - chlorure de sodium",
-          "url": "https://www.youtube.com/watch?v=5Lb9M4R27sg&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
-        },
-        {
-          "titre": "Cristaux : roches magmatiques, cristal VS verre",
-          "url": "https://www.youtube.com/watch?v=zNX80e8Pbjs&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
-        },
-        {
-          "titre": "Cristaux : une formule chimique, plusieurs cristaux",
-          "url": "https://www.youtube.com/watch?v=ucgXQyXiPHo&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
-        },
-        {
-          "titre": "Cristaux : structures cristallines des êtres vivants",
-          "url": "https://www.youtube.com/watch?v=cKdpD_mk4Ng&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
-        },
-        {
-          "titre": "Les cellules et l'histoire de la théorie cellulaire",
-          "url": "https://www.youtube.com/watch?v=tq1dmwgs-aY&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
-        },
-        {
-          "titre": "La membrane plasmique - Première Enseignement scientifique",
-          "url": "https://www.youtube.com/watch?v=RBXMkPMgh2Y&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
-        },
-        {
-          "titre": "La puissance solaire reçue par la Terre (calcul expliqué)",
-          "url": "https://www.youtube.com/watch?v=X9AEHEMl5LY&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
-        },
-        {
-          "titre": "Le bilan radiatif de la Terre",
-          "url": "https://www.youtube.com/watch?v=Xglp9tkrsM0&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
-        },
-        {
-          "titre": "Le spectre d'absorption de l'atmosphère",
-          "url": "https://www.youtube.com/watch?v=MOlkgbN49ws&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
-        },
-        {
-          "titre": "L'albédo, un paramètre climatique majeur - Enseignement scientifique - 1ère et Terminale",
-          "url": "https://www.youtube.com/watch?v=LjzuNZTgls8&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
-        },
-        {
-          "titre": "Photosynthèse et puissance solaire reçue par les feuilles",
-          "url": "https://www.youtube.com/watch?v=n3g9qgDWnEE&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
-        },
-        {
-          "titre": "Importance planétaire de la photosynthèse",
-          "url": "https://www.youtube.com/watch?v=ZA9SWShop74&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
-        },
-        {
-          "titre": "Formation du charbon et du pétrole",
-          "url": "https://www.youtube.com/watch?v=wJ0Fm41-zwI&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
-        },
-        {
-          "titre": "Le bilan thermique du corps humain",
-          "url": "https://www.youtube.com/watch?v=CPkmN5eKuz0&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
-        },
-        {
-          "titre": "L'histoire des estimations de l'âge de la Terre",
-          "url": "https://www.youtube.com/watch?v=YnGalatOuoE&list=PLZVm1WQzNgrqaGIfYbtQDyk-1aanyxVDF"
-        }
-      ],
-      "sourceFile": "Première/SVT",
-      "courseLabel": "cours"
-    },
-    {
-      "niveau": "Première",
-      "matiere": "SVT",
-      "chapitre": "",
       "titre": "Premiere spécialité SVT",
       "type": "video",
       "nature": "cours",
@@ -11089,6 +11089,66 @@
       "url": "https://svtlyceedevienne.com/term-ens-scientifique/",
       "langue": "fr",
       "titrePage": "Term Ens. Scientifique – SVT au lycée",
+      "sourceFile": "Terminale/Enseignement scientifique",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "Terminale",
+      "matiere": "Enseignement scientifique",
+      "chapitre": "",
+      "titre": "Enseignement scientifique en Terminale : playlist de cours en vidéo (Mon Cours De SVT)",
+      "type": "video",
+      "nature": "cours",
+      "source": "Mon Cours De SVT",
+      "url": "https://www.youtube.com/watch?v=TyI3uZC8Dh0&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym",
+      "langue": "fr",
+      "titrePage": "De l'atmosphère primitive à l'atmosphère actuelle - Enseignement scientifique - Terminale",
+      "sousRessources": [
+        {
+          "titre": "De l'atmosphère primitive à l'atmosphère actuelle",
+          "url": "https://www.youtube.com/watch?v=TyI3uZC8Dh0&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
+        },
+        {
+          "titre": "La couche d'ozone",
+          "url": "https://www.youtube.com/watch?v=YgCtFwiKOMk&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
+        },
+        {
+          "titre": "Le cycle du carbone",
+          "url": "https://www.youtube.com/watch?v=1lav2jCzXQU&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
+        },
+        {
+          "titre": "La distinction entre météorologie et climatologie",
+          "url": "https://www.youtube.com/watch?v=cGCYEXevHzI&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
+        },
+        {
+          "titre": "Les climats du passé et le changement climatique actuel",
+          "url": "https://www.youtube.com/watch?v=TuSEAWHdMp0&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
+        },
+        {
+          "titre": "Effet de serre et réchauffement climatique actuel",
+          "url": "https://www.youtube.com/watch?v=-S-UL6okpcs&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
+        },
+        {
+          "titre": "L'albédo, un paramètre climatique majeur - Enseignement scientifique - 1ère et Terminale",
+          "url": "https://www.youtube.com/watch?v=LjzuNZTgls8&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
+        },
+        {
+          "titre": "Réchauffement climatique actuel et rétroactions climatiques",
+          "url": "https://www.youtube.com/watch?v=xK0hRmObo3U&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
+        },
+        {
+          "titre": "Évaluer la biodiversité",
+          "url": "https://www.youtube.com/watch?v=Q2wcnuGRb24&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
+        },
+        {
+          "titre": "Conclusion Cours Hardy Weinberg - Terminale Enseignement Scientifique",
+          "url": "https://www.youtube.com/watch?v=xbelRqrohwc&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
+        },
+        {
+          "titre": "Modèle de Hardy Weinberg et exercice d'application - Terminale Enseignement scientifique",
+          "url": "https://www.youtube.com/watch?v=n2dAynAm4bo&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
+        }
+      ],
       "sourceFile": "Terminale/Enseignement scientifique",
       "courseLabel": "cours"
     },
@@ -13212,66 +13272,6 @@
       "url": "https://www.vivelessvt.com/lycee/programme-de-specialite-svt-en-classe-de-terminale/",
       "langue": "fr",
       "titrePage": "Programme de spécialité SVT en classe de terminale",
-      "sourceFile": "Terminale/SVT",
-      "courseLabel": "cours"
-    },
-    {
-      "niveau": "Terminale",
-      "matiere": "SVT",
-      "chapitre": "",
-      "titre": "Playlist de Terminale SVT",
-      "type": "video",
-      "nature": "cours",
-      "source": "Mon Cours De SVT",
-      "url": "https://www.youtube.com/watch?v=TyI3uZC8Dh0&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym",
-      "langue": "fr",
-      "titrePage": "De l'atmosphère primitive à l'atmosphère actuelle - Enseignement scientifique - Terminale",
-      "sousRessources": [
-        {
-          "titre": "De l'atmosphère primitive à l'atmosphère actuelle",
-          "url": "https://www.youtube.com/watch?v=TyI3uZC8Dh0&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
-        },
-        {
-          "titre": "La couche d'ozone",
-          "url": "https://www.youtube.com/watch?v=YgCtFwiKOMk&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
-        },
-        {
-          "titre": "Le cycle du carbone",
-          "url": "https://www.youtube.com/watch?v=1lav2jCzXQU&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
-        },
-        {
-          "titre": "La distinction entre météorologie et climatologie",
-          "url": "https://www.youtube.com/watch?v=cGCYEXevHzI&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
-        },
-        {
-          "titre": "Les climats du passé et le changement climatique actuel",
-          "url": "https://www.youtube.com/watch?v=TuSEAWHdMp0&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
-        },
-        {
-          "titre": "Effet de serre et réchauffement climatique actuel",
-          "url": "https://www.youtube.com/watch?v=-S-UL6okpcs&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
-        },
-        {
-          "titre": "L'albédo, un paramètre climatique majeur - Enseignement scientifique - 1ère et Terminale",
-          "url": "https://www.youtube.com/watch?v=LjzuNZTgls8&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
-        },
-        {
-          "titre": "Réchauffement climatique actuel et rétroactions climatiques",
-          "url": "https://www.youtube.com/watch?v=xK0hRmObo3U&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
-        },
-        {
-          "titre": "Évaluer la biodiversité",
-          "url": "https://www.youtube.com/watch?v=Q2wcnuGRb24&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
-        },
-        {
-          "titre": "Conclusion Cours Hardy Weinberg - Terminale Enseignement Scientifique",
-          "url": "https://www.youtube.com/watch?v=xbelRqrohwc&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
-        },
-        {
-          "titre": "Modèle de Hardy Weinberg et exercice d'application - Terminale Enseignement scientifique",
-          "url": "https://www.youtube.com/watch?v=n2dAynAm4bo&list=PLZVm1WQzNgrofQ8RWPVR1U_HIz4bf9Fym"
-        }
-      ],
       "sourceFile": "Terminale/SVT",
       "courseLabel": "cours"
     },
