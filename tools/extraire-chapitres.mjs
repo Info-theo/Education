@@ -4,7 +4,9 @@
 //
 // Usage (depuis la racine du dépôt) :
 //   node tools/extraire-chapitres.mjs                       propose : écrit chapitres-proposes.json et .md (locaux)
-//   node tools/extraire-chapitres.mjs --nature cours,exercices   natures à traiter (défaut : cours)
+//   node tools/extraire-chapitres.mjs --nature cours,exercices   natures à traiter (défaut : cours ; « tout » pour toutes)
+//   node tools/extraire-chapitres.mjs --depuis <commit>     ne traite que les ressources ajoutées depuis ce commit
+//                                                           (toutes natures, sauf si --nature est donné)
 //   node tools/extraire-chapitres.mjs --appliquer           recopie dans catalogue.json les propositions
 //                                                           « sûres » de chapitres-proposes.json
 //   node tools/extraire-chapitres.mjs --appliquer --aussi-incertaines
@@ -19,9 +21,11 @@
 //      ressemblent à des chapitres (numéro, « chapitre », « séquence », « thème »…, ou titres de longueur
 //      raisonnable), « incertaine » sinon. Au-delà de 60 liens, on ne garde que ceux qui ressemblent à
 //      des chapitres.
-// Les vidéos (YouTube…) et les cours qui ont déjà des chapitres ne sont pas traités.
+// Playlists YouTube : chaque vidéo de la playlist devient un chapitre (proposition « sûre »).
+// Les autres vidéos et les ressources qui ont déjà des chapitres ne sont pas traitées.
 import fs from "node:fs";
 import path from "node:path";
+import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { ecrireCatalogue, lireCatalogue } from "./catalog.mjs";
 
@@ -32,7 +36,9 @@ const argValue = (name, def) => {
   return i >= 0 ? args[i + 1] : def;
 };
 const PROPOSITIONS = path.join(repoRoot, "chapitres-proposes.json");
-const NATURES = new Set(argValue("--nature", "cours").split(","));
+const DEPUIS = argValue("--depuis");
+const NATURES = new Set(argValue("--nature", DEPUIS ? "tout" : "cours").split(","));
+const natureOk = (n) => NATURES.has("tout") || NATURES.has(n);
 const TIMEOUT_MS = 20000;
 const CONCURRENCE = 8;
 const MAX_CHAPITRES = 60;
@@ -182,12 +188,55 @@ function evaluer(chapitres) {
 }
 
 /* ------------------------------------------------------------------ */
+/* Playlists YouTube                                                   */
+/* ------------------------------------------------------------------ */
+
+// La page publique de la playlist contient ses premières vidéos (jusqu'à 100) dans ytInitialData.
+async function videosDePlaylist(url) {
+  const id = new URL(url).searchParams.get("list");
+  try {
+    const rep = await fetch(`https://www.youtube.com/playlist?list=${id}&hl=fr`, {
+      headers: { "User-Agent": USER_AGENT, "Accept-Language": "fr", Cookie: "CONSENT=YES+1; SOCS=CAI" },
+      signal: AbortSignal.timeout(TIMEOUT_MS),
+    });
+    const json = (await rep.text()).match(/var ytInitialData = (\{.*?\});<\/script>/s)?.[1];
+    const chapitres = [];
+    const vues = new Set();
+    const visiter = (o) => {
+      if (!o || typeof o !== "object") return;
+      const v = o.playlistVideoRenderer;
+      const l = o.lockupViewModel;
+      const vid = v?.videoId ?? (/VIDEO/.test(l?.contentType ?? "") ? l.contentId : null);
+      const titre = v ? (v.title?.runs?.[0]?.text ?? v.title?.simpleText) : l?.metadata?.lockupMetadataViewModel?.title?.content;
+      if (vid && titre && !vues.has(vid)) {
+        vues.add(vid);
+        chapitres.push({ titre, url: `https://www.youtube.com/watch?v=${vid}&list=${id}` });
+      }
+      for (const k in o) visiter(o[k]);
+    };
+    if (json) visiter(JSON.parse(json));
+    return { chapitres, confiance: chapitres.length ? "sure" : "aucune" };
+  } catch (e) {
+    return { erreur: String(e.message ?? e), chapitres: [], confiance: "aucune" };
+  }
+}
+
+/* ------------------------------------------------------------------ */
 /* Proposition                                                         */
 /* ------------------------------------------------------------------ */
 
 const cat = lireCatalogue();
+const anciennes = DEPUIS
+  ? new Set(JSON.parse(execFileSync("git", ["show", `${DEPUIS}:catalogue.json`], { cwd: repoRoot, maxBuffer: 1e8 }).toString()).ressources.map((r) => r.url))
+  : null;
+const estPlaylist = (u) => /youtube\.com\/.*[?&]list=/.test(u);
 const aTraiter = cat.ressources.filter(
-  (r) => NATURES.has(r.nature) && !r.parties?.length && r.statut !== "archive" && r.type !== "video" && !/youtube\.com|youtu\.be|dailymotion|vimeo/.test(r.url)
+  (r) =>
+    natureOk(r.nature) &&
+    !r.parties?.length &&
+    r.statut !== "archive" &&
+    (!anciennes || !anciennes.has(r.url)) &&
+    (estPlaylist(r.url) || (r.type !== "video" && !/youtube\.com|youtu\.be|dailymotion|vimeo/.test(r.url)))
 );
 console.error(`${aTraiter.length} ressources à examiner.`);
 
@@ -199,6 +248,11 @@ await Promise.all(
     while (suivant < aTraiter.length) {
       const i = suivant++;
       const r = aTraiter[i];
+      if (estPlaylist(r.url)) {
+        propositions[i] = { url: r.url, titre: r.titre, ...(await videosDePlaylist(r.url)) };
+        faits++;
+        continue;
+      }
       const page = await telecharger(r.url);
       propositions[i] = page.erreur
         ? { url: r.url, titre: r.titre, erreur: page.erreur, chapitres: [], confiance: "aucune" }

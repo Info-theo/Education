@@ -2988,6 +2988,72 @@
       "titre": "Cours de physique-chimie en MPI (Lycée Charles Coëffin)",
       "nature": "cours",
       "source": "Cahier de prépa",
+      "parties": [
+        {
+          "titre": "E1 Révisions et complément sur le filtrage analogique des signaux",
+          "url": "https://cahier-de-prepa.fr/mpi-coeffin/docs?rep=280"
+        },
+        {
+          "titre": "E2 Conversion analogique numérique et filtrage numérique",
+          "url": "https://cahier-de-prepa.fr/mpi-coeffin/docs?rep=281"
+        },
+        {
+          "titre": "E3 Circuits logiques",
+          "url": "https://cahier-de-prepa.fr/mpi-coeffin/docs?rep=282"
+        },
+        {
+          "titre": "EM1 Electrostatique",
+          "url": "https://cahier-de-prepa.fr/mpi-coeffin/docs?rep=283"
+        },
+        {
+          "titre": "EM2 Magnétostatique",
+          "url": "https://cahier-de-prepa.fr/mpi-coeffin/docs?rep=292"
+        },
+        {
+          "titre": "C1 Evolution d'un système chimique",
+          "url": "https://cahier-de-prepa.fr/mpi-coeffin/docs?rep=294"
+        },
+        {
+          "titre": "C2 Réactions acido-basiques en solution acqueuse",
+          "url": "https://cahier-de-prepa.fr/mpi-coeffin/docs?rep=296"
+        },
+        {
+          "titre": "M1 Frottements solides",
+          "url": "https://cahier-de-prepa.fr/mpi-coeffin/docs?rep=297"
+        },
+        {
+          "titre": "M2 Référentiels non-Galiléen",
+          "url": "https://cahier-de-prepa.fr/mpi-coeffin/docs?rep=298"
+        },
+        {
+          "titre": "C3 Réactions d'oxydoréduction en solution aqueuse",
+          "url": "https://cahier-de-prepa.fr/mpi-coeffin/docs?rep=305"
+        },
+        {
+          "titre": "EM3 Champ électromagnétique",
+          "url": "https://cahier-de-prepa.fr/mpi-coeffin/docs?rep=307"
+        },
+        {
+          "titre": "EM4 Ondes électromagnétiques dans le vide",
+          "url": "https://cahier-de-prepa.fr/mpi-coeffin/docs?rep=308"
+        },
+        {
+          "titre": "EM5 Propagation d'ondes électromagnétiques dans un plasma",
+          "url": "https://cahier-de-prepa.fr/mpi-coeffin/docs?rep=311"
+        },
+        {
+          "titre": "EM6 Ondes électromagnétiques et conducteurs",
+          "url": "https://cahier-de-prepa.fr/mpi-coeffin/docs?rep=314"
+        },
+        {
+          "titre": "Physique-Chimie/2026-2027/Cours/14_EM6 Ondes électromagnétiques et conducteurs/EM6 Ondes électromagnétiques et conducteurs Veleve",
+          "url": "https://cahier-de-prepa.fr/mpi-coeffin/download?id=1814&v=1a646"
+        },
+        {
+          "titre": "Physique-Chimie/2026-2027/Cours/14_EM6 Ondes électromagnétiques et conducteurs/EM6 Ondes électromagnétiques et conducteurs Vprof",
+          "url": "https://cahier-de-prepa.fr/mpi-coeffin/download?id=1815&v=1a646"
+        }
+      ],
       "titrePage": "Documents à télécharger - Physique-Chimie",
       "classements": [
         {
@@ -4015,6 +4081,40 @@
       "titre": "SNT en Seconde",
       "nature": "cours",
       "source": "Physique-Chimie et SNT (forge des communs numériques éducatifs)",
+      "parties": [
+        {
+          "titre": "Internet",
+          "url": "https://fabiengoudemand.forge.apps.education.fr/physique-chimie/pages/snt/chapitres/internet.html"
+        },
+        {
+          "titre": "Le Web",
+          "url": "https://fabiengoudemand.forge.apps.education.fr/physique-chimie/pages/snt/chapitres/web.html"
+        },
+        {
+          "titre": "Les réseaux sociaux",
+          "url": "https://fabiengoudemand.forge.apps.education.fr/physique-chimie/pages/snt/chapitres/reseaux-sociaux.html"
+        },
+        {
+          "titre": "Les données structurées et leur traitement",
+          "url": "https://fabiengoudemand.forge.apps.education.fr/physique-chimie/pages/snt/chapitres/donnees-structurees.html"
+        },
+        {
+          "titre": "Localisation, cartographie et mobilité",
+          "url": "https://fabiengoudemand.forge.apps.education.fr/physique-chimie/pages/snt/chapitres/localisation-cartographie.html"
+        },
+        {
+          "titre": "Photographie numérique",
+          "url": "https://fabiengoudemand.forge.apps.education.fr/physique-chimie/pages/snt/chapitres/photographie-numerique.html"
+        },
+        {
+          "titre": "Informatique embarquée et objets connectés",
+          "url": "https://fabiengoudemand.forge.apps.education.fr/physique-chimie/pages/snt/chapitres/objets-connectes.html"
+        },
+        {
+          "titre": "Python",
+          "url": "https://fabiengoudemand.forge.apps.education.fr/physique-chimie/pages/snt/chapitres/python.html"
+        }
+      ],
       "titrePage": "SNT — Cours, activités et ressources — Physique-Chimie",
       "classements": [
         {
@@ -7628,6 +7728,16 @@
       "titre": "Cours de SVT 6eme Collège Francois d'Assise",
       "nature": "cours",
       "source": "Collège François d'Assise (SVT)",
+      "parties": [
+        {
+          "titre": "A. Le vivant et sa diversité",
+          "url": "https://svt.francois-d-assise.fr/6.html"
+        },
+        {
+          "titre": "B. La Terre, une planète vivante",
+          "url": "https://svt.francois-d-assise.fr/7.html"
+        }
+      ],
       "titrePage": "Cours et activités de SVT niveau 6ème",
       "classements": [
         {
@@ -7641,6 +7751,20 @@
       "titre": "Cours de SVT 5eme Collège Francois d'Assise",
       "nature": "cours",
       "source": "Collège François d'Assise (SVT)",
+      "parties": [
+        {
+          "titre": "A. Planète Terre, environnement et action humaine",
+          "url": "https://svt.francois-d-assise.fr/cinquiemepartiea.html"
+        },
+        {
+          "titre": "B. Corps humain et santé",
+          "url": "https://svt.francois-d-assise.fr/cinquiemepartieb.html"
+        },
+        {
+          "titre": "C. Le vivant et son évolution",
+          "url": "https://svt.francois-d-assise.fr/cinquiemepartiec.html"
+        }
+      ],
       "titrePage": "Cours et activités de SVT niveau 5ème",
       "classements": [
         {
@@ -7654,6 +7778,20 @@
       "titre": "Cours de SVT 4eme Collège Francois d'Assise",
       "nature": "cours",
       "source": "Collège François d'Assise (SVT)",
+      "parties": [
+        {
+          "titre": "A. Planète Terre, environnement et action humaine",
+          "url": "https://svt.francois-d-assise.fr/quatriemepartiea.html"
+        },
+        {
+          "titre": "B. Le vivant et son évolution",
+          "url": "https://svt.francois-d-assise.fr/quatriemepartieb.html"
+        },
+        {
+          "titre": "C. Corps humain et santé",
+          "url": "https://svt.francois-d-assise.fr/quatriemepartiec.html"
+        }
+      ],
       "titrePage": "Cours et activités de SVT niveau 4ème",
       "classements": [
         {
@@ -7667,6 +7805,20 @@
       "titre": "Cours de SVT 3eme Collège Francois d'Assise",
       "nature": "cours",
       "source": "Collège François d'Assise (SVT)",
+      "parties": [
+        {
+          "titre": "A. Corps humain et santé",
+          "url": "https://svt.francois-d-assise.fr/troisiemepartiea.html"
+        },
+        {
+          "titre": "B. Planète Terre, environnement et action humaine",
+          "url": "https://svt.francois-d-assise.fr/troisiemepartieb.html"
+        },
+        {
+          "titre": "C. Le vivant et son évolution",
+          "url": "https://svt.francois-d-assise.fr/troisiemepartiec.html"
+        }
+      ],
       "titrePage": "Cours et activités de SVT niveau 3ème",
       "classements": [
         {
@@ -9436,6 +9588,44 @@
       "titre": "Histoire 6ème",
       "nature": "cours",
       "source": "histoiregeographie.net",
+      "parties": [
+        {
+          "titre": "Les débuts de l’humanité",
+          "url": "https://www.histoiregeographie.net/6%C3%A8me/histoire/th%C3%A8me-1/les-d%C3%A9buts-de-lhumanit%C3%A9"
+        },
+        {
+          "titre": "La « révolution » néolithique",
+          "url": "https://www.histoiregeographie.net/6%C3%A8me/histoire/th%C3%A8me-1/la-r%C3%A9volution-n%C3%A9olithique"
+        },
+        {
+          "titre": "Premiers États, premières écritures",
+          "url": "https://www.histoiregeographie.net/6%C3%A8me/histoire/th%C3%A8me-1/premiers-%C3%A9tats-premi%C3%A8res-%C3%A9critures"
+        },
+        {
+          "titre": "Le monde des cités grecques",
+          "url": "https://www.histoiregeographie.net/6%C3%A8me/histoire/th%C3%A8me-2/le-monde-des-cit%C3%A9s-grecques"
+        },
+        {
+          "titre": "Rome du mythe à l’histoire",
+          "url": "https://www.histoiregeographie.net/6%C3%A8me/histoire/th%C3%A8me-2/rome-du-mythe-%C3%A0-lhistoire"
+        },
+        {
+          "titre": "La naissance du monothéisme juif dans un monde polythéiste",
+          "url": "https://www.histoiregeographie.net/6%C3%A8me/histoire/th%C3%A8me-2/la-naissance-du-monoth%C3%A9isme-juif-dans-un-monde-polyth%C3%A9iste"
+        },
+        {
+          "titre": "Conquêtes, paix romaine et romanisation",
+          "url": "https://www.histoiregeographie.net/6%C3%A8me/histoire/th%C3%A8me-3/conqu%C3%AAtes-paix-romaine-et-romanisation"
+        },
+        {
+          "titre": "Des chrétiens dans l'Empire",
+          "url": "https://www.histoiregeographie.net/6%C3%A8me/histoire/th%C3%A8me-3/des-chr%C3%A9tiens-dans-lempire"
+        },
+        {
+          "titre": "Les relations de l'Empire romain avec les autres mondes anciens : l’ancienne route de la soie et la Chine des Han",
+          "url": "https://www.histoiregeographie.net/6%C3%A8me/histoire/th%C3%A8me-3/les-relations-de-lempire-romain-avec-les-autres-mondes-anciens-lancienn"
+        }
+      ],
       "titrePage": "Histoire – Géographie - Histoire 👑",
       "classements": [
         {
@@ -12704,6 +12894,72 @@
       "titre": "Cours et exercices de maths 6ème - Yvan Monka",
       "nature": "cours",
       "source": "Maths et Tiques (Yvan Monka)",
+      "parties": [
+        {
+          "titre": "Nombres entiers et décimaux",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/cours-de-maths-niveau-sixieme#1"
+        },
+        {
+          "titre": "Addition, soustraction, multiplication",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/cours-de-maths-niveau-sixieme#2"
+        },
+        {
+          "titre": "Division, durées",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/cours-de-maths-niveau-sixieme#3"
+        },
+        {
+          "titre": "Fractions",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/cours-de-maths-niveau-sixieme#4"
+        },
+        {
+          "titre": "Proportionnalité",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/cours-de-maths-niveau-sixieme#5"
+        },
+        {
+          "titre": "Pourcentages",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/cours-de-maths-niveau-sixieme#6"
+        },
+        {
+          "titre": "Gestion de données, probabilités",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/cours-de-maths-niveau-sixieme#7"
+        },
+        {
+          "titre": "Parallèles et perpendiculaires (rappels)",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/cours-de-maths-niveau-sixieme#8"
+        },
+        {
+          "titre": "Distances et cercles",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/cours-de-maths-niveau-sixieme#9"
+        },
+        {
+          "titre": "Angles",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/cours-de-maths-niveau-sixieme#10"
+        },
+        {
+          "titre": "Triangles",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/cours-de-maths-niveau-sixieme#11"
+        },
+        {
+          "titre": "Quadrilatères (rappels)",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/cours-de-maths-niveau-sixieme#12"
+        },
+        {
+          "titre": "Symétrie axiale",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/cours-de-maths-niveau-sixieme#13"
+        },
+        {
+          "titre": "Périmètres",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/cours-de-maths-niveau-sixieme#14"
+        },
+        {
+          "titre": "Aires",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/cours-de-maths-niveau-sixieme#15"
+        },
+        {
+          "titre": "Solides et volumes",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/cours-de-maths-niveau-sixieme#16"
+        }
+      ],
       "titrePage": "6e",
       "classements": [
         {
@@ -12717,6 +12973,68 @@
       "titre": "Cours et exercices de maths 5ème - Yvan Monka",
       "nature": "cours",
       "source": "Maths et Tiques (Yvan Monka)",
+      "parties": [
+        {
+          "titre": "Règles de calcul",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-cinquieme#1"
+        },
+        {
+          "titre": "Fractions",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-cinquieme#2"
+        },
+        {
+          "titre": "Divisibilité",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-cinquieme#3"
+        },
+        {
+          "titre": "Calculs avec les nombres relatifs",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-cinquieme#4"
+        },
+        {
+          "titre": "Calcul littéral",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-cinquieme#5"
+        },
+        {
+          "titre": "Équations",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-cinquieme#6"
+        },
+        {
+          "titre": "Proportionnalité",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-cinquieme#7"
+        },
+        {
+          "titre": "Statistiques et probabilités",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-cinquieme#8"
+        },
+        {
+          "titre": "Nombres relatifs et repérage",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-cinquieme#9"
+        },
+        {
+          "titre": "Triangles",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-cinquieme#10"
+        },
+        {
+          "titre": "Angles",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-cinquieme#11"
+        },
+        {
+          "titre": "Symétries",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-cinquieme#12"
+        },
+        {
+          "titre": "Parallélogrammes",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-cinquieme#13"
+        },
+        {
+          "titre": "Aires",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-cinquieme#14"
+        },
+        {
+          "titre": "Solides et volumes",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-cinquieme#15"
+        }
+      ],
       "titrePage": "5e",
       "classements": [
         {
@@ -12730,6 +13048,48 @@
       "titre": "Cours et exercices de maths Première - Yvan Monka",
       "nature": "cours",
       "source": "Maths et Tiques (Yvan Monka)",
+      "parties": [
+        {
+          "titre": "Second degré",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere#1"
+        },
+        {
+          "titre": "Généralités sur les suites",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere#2"
+        },
+        {
+          "titre": "Suites arithmétiques, suites géométriques",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere#3"
+        },
+        {
+          "titre": "Dérivation",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere#4"
+        },
+        {
+          "titre": "Fonction exponentielle",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere#5"
+        },
+        {
+          "titre": "Trigonométrie",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere#6"
+        },
+        {
+          "titre": "Produit scalaire",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere#7"
+        },
+        {
+          "titre": "Géométrie repérée",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere#8"
+        },
+        {
+          "titre": "Probabilités conditionnelles et indépendance",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere#9"
+        },
+        {
+          "titre": "Variables aléatoires",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere#10"
+        }
+      ],
       "titrePage": "1ère",
       "classements": [
         {
@@ -12743,6 +13103,68 @@
       "titre": "Cours et exercices de maths 1re technologique - Yvan Monka",
       "nature": "cours",
       "source": "Maths et Tiques (Yvan Monka)",
+      "parties": [
+        {
+          "titre": "Les suites",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere-tech#1"
+        },
+        {
+          "titre": "Généralités sur les fonctions",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere-tech#2"
+        },
+        {
+          "titre": "Fonctions polynômes de degré 2",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere-tech#3"
+        },
+        {
+          "titre": "Dérivation (sauf STI2D – STL)",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere-tech#5"
+        },
+        {
+          "titre": "Statistiques",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere-tech#7"
+        },
+        {
+          "titre": "Probabilités conditionnelles et indépendance",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere-tech#8"
+        },
+        {
+          "titre": "Variables aléatoires",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere-tech#9"
+        },
+        {
+          "titre": "Loi de bernoulli",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere-tech#10"
+        },
+        {
+          "titre": "Géométrie plane",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere-tech#11"
+        },
+        {
+          "titre": "Géométrie dans l’espace",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere-tech#12"
+        },
+        {
+          "titre": "Trigonométrie",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere-tech#13"
+        },
+        {
+          "titre": "Produit scalaire",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere-tech#14"
+        },
+        {
+          "titre": "Nombres complexes (uniquement STI2D)",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere-tech#15"
+        },
+        {
+          "titre": "Dérivation",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere-tech#16"
+        },
+        {
+          "titre": "Primitives",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-premiere-tech#17"
+        }
+      ],
       "titrePage": "1ère Techno",
       "classements": [
         {
@@ -12756,6 +13178,64 @@
       "titre": "Cours et exercices de maths 4ème - Yvan Monka",
       "nature": "cours",
       "source": "Maths et Tiques (Yvan Monka)",
+      "parties": [
+        {
+          "titre": "Divisibilité et nombres premiers",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-quatrieme#0"
+        },
+        {
+          "titre": "Nombres relatifs",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-quatrieme#1"
+        },
+        {
+          "titre": "Fractions",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-quatrieme#2"
+        },
+        {
+          "titre": "Puissances",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-quatrieme#3"
+        },
+        {
+          "titre": "Calcul littéral",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-quatrieme#4"
+        },
+        {
+          "titre": "Équations",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-quatrieme#5"
+        },
+        {
+          "titre": "Proportionnalité",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-quatrieme#6"
+        },
+        {
+          "titre": "Probabilités",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-quatrieme#7"
+        },
+        {
+          "titre": "Statistiques",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-quatrieme#8"
+        },
+        {
+          "titre": "Théorème de pythagore",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-quatrieme#9"
+        },
+        {
+          "titre": "Théorème de thalès",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-quatrieme#10"
+        },
+        {
+          "titre": "Cosinus",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-quatrieme#11"
+        },
+        {
+          "titre": "Translation",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-quatrieme#12"
+        },
+        {
+          "titre": "Espace",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-quatrieme#13"
+        }
+      ],
       "titrePage": "4e",
       "classements": [
         {
@@ -12769,6 +13249,68 @@
       "titre": "Cours et exercices de maths Seconde - Yvan Monka",
       "nature": "cours",
       "source": "Maths et Tiques (Yvan Monka)",
+      "parties": [
+        {
+          "titre": "Calcul littéral",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-seconde#1"
+        },
+        {
+          "titre": "Fractions, puissances, racines carrées",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-seconde#2"
+        },
+        {
+          "titre": "Nombres réels",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-seconde#3"
+        },
+        {
+          "titre": "Arithmétique",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-seconde#4"
+        },
+        {
+          "titre": "Équations, inéquations",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-seconde#5"
+        },
+        {
+          "titre": "Les vecteurs",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-seconde#6"
+        },
+        {
+          "titre": "Vecteurs et repérage",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-seconde#7"
+        },
+        {
+          "titre": "Droites du plan",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-seconde#8"
+        },
+        {
+          "titre": "Systèmes d’équations et droites",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-seconde#9"
+        },
+        {
+          "titre": "Notion de fonction",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-seconde#10"
+        },
+        {
+          "titre": "Les fonctions de référence",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-seconde#11"
+        },
+        {
+          "titre": "Variations d’une fonction",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-seconde#12"
+        },
+        {
+          "titre": "Information chiffrée",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-seconde#13"
+        },
+        {
+          "titre": "Statistiques",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-seconde#14"
+        },
+        {
+          "titre": "Probabilités",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-seconde#15"
+        }
+      ],
       "titrePage": "2nde",
       "classements": [
         {
@@ -12782,6 +13324,92 @@
       "titre": "Cours et exercices de maths Terminale - Yvan Monka",
       "nature": "cours",
       "source": "Maths et Tiques (Yvan Monka)",
+      "parties": [
+        {
+          "titre": "Les suites",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminale#1"
+        },
+        {
+          "titre": "Limite des fonctions",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminale#2"
+        },
+        {
+          "titre": "Dérivation",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminale#3"
+        },
+        {
+          "titre": "Continuité des fonctions",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminale#4"
+        },
+        {
+          "titre": "Convexité",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminale#5"
+        },
+        {
+          "titre": "Fonction logarithme népérien",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminale#6"
+        },
+        {
+          "titre": "Fonctions trigonométriques",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminale#7"
+        },
+        {
+          "titre": "Primitives et éq. différentielles",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminale#8"
+        },
+        {
+          "titre": "Calcul intégral",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminale#9"
+        },
+        {
+          "titre": "Combinatoire et dénombrement",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminale#10"
+        },
+        {
+          "titre": "Vecteurs, droites et plans de l’espace",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminale#11"
+        },
+        {
+          "titre": "Orthogonalité dans l’espace",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminale#12"
+        },
+        {
+          "titre": "Représentations paramétriques et équations cartésiennes",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminale#13"
+        },
+        {
+          "titre": "Loi binomiale",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminale#14"
+        },
+        {
+          "titre": "Loi des grands nombres",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminale#15"
+        },
+        {
+          "titre": "Nombres complexes",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminale#27"
+        },
+        {
+          "titre": "Équations polynomiales",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminale#28"
+        },
+        {
+          "titre": "Divisibilité et congruences",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminale#29"
+        },
+        {
+          "titre": "PGCD et nombres premiers",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminale#30"
+        },
+        {
+          "titre": "Matrices",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminale#31"
+        },
+        {
+          "titre": "Graphes",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminale#32"
+        }
+      ],
       "titrePage": "Tale",
       "classements": [
         {
@@ -12795,6 +13423,64 @@
       "titre": "Cours et exercices de maths Terminale technologique - Yvan Monka",
       "nature": "cours",
       "source": "Maths et Tiques (Yvan Monka)",
+      "parties": [
+        {
+          "titre": "Les suites",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminalet#1"
+        },
+        {
+          "titre": "Fonctions exponentielles",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminalet#2"
+        },
+        {
+          "titre": "Fonction logarithme décimal",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminalet#3"
+        },
+        {
+          "titre": "Fonction inverse",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminalet#4"
+        },
+        {
+          "titre": "Probabilités conditionnelles",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminalet#5"
+        },
+        {
+          "titre": "Variables aléatoires",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminalet#6"
+        },
+        {
+          "titre": "Statistique",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminalet#7"
+        },
+        {
+          "titre": "Coniques",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminalet#8"
+        },
+        {
+          "titre": "Intégration",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminalet#10"
+        },
+        {
+          "titre": "Fonctions exponentielles",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminalet#11"
+        },
+        {
+          "titre": "Fonction logarithme népérien",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminalet#12"
+        },
+        {
+          "titre": "Fonctions composées",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminalet#13"
+        },
+        {
+          "titre": "Équations différentielles",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminalet#14"
+        },
+        {
+          "titre": "Nombres complexes",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-terminalet#15"
+        }
+      ],
       "titrePage": "Tale Techno",
       "classements": [
         {
@@ -12808,6 +13494,68 @@
       "titre": "Cours et exercices de maths 3ème - Yvan Monka",
       "nature": "cours",
       "source": "Maths et Tiques (Yvan Monka)",
+      "parties": [
+        {
+          "titre": "Calculs numériques",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-troisieme#1"
+        },
+        {
+          "titre": "Développements",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-troisieme#2"
+        },
+        {
+          "titre": "Factorisations",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-troisieme#3"
+        },
+        {
+          "titre": "Équations",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-troisieme#4"
+        },
+        {
+          "titre": "Arithmétique",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-troisieme#6"
+        },
+        {
+          "titre": "Notion de fonction",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-troisieme#7"
+        },
+        {
+          "titre": "Fonctions affines",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-troisieme#8"
+        },
+        {
+          "titre": "Proportionnalité",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-troisieme#9"
+        },
+        {
+          "titre": "Probabilités",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-troisieme#10"
+        },
+        {
+          "titre": "Statistiques",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-troisieme#11"
+        },
+        {
+          "titre": "Théorème de thalès",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-troisieme#12"
+        },
+        {
+          "titre": "Triangles semblables",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-troisieme#13"
+        },
+        {
+          "titre": "Trigonométrie",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-troisieme#14"
+        },
+        {
+          "titre": "Transformations",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-troisieme#15"
+        },
+        {
+          "titre": "Espace",
+          "url": "https://www.maths-et-tiques.fr/index.php/cours-maths/niveau-troisieme#16"
+        }
+      ],
       "titrePage": "3e",
       "classements": [
         {
