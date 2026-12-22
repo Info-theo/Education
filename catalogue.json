@@ -4591,36 +4591,6 @@
       "titre": "Cours d'Histoire-Géographie 3ème",
       "nature": "cours",
       "source": "histographie.net",
-      "parties": [
-        {
-          "titre": "H1 Thème 1 L’Europe et les guerres totales 1914-1918 · totalitarismes · Seconde Guerre mondiale",
-          "url": "https://histographie.net/3e/theme-1-histoire-3e/"
-        },
-        {
-          "titre": "H2 Thème 2 Le monde depuis 1945 Guerre froide · décolonisation · Europe · monde depuis 1989",
-          "url": "https://histographie.net/3e/theme-2-histoire/"
-        },
-        {
-          "titre": "H3 Thème 3 La République française République · société française · Ve République",
-          "url": "https://histographie.net/3e/theme-3-histoire-republique-francaise/"
-        },
-        {
-          "titre": "G1 Thème 1 Dynamiques territoriales de la France Aires urbaines · espaces productifs · faibles densités",
-          "url": "https://histographie.net/3e/theme-1-geo/"
-        },
-        {
-          "titre": "G2 Thème 2 Aménager le territoire Inégalités · aménagement · territoires ultramarins",
-          "url": "https://histographie.net/3e/theme-2-geo/"
-        },
-        {
-          "titre": "G3 Thème 3 La France et l’Union européenne UE · territoires européens · France et Europe dans le monde",
-          "url": "https://histographie.net/3e/theme-3-geo/"
-        },
-        {
-          "titre": "Commencer",
-          "url": "https://histographie.net/3e/qcm-3e-brevet/"
-        }
-      ],
       "titrePage": "3e - HISTOgraphie.net",
       "classements": [
         {
@@ -4634,40 +4604,6 @@
       "titre": "Cours d'Histoire-Géographie 4ème",
       "nature": "cours",
       "source": "histographie.net",
-      "parties": [
-        {
-          "titre": "H1 Thème 1 Lumières et révolutions Esclavage · Lumières · contestations · révolutions",
-          "url": "https://histographie.net/4e/histoire-4e/"
-        },
-        {
-          "titre": "H2 Thème 2 L’Europe et le monde au XIXe siècle Industrialisation · sociétés · colonisation",
-          "url": "https://histographie.net/4e/theme-2-le-19e-siecle/"
-        },
-        {
-          "titre": "H3 Thème 3 La France au XIXe siècle Vote · République · société · culture politique",
-          "url": "https://histographie.net/4e/theme-3-histoire/"
-        },
-        {
-          "titre": "G1 Thème 1 L’urbanisation du monde Villes · métropoles · espaces urbains",
-          "url": "https://histographie.net/4e/geographie-4e/"
-        },
-        {
-          "titre": "G2 Thème 2 Les mobilités humaines Migrations · tourisme · flux · mobilités",
-          "url": "https://histographie.net/4e/theme-2-geo/"
-        },
-        {
-          "titre": "G3 Thème 3 Espaces et mondialisation Mers · océans · littoraux · territoires",
-          "url": "https://histographie.net/4e/theme-3-geo/"
-        },
-        {
-          "titre": "Accéder aux fiches repères audio 4e",
-          "url": "https://histographie.net/4e/ma-fiche-repere-4e/"
-        },
-        {
-          "titre": "Commencer",
-          "url": "https://histographie.net/4e/entrainement-qcm-4e/"
-        }
-      ],
       "titrePage": "4e - HISTOgraphie.net",
       "classements": [
         {
@@ -4681,40 +4617,6 @@
       "titre": "Cours d'Histoire-Géographie 5ème",
       "nature": "cours",
       "source": "histographie.net",
-      "parties": [
-        {
-          "titre": "H1 Thème 1 Chrétientés et islam Empires · religions · échanges · conflits",
-          "url": "https://histographie.net/5e/theme-1-histoire-vie-xiiie-siecles/"
-        },
-        {
-          "titre": "H2 Thème 2 L’Occident féodal Seigneurs · paysans · Église · villes · pouvoir royal",
-          "url": "https://histographie.net/5e/theme-2-histoire-xie-xve-siecles/"
-        },
-        {
-          "titre": "H3 Thème 3 L’Europe s’ouvre au monde Renaissance · découvertes · réformes · monarchie",
-          "url": "https://histographie.net/5e/theme-3-histoire-xvie-xviie/"
-        },
-        {
-          "titre": "G1 Thème 1 Démographie et développement Population · croissance · pauvreté · inégalités",
-          "url": "https://histographie.net/5e/theme-1-geo/"
-        },
-        {
-          "titre": "G2 Thème 2 Des ressources à gérer Eau · énergie · alimentation · développement durable",
-          "url": "https://histographie.net/5e/geographie-5e/"
-        },
-        {
-          "titre": "G3 Thème 3 Risques et changement global Risques · vulnérabilités · climat · adaptation",
-          "url": "https://histographie.net/5e/theme-3-geo-changement-global-risques/"
-        },
-        {
-          "titre": "Accéder aux fiches repères audio 5e",
-          "url": "https://histographie.net/5e/fiches-reperes-audio-5e/"
-        },
-        {
-          "titre": "Accéder au QCM",
-          "url": "https://histographie.net/5e/entrainement-qcm/"
-        }
-      ],
       "titrePage": "5e - HISTOgraphie.net",
       "classements": [
         {
@@ -4728,36 +4630,6 @@
       "titre": "Cours d'Histoire-Géographie 6ème",
       "nature": "cours",
       "source": "histographie.net",
-      "parties": [
-        {
-          "titre": "H1 Thème 1 Humanité et migrations Premiers humains · migrations · premières sociétés",
-          "url": "https://histographie.net/6e/theme-1/"
-        },
-        {
-          "titre": "H2 Thème 2 Récits, croyances et citoyenneté Grecs · cités · croyances · Méditerranée antique",
-          "url": "https://histographie.net/6e/theme-2-histoire-ier-millenaire-avant-j-c/"
-        },
-        {
-          "titre": "H3 Thème 3 L’Empire romain Rome · Empire · romanisation · christianisme",
-          "url": "https://histographie.net/6e/histoire-6e/"
-        },
-        {
-          "titre": "G1 Thème 1 Habiter les littoraux Littoraux · paysages · activités · façons d’habiter",
-          "url": "https://histographie.net/6e/geographie-6e/"
-        },
-        {
-          "titre": "G2 Thème 2 Habiter une métropole Grandes villes · habitants · paysages · ville de demain",
-          "url": "https://histographie.net/6e/theme-2-geo/"
-        },
-        {
-          "titre": "G3 Thème 3 Habiter un espace de faible densité Faibles densités · contraintes · façons d’habiter",
-          "url": "https://histographie.net/6e/theme-3-geo-espaces-peu-peuples/"
-        },
-        {
-          "titre": "Commencer",
-          "url": "https://histographie.net/6e/entrainement-qcm-6e/"
-        }
-      ],
       "titrePage": "6e - HISTOgraphie.net",
       "classements": [
         {
@@ -4771,20 +4643,6 @@
       "titre": "Cours d'Histoire-Géographie pour le CE1",
       "nature": "cours",
       "source": "histographie.net",
-      "parties": [
-        {
-          "titre": "Fiche repères PDF",
-          "url": "https://histographie.net/wp-content/uploads/2025/08/CE1-Histoire-Theme-1-fiche-reperes-2025-.pdf"
-        },
-        {
-          "titre": "Mon année CE1 Histoire",
-          "url": "https://histographie.net/wp-content/uploads/2026/07/mon-annee-CE1-histoire-2026.pdf"
-        },
-        {
-          "titre": "Mon année CE1 Géographie",
-          "url": "https://histographie.net/wp-content/uploads/2026/07/mon-annee-CE1-Geographie-2026.pdf"
-        }
-      ],
       "titrePage": "CE1 - HISTOgraphie.net",
       "classements": [
         {
@@ -4798,20 +4656,6 @@
       "titre": "Cours d'Histoire-Géographie pour le CE2",
       "nature": "cours",
       "source": "histographie.net",
-      "parties": [
-        {
-          "titre": "Fiche repères PDF",
-          "url": "https://histographie.net/wp-content/uploads/2025/09/CE2-Histoire-Theme-1-fiche-reperes-2025.pdf"
-        },
-        {
-          "titre": "Mon année CE2 Histoire",
-          "url": "https://histographie.net/wp-content/uploads/2026/07/mon-annee-CE2-HISTOIRE-2026.pdf"
-        },
-        {
-          "titre": "Mon année CE2 Géographie",
-          "url": "https://histographie.net/wp-content/uploads/2026/07/mon-annee-CE2-Geographie-2026.pdf"
-        }
-      ],
       "titrePage": "CE2 - HISTOgraphie.net",
       "classements": [
         {
@@ -4825,32 +4669,6 @@
       "titre": "Cours d'Histoire-Géographie pour le CM1",
       "nature": "cours",
       "source": "histographie.net",
-      "parties": [
-        {
-          "titre": "Fiche repères audio PDF",
-          "url": "https://histographie.net/wp-content/uploads/2026/08/CM1-H-T1-FICHE-REPERE-AUDIO-MAJ-1-2026.pdf"
-        },
-        {
-          "titre": "Fiche repères DYS PDF adapté",
-          "url": "https://histographie.net/wp-content/uploads/2026/07/CM1-DYSLEXIQUE-FICHE-REPERE-AUDIO-Histoire-T1-La-vie-quotidienne-au-Moyenn-age-MAJ1.pdf"
-        },
-        {
-          "titre": "Activités élève PDF",
-          "url": "https://histographie.net/wp-content/uploads/2026/08/CM1-H-T1-ACTIVITES-MAJ-3.pdf"
-        },
-        {
-          "titre": "Mon année CM1 Histoire",
-          "url": "https://histographie.net/wp-content/uploads/2026/08/CM1-MON-ANNEE-MAJ-3-2026.pdf"
-        },
-        {
-          "titre": "Dossier prof Accès codé",
-          "url": "https://histographie.net/wp-content/uploads/2026/08/CM1-Histoire-T1-Dossier-PROF-MAJ-1-2026_protected.pdf"
-        },
-        {
-          "titre": "Mon année CM1 Géographie",
-          "url": "https://histographie.net/wp-content/uploads/2026/07/mon-annee-CM1-MAJ1-2026.pdf"
-        }
-      ],
       "titrePage": "CM1 - HISTOgraphie.net",
       "classements": [
         {
@@ -4864,36 +4682,6 @@
       "titre": "Cours d'Histoire-Géographie pour le CM2",
       "nature": "cours",
       "source": "histographie.net",
-      "parties": [
-        {
-          "titre": "Fiche repères PDF",
-          "url": "https://histographie.net/wp-content/uploads/2025/10/CM2-Histoire-Theme-1-fiche-reperes-2025.pdf"
-        },
-        {
-          "titre": "Mon année CM2 Histoire",
-          "url": "https://histographie.net/wp-content/uploads/2026/07/mon-annee-CM2-histoire.pdf"
-        },
-        {
-          "titre": "Fiche repères PDF avec audio",
-          "url": "https://histographie.net/wp-content/uploads/2026/12/CM2-Histoire-T6-FICHE-REPERES-AUDIO.pdf"
-        },
-        {
-          "titre": "Fiche repères DYS PDF avec audio",
-          "url": "https://histographie.net/wp-content/uploads/2026/12/CM2-DYSLEXIQUE-FICHE-REPERE-AUDIO-Histoire-T6.pdf"
-        },
-        {
-          "titre": "Activités élèves PDF",
-          "url": "https://histographie.net/wp-content/uploads/2026/12/CM2-Histoire-T6-ACTIVITES.pdf"
-        },
-        {
-          "titre": "Dossier professeur Accès codé",
-          "url": "https://histographie.net/wp-content/uploads/2026/12/CM2-Histoire-T6-Dossier-profs-_protected.pdf"
-        },
-        {
-          "titre": "Mon année CM2 Géographie",
-          "url": "https://histographie.net/wp-content/uploads/2026/07/mon-annee-de-CM2-en-geo-MAJ-3-2026.pdf"
-        }
-      ],
       "titrePage": "CM2 - HISTOgraphie.net",
       "classements": [
         {
@@ -4907,32 +4695,6 @@
       "titre": "Cours d'Histoire-Géographie pour le CP",
       "nature": "cours",
       "source": "histographie.net",
-      "parties": [
-        {
-          "titre": "Fiche repères audio PDF",
-          "url": "https://histographie.net/wp-content/uploads/2026/08/CP-FICHE-REPERE-AUDIO-Histoire-T1-2026.pdf"
-        },
-        {
-          "titre": "Fiche repères DYS PDF adapté",
-          "url": "https://histographie.net/wp-content/uploads/2026/08/CP-DYSLEXIQUE-FICHE-REPERE-AUDIO-Histoire-T1.pdf"
-        },
-        {
-          "titre": "Activités élève PDF",
-          "url": "https://histographie.net/wp-content/uploads/2026/09/CP-ACTIVITES-ELEVES-Histoire-T1-MAJ-2-2026.pdf"
-        },
-        {
-          "titre": "Mon année CP Histoire",
-          "url": "https://histographie.net/wp-content/uploads/2026/07/MON-annee-CP-HISTOIRE.pdf"
-        },
-        {
-          "titre": "Dossier prof Accès codé",
-          "url": "https://histographie.net/wp-content/uploads/2026/09/CP-Histoire-T1-Dossier-PROF-MAJ-4-2026_protected.pdf"
-        },
-        {
-          "titre": "Mon année CP Géographie",
-          "url": "https://histographie.net/wp-content/uploads/2026/07/MON-annee-CP-GEOGRAPHIE.pdf"
-        }
-      ],
       "titrePage": "CP - HISTOgraphie.net",
       "classements": [
         {
@@ -6042,20 +5804,6 @@
       "titre": "Cours de français en CM1, programmes 2025 (La classe de Mallory)",
       "nature": "cours",
       "source": "La classe de Mallory (Mallory, professeure des écoles)",
-      "parties": [
-        {
-          "titre": "Leçons français CM1",
-          "url": "https://laclassedemallory.net/wp-content/uploads/2025/07/lecons-francais-cm1-2-1.pdf"
-        },
-        {
-          "titre": "Télécharger la fiche de récolte des mots clés et la solution",
-          "url": "https://laclassedemallory.net/wp-content/uploads/2025/07/mots-cles-francais-cm1.pdf"
-        },
-        {
-          "titre": "Télécharger le manuel français CM1",
-          "url": "https://laclassedemallory.net/wp-content/uploads/2025/07/exercices-francais-cm1.pdf"
-        }
-      ],
       "titrePage": "Français CM1 – Programmes 2025 – Mémo leçons + exercices – La classe de Mallory",
       "classements": [
         {
@@ -6069,24 +5817,6 @@
       "titre": "Leçons de mathématiques en CM1, programmes 2025 (La classe de Mallory)",
       "nature": "cours",
       "source": "La classe de Mallory",
-      "parties": [
-        {
-          "titre": "Télécharger le fichier mémo maths CM1",
-          "url": "https://laclassedemallory.net/wp-content/uploads/2025/07/lecons-maths-cm1-5.pdf"
-        },
-        {
-          "titre": "Télécharger le fichier mémo maths CM1 – v2 (maj 2026-2027)",
-          "url": "https://laclassedemallory.net/wp-content/uploads/2025/07/Lecons-maths-CM1.pdf"
-        },
-        {
-          "titre": "Télécharger la fiche de récolte des mots clés et la solution",
-          "url": "https://laclassedemallory.net/wp-content/uploads/2025/07/mots-cles-maths-cm1-.pdf"
-        },
-        {
-          "titre": "Télécharger le manuel maths CM1",
-          "url": "https://laclassedemallory.net/wp-content/uploads/2025/07/exercices-maths-6.pdf"
-        }
-      ],
       "titrePage": "Maths CM1 – Programmes 2025 – Mémo leçons + exercices – La classe de Mallory",
       "classements": [
         {
@@ -6100,20 +5830,6 @@
       "titre": "Cours de français en CM2, programmes 2025 (La classe de Mallory)",
       "nature": "cours",
       "source": "La classe de Mallory (Mallory, professeure des écoles)",
-      "parties": [
-        {
-          "titre": "Leçons français CM2",
-          "url": "https://laclassedemallory.net/wp-content/uploads/2025/07/lecons-francais-cm2-2-2.pdf"
-        },
-        {
-          "titre": "Télécharger la fiche de récolte des mots clés et la solution",
-          "url": "https://laclassedemallory.net/wp-content/uploads/2025/07/mots-cles-francais-cm2.pdf"
-        },
-        {
-          "titre": "Télécharger le manuel français CM2",
-          "url": "https://laclassedemallory.net/wp-content/uploads/2025/07/exercices-francais-cm2-1.pdf"
-        }
-      ],
       "titrePage": "Français CM2 – Programmes 2025 – Mémo leçons + exercices – La classe de Mallory",
       "classements": [
         {
@@ -6127,28 +5843,6 @@
       "titre": "Leçons de mathématiques en CM2, programmes 2025 (La classe de Mallory)",
       "nature": "cours",
       "source": "La classe de Mallory",
-      "parties": [
-        {
-          "titre": "Télécharger le fichier mémo maths CM2",
-          "url": "https://laclassedemallory.net/wp-content/uploads/2025/07/lecons-maths-cm2-2-1.pdf"
-        },
-        {
-          "titre": "Télécharger le fichier mémo maths CM2 v2 ( màj 2026-2027",
-          "url": "https://laclassedemallory.net/wp-content/uploads/2025/07/Lecons-maths-CM2-.pdf"
-        },
-        {
-          "titre": "Télécharger la fiche de récolte des mots clés et la solution",
-          "url": "https://laclassedemallory.net/wp-content/uploads/2025/07/mots-cles-maths-cm2.pdf"
-        },
-        {
-          "titre": "Télécharger le manuel maths CM2",
-          "url": "https://laclassedemallory.net/wp-content/uploads/2025/07/exercices-maths-cm2.pdf"
-        },
-        {
-          "titre": "Télécharger le manuel maths CM2 v2 ( màj 2026-2027)",
-          "url": "https://laclassedemallory.net/wp-content/uploads/2025/07/Exercices-maths-CM2.pdf"
-        }
-      ],
       "titrePage": "Maths CM2 – Programmes 2025 – Mémo leçons + exercices – La classe de Mallory",
       "classements": [
         {
