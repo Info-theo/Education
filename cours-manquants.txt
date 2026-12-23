@@ -1,5 +1,5 @@
 COURS MANQUANTS
-Généré le 20/12/2026 par tools/missing-courses.mjs à partir de catalogue.json.
+Généré le 23/12/2026 par tools/missing-courses.mjs à partir de catalogue.json.
 
 Une matière n'est couverte que si elle a au moins un vrai cours (nature « cours », page ou
 document, hors vidéo). Les exercices seuls, les vidéos et les ressources générales (Lumni…)
@@ -8,44 +8,33 @@ Matières attendues : programme simplifié (tronc commun + spécialités les plu
 Pour ajouter un cours : page /admin/ du site.
 
 CP
-  ✓ Avec cours : Histoire-Géographie (1)
+  ✓ Avec cours : Français (1), Mathématiques (1), Histoire-Géographie (1), EMC (1), Sciences (1)
   ✗ Pas de vrai cours (seulement exercices ou vidéos) :
-      - Français : 1 ressource
-      - Mathématiques : 1 exercice, 1 ressource
       - Anglais : 2 ressources
-      - EMC : 2 ressources
   · Hors programme attendu, sans cours : Arts : 1 ressource ; EPS : 1 ressource
 
 CE1
-  ✓ Avec cours : Français (1), Mathématiques (1), Histoire-Géographie (1)
+  ✓ Avec cours : Français (2), Mathématiques (2), Histoire-Géographie (1), Sciences (1), EMC (1)
   ✗ Pas de vrai cours (seulement exercices ou vidéos) :
       - Anglais : 2 ressources
-      - Sciences : 1 ressource
-      - EMC : 2 ressources
   · Hors programme attendu, sans cours : Arts : 1 ressource ; EPS : 1 ressource
 
 CE2
-  ✓ Avec cours : Français (1), Mathématiques (1), Histoire-Géographie (1)
+  ✓ Avec cours : Français (2), Mathématiques (2), Histoire-Géographie (1), Sciences (1), EMC (1)
   ✗ Pas de vrai cours (seulement exercices ou vidéos) :
       - Anglais : 2 ressources
-      - Sciences : 1 ressource
-      - EMC : 2 ressources
   · Hors programme attendu, sans cours : Arts : 1 ressource ; EPS : 1 ressource
 
 CM1
-  ✓ Avec cours : Français (1), Mathématiques (1), Histoire-Géographie (1)
+  ✓ Avec cours : Français (2), Mathématiques (2), Histoire-Géographie (2), Sciences (1), EMC (1)
   ✗ Pas de vrai cours (seulement exercices ou vidéos) :
       - Anglais : 3 ressources
-      - Sciences : 2 ressources
-      - EMC : 3 ressources
   · Hors programme attendu, sans cours : Arts : 1 ressource ; EPS : 1 ressource
 
 CM2
-  ✓ Avec cours : Français (1), Mathématiques (1), Histoire-Géographie (1)
+  ✓ Avec cours : Français (2), Mathématiques (2), Histoire-Géographie (2), Sciences (1), EMC (1)
   ✗ Pas de vrai cours (seulement exercices ou vidéos) :
       - Anglais : 3 ressources
-      - Sciences : 2 ressources
-      - EMC : 3 ressources
   · Hors programme attendu, sans cours : Arts : 1 ressource ; EPS : 1 ressource
 
 6ème
@@ -201,20 +190,18 @@ M2
 
 RÉCAPITULATIF PAR MATIÈRE (niveaux sans vrai cours)
   Anglais (16) : CP, CE1, CE2, CM1, CM2, 6ème, 5ème, 4ème, 3ème, Seconde, Première, Terminale, ECG 1, ECG 2, Hypokhâgne, Khâgne
-  EMC (10) : CP, CE1, CE2, CM1, CM2, 6ème, 5ème, 4ème, 3ème, Terminale
   Informatique (7) : PCSI, PTSI, BCPST 1, PC, PSI, PT, BCPST 2
   Espagnol (6) : 5ème, 4ème, 3ème, Seconde, Première, Terminale
+  EMC (5) : 6ème, 5ème, 4ème, 3ème, Terminale
   Histoire-Géographie (4) : ECG 1, ECG 2, Hypokhâgne, Khâgne
   Philosophie (4) : ECG 1, ECG 2, Hypokhâgne, Khâgne
-  Sciences (4) : CE1, CE2, CM1, CM2
   Sciences de l'ingénieur (4) : MPSI, MP2I, PCSI, L1
-  Français (3) : CP, Hypokhâgne, Khâgne
+  Français (2) : Hypokhâgne, Khâgne
   Langues anciennes (2) : Hypokhâgne, Khâgne
   Lettres et sciences humaines (2) : L1, L2
   SVT (2) : BCPST 1, BCPST 2
   ESH (1) : ECG 2
-  Mathématiques (1) : CP
   Physique-Chimie (1) : BCPST 2
   Technologie (1) : 6ème
 
-Total : 68 cours manquants (46 avec seulement exercices ou vidéos, 22 sans aucune ressource).
+Total : 57 cours manquants (35 avec seulement exercices ou vidéos, 22 sans aucune ressource).

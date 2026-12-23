@@ -1223,6 +1223,10 @@
       "url": "https://eyssette.forge.apps.education.fr/2024/philo-g/c/index.html"
     },
     {
+      "nom": "Maître Lucas",
+      "url": "https://maitrelucas.fr/"
+    },
+    {
       "nom": "Manuel de maths 4e (forge des communs numériques éducatifs)",
       "url": "https://jvincent1.forge.apps.education.fr/manuel-maths-4e/"
     },
@@ -5954,6 +5958,1164 @@
         {
           "niveau": "Première",
           "matiere": "NSI (option)"
+        }
+      ]
+    },
+    {
+      "url": "https://maitrelucas.fr/ce1/enseignement-moral-civique-ce1/",
+      "titre": "Enseignement moral et civique en CE1 : leçons en vidéo",
+      "nature": "cours",
+      "source": "Maître Lucas",
+      "parties": [
+        {
+          "titre": "Les valeurs de la République",
+          "url": "https://maitrelucas.fr/ce1/enseignement-moral-civique-ce1/?_sft_Sujets=acquerir-et-partager-les-valeurs-de-la-republique"
+        },
+        {
+          "titre": "Culture civique",
+          "url": "https://maitrelucas.fr/ce1/enseignement-moral-civique-ce1/?_sft_Sujets=construire-une-culture-civique"
+        },
+        {
+          "titre": "Respecter autrui",
+          "url": "https://maitrelucas.fr/ce1/enseignement-moral-civique-ce1/?_sft_Sujets=respecter-autrui"
+        },
+        {
+          "titre": "Empathie",
+          "url": "https://maitrelucas.fr/ce1/enseignement-moral-civique-ce1/?_sft_Sujets=empathie"
+        },
+        {
+          "titre": "Égalité",
+          "url": "https://maitrelucas.fr/ce1/enseignement-moral-civique-ce1/?_sft_Sujets=egalite"
+        },
+        {
+          "titre": "Harcèlement",
+          "url": "https://maitrelucas.fr/ce1/enseignement-moral-civique-ce1/?_sft_Sujets=harcelement"
+        },
+        {
+          "titre": "Consentement",
+          "url": "https://maitrelucas.fr/ce1/enseignement-moral-civique-ce1/?_sft_Sujets=consentement"
+        }
+      ],
+      "titrePage": "Des vidéos d’Enseignement Moral et Civique CE1 - Maître Lucas",
+      "classements": [
+        {
+          "niveau": "CE1",
+          "matiere": "EMC"
+        }
+      ]
+    },
+    {
+      "url": "https://maitrelucas.fr/ce1/francais-ce1/",
+      "titre": "Français en CE1 : leçons en vidéo",
+      "nature": "cours",
+      "source": "Maître Lucas",
+      "parties": [
+        {
+          "titre": "Grammaire",
+          "url": "https://maitrelucas.fr/ce1/francais-ce1/?_sft_Sujets=grammaire"
+        },
+        {
+          "titre": "Conjugaison",
+          "url": "https://maitrelucas.fr/ce1/francais-ce1/?_sft_Sujets=conjugaison"
+        },
+        {
+          "titre": "Orthographe",
+          "url": "https://maitrelucas.fr/ce1/francais-ce1/?_sft_Sujets=orthographe"
+        },
+        {
+          "titre": "Vocabulaire",
+          "url": "https://maitrelucas.fr/ce1/francais-ce1/?_sft_Sujets=vocabulaire"
+        },
+        {
+          "titre": "Lexique",
+          "url": "https://maitrelucas.fr/ce1/francais-ce1/?_sft_Sujets=enrichir-le-lexique"
+        },
+        {
+          "titre": "Lecture",
+          "url": "https://maitrelucas.fr/ce1/francais-ce1/?_sft_Sujets=lecture-2"
+        },
+        {
+          "titre": "Écriture",
+          "url": "https://maitrelucas.fr/ce1/francais-ce1/?_sft_Sujets=ecriture-2"
+        },
+        {
+          "titre": "Production d’écrits",
+          "url": "https://maitrelucas.fr/ce1/francais-ce1/?_sft_Sujets=production-decrits"
+        },
+        {
+          "titre": "Langage oral",
+          "url": "https://maitrelucas.fr/ce1/francais-ce1/?_sft_Sujets=langage-oral"
+        }
+      ],
+      "titrePage": "Découvrez des vidéos éducatives de Français CE1 - Maître Lucas",
+      "classements": [
+        {
+          "niveau": "CE1",
+          "matiere": "Français"
+        }
+      ]
+    },
+    {
+      "url": "https://maitrelucas.fr/ce1/maths-ce1/",
+      "titre": "Mathématiques en CE1 : leçons en vidéo",
+      "nature": "cours",
+      "source": "Maître Lucas",
+      "parties": [
+        {
+          "titre": "Lire, écrire et représenter les nombres entiers",
+          "url": "https://maitrelucas.fr/ce1/maths-ce1/?_sft_Sujets=nommer-lire-ecrire-representer-des-nombres-entiers"
+        },
+        {
+          "titre": "Additions",
+          "url": "https://maitrelucas.fr/ce1/maths-ce1/?_sft_Sujets=additions"
+        },
+        {
+          "titre": "Soustractions",
+          "url": "https://maitrelucas.fr/ce1/maths-ce1/?_sft_Sujets=soustractions"
+        },
+        {
+          "titre": "Multiplication",
+          "url": "https://maitrelucas.fr/ce1/maths-ce1/?_sft_Sujets=multiplication-2"
+        },
+        {
+          "titre": "Division",
+          "url": "https://maitrelucas.fr/ce1/maths-ce1/?_sft_Sujets=division-2"
+        },
+        {
+          "titre": "Fractions",
+          "url": "https://maitrelucas.fr/ce1/maths-ce1/?_sft_Sujets=fractions"
+        },
+        {
+          "titre": "Résolution de problèmes",
+          "url": "https://maitrelucas.fr/ce1/maths-ce1/?_sft_Sujets=resoudre-des-problemes"
+        },
+        {
+          "titre": "Géométrie",
+          "url": "https://maitrelucas.fr/ce1/maths-ce1/?_sft_Sujets=geometrie"
+        },
+        {
+          "titre": "Symétrie",
+          "url": "https://maitrelucas.fr/ce1/maths-ce1/?_sft_Sujets=symetrie"
+        },
+        {
+          "titre": "Grandeurs et mesures",
+          "url": "https://maitrelucas.fr/ce1/maths-ce1/?_sft_Sujets=grandeurs-et-mesures"
+        },
+        {
+          "titre": "Masses",
+          "url": "https://maitrelucas.fr/ce1/maths-ce1/?_sft_Sujets=les-masses"
+        },
+        {
+          "titre": "Heures et durées",
+          "url": "https://maitrelucas.fr/ce1/maths-ce1/?_sft_Sujets=se-situer-dans-le-temps"
+        }
+      ],
+      "titrePage": "Découvrez des vidéos éducatives de Maths CE1 - Maître Lucas",
+      "classements": [
+        {
+          "niveau": "CE1",
+          "matiere": "Mathématiques"
+        }
+      ]
+    },
+    {
+      "url": "https://maitrelucas.fr/ce1/questionner-le-monde-ce1/",
+      "titre": "Questionner le monde en CE1 : leçons en vidéo",
+      "nature": "cours",
+      "source": "Maître Lucas",
+      "parties": [
+        {
+          "titre": "Le monde du vivant",
+          "url": "https://maitrelucas.fr/ce1/questionner-le-monde-ce1/?_sft_Sujets=le-monde-du-vivant"
+        },
+        {
+          "titre": "L’alimentation de l’être humain",
+          "url": "https://maitrelucas.fr/ce1/questionner-le-monde-ce1/?_sft_Sujets=expliquer-les-besoins-variables-en-aliments-de-letre-humain"
+        },
+        {
+          "titre": "La santé",
+          "url": "https://maitrelucas.fr/ce1/questionner-le-monde-ce1/?_sft_Sujets=reconnaitre-des-comportements-favorables-a-sa-sante"
+        },
+        {
+          "titre": "La matière",
+          "url": "https://maitrelucas.fr/ce1/questionner-le-monde-ce1/?_sft_Sujets=decrire-les-etats-et-la-constitution-de-la-matiere-a-lechelle-macroscopique"
+        },
+        {
+          "titre": "Les objets techniques",
+          "url": "https://maitrelucas.fr/ce1/questionner-le-monde-ce1/?_sft_Sujets=objets-techniques"
+        },
+        {
+          "titre": "L’environnement",
+          "url": "https://maitrelucas.fr/ce1/questionner-le-monde-ce1/?_sft_Sujets=environnement"
+        },
+        {
+          "titre": "La planète Terre",
+          "url": "https://maitrelucas.fr/ce1/questionner-le-monde-ce1/?_sft_Sujets=la-planete-terre-les-etres-vivants-dans-leur-environnement"
+        },
+        {
+          "titre": "La Terre dans le système solaire",
+          "url": "https://maitrelucas.fr/ce1/questionner-le-monde-ce1/?_sft_Sujets=situer-la-terre-dans-le-systeme-solaire-et-caracteriser-les-conditions-de-la-vie-terrestre"
+        },
+        {
+          "titre": "Se situer dans l’espace",
+          "url": "https://maitrelucas.fr/ce1/questionner-le-monde-ce1/?_sft_Sujets=se-situer-dans-lespace"
+        },
+        {
+          "titre": "Se situer dans le temps",
+          "url": "https://maitrelucas.fr/ce1/questionner-le-monde-ce1/?_sft_Sujets=se-situer-dans-le-temps"
+        }
+      ],
+      "titrePage": "Des vidéos pour se Questionner sur le monde en CE1 - Maître Lucas",
+      "classements": [
+        {
+          "niveau": "CE1",
+          "matiere": "Sciences"
+        }
+      ]
+    },
+    {
+      "url": "https://maitrelucas.fr/ce2/enseignement-moral-civique-ce2/",
+      "titre": "Enseignement moral et civique en CE2 : leçons en vidéo",
+      "nature": "cours",
+      "source": "Maître Lucas",
+      "parties": [
+        {
+          "titre": "Les valeurs de la République",
+          "url": "https://maitrelucas.fr/ce2/enseignement-moral-civique-ce2/?_sft_Sujets=acquerir-et-partager-les-valeurs-de-la-republique"
+        },
+        {
+          "titre": "Culture civique",
+          "url": "https://maitrelucas.fr/ce2/enseignement-moral-civique-ce2/?_sft_Sujets=construire-une-culture-civique"
+        },
+        {
+          "titre": "Respecter autrui",
+          "url": "https://maitrelucas.fr/ce2/enseignement-moral-civique-ce2/?_sft_Sujets=respecter-autrui"
+        },
+        {
+          "titre": "Empathie",
+          "url": "https://maitrelucas.fr/ce2/enseignement-moral-civique-ce2/?_sft_Sujets=empathie"
+        },
+        {
+          "titre": "Égalité",
+          "url": "https://maitrelucas.fr/ce2/enseignement-moral-civique-ce2/?_sft_Sujets=egalite"
+        },
+        {
+          "titre": "Harcèlement",
+          "url": "https://maitrelucas.fr/ce2/enseignement-moral-civique-ce2/?_sft_Sujets=harcelement"
+        },
+        {
+          "titre": "Consentement",
+          "url": "https://maitrelucas.fr/ce2/enseignement-moral-civique-ce2/?_sft_Sujets=consentement"
+        },
+        {
+          "titre": "Internet",
+          "url": "https://maitrelucas.fr/ce2/enseignement-moral-civique-ce2/?_sft_Sujets=internet"
+        },
+        {
+          "titre": "Éducation financière",
+          "url": "https://maitrelucas.fr/ce2/enseignement-moral-civique-ce2/?_sft_Sujets=education-financiere"
+        }
+      ],
+      "titrePage": "Des vidéos d’Enseignement Moral et Civique CE2 - Maître Lucas",
+      "classements": [
+        {
+          "niveau": "CE2",
+          "matiere": "EMC"
+        }
+      ]
+    },
+    {
+      "url": "https://maitrelucas.fr/ce2/francais-ce2/",
+      "titre": "Français en CE2 : leçons en vidéo",
+      "nature": "cours",
+      "source": "Maître Lucas",
+      "parties": [
+        {
+          "titre": "Grammaire",
+          "url": "https://maitrelucas.fr/ce2/francais-ce2/?_sft_Sujets=grammaire"
+        },
+        {
+          "titre": "Conjugaison",
+          "url": "https://maitrelucas.fr/ce2/francais-ce2/?_sft_Sujets=conjugaison"
+        },
+        {
+          "titre": "Orthographe",
+          "url": "https://maitrelucas.fr/ce2/francais-ce2/?_sft_Sujets=orthographe"
+        },
+        {
+          "titre": "Vocabulaire",
+          "url": "https://maitrelucas.fr/ce2/francais-ce2/?_sft_Sujets=vocabulaire"
+        },
+        {
+          "titre": "Lexique",
+          "url": "https://maitrelucas.fr/ce2/francais-ce2/?_sft_Sujets=enrichir-le-lexique"
+        },
+        {
+          "titre": "Lecture",
+          "url": "https://maitrelucas.fr/ce2/francais-ce2/?_sft_Sujets=lecture-2"
+        },
+        {
+          "titre": "Écriture",
+          "url": "https://maitrelucas.fr/ce2/francais-ce2/?_sft_Sujets=ecriture-2"
+        },
+        {
+          "titre": "Production d’écrits",
+          "url": "https://maitrelucas.fr/ce2/francais-ce2/?_sft_Sujets=production-decrits"
+        },
+        {
+          "titre": "Langage oral",
+          "url": "https://maitrelucas.fr/ce2/francais-ce2/?_sft_Sujets=langage-oral"
+        }
+      ],
+      "titrePage": "Découvrez des vidéos éducatives de Français CE2 - Maître Lucas",
+      "classements": [
+        {
+          "niveau": "CE2",
+          "matiere": "Français"
+        }
+      ]
+    },
+    {
+      "url": "https://maitrelucas.fr/ce2/maths-ce2/",
+      "titre": "Mathématiques en CE2 : leçons en vidéo",
+      "nature": "cours",
+      "source": "Maître Lucas",
+      "parties": [
+        {
+          "titre": "Lire, écrire et représenter les nombres entiers",
+          "url": "https://maitrelucas.fr/ce2/maths-ce2/?_sft_Sujets=nommer-lire-ecrire-representer-des-nombres-entiers"
+        },
+        {
+          "titre": "Additions",
+          "url": "https://maitrelucas.fr/ce2/maths-ce2/?_sft_Sujets=additions"
+        },
+        {
+          "titre": "Soustractions",
+          "url": "https://maitrelucas.fr/ce2/maths-ce2/?_sft_Sujets=soustractions"
+        },
+        {
+          "titre": "Multiplication",
+          "url": "https://maitrelucas.fr/ce2/maths-ce2/?_sft_Sujets=multiplication-2"
+        },
+        {
+          "titre": "Division",
+          "url": "https://maitrelucas.fr/ce2/maths-ce2/?_sft_Sujets=division-2"
+        },
+        {
+          "titre": "Résolution de problèmes",
+          "url": "https://maitrelucas.fr/ce2/maths-ce2/?_sft_Sujets=resoudre-des-problemes"
+        },
+        {
+          "titre": "Géométrie",
+          "url": "https://maitrelucas.fr/ce2/maths-ce2/?_sft_Sujets=geometrie"
+        },
+        {
+          "titre": "Grandeurs et mesures",
+          "url": "https://maitrelucas.fr/ce2/maths-ce2/?_sft_Sujets=grandeurs-et-mesures"
+        },
+        {
+          "titre": "Masses",
+          "url": "https://maitrelucas.fr/ce2/maths-ce2/?_sft_Sujets=les-masses"
+        },
+        {
+          "titre": "Heures et durées",
+          "url": "https://maitrelucas.fr/ce2/maths-ce2/?_sft_Sujets=se-situer-dans-le-temps"
+        }
+      ],
+      "titrePage": "Découvrez des vidéos éducatives de Maths CE2 - Maître Lucas",
+      "classements": [
+        {
+          "niveau": "CE2",
+          "matiere": "Mathématiques"
+        }
+      ]
+    },
+    {
+      "url": "https://maitrelucas.fr/ce2/questionner-le-monde-ce2/",
+      "titre": "Questionner le monde en CE2 : leçons en vidéo",
+      "nature": "cours",
+      "source": "Maître Lucas",
+      "parties": [
+        {
+          "titre": "Le monde du vivant",
+          "url": "https://maitrelucas.fr/ce2/questionner-le-monde-ce2/?_sft_Sujets=le-monde-du-vivant"
+        },
+        {
+          "titre": "L’alimentation de l’être humain",
+          "url": "https://maitrelucas.fr/ce2/questionner-le-monde-ce2/?_sft_Sujets=expliquer-les-besoins-variables-en-aliments-de-letre-humain"
+        },
+        {
+          "titre": "La santé",
+          "url": "https://maitrelucas.fr/ce2/questionner-le-monde-ce2/?_sft_Sujets=reconnaitre-des-comportements-favorables-a-sa-sante"
+        },
+        {
+          "titre": "La matière",
+          "url": "https://maitrelucas.fr/ce2/questionner-le-monde-ce2/?_sft_Sujets=decrire-les-etats-et-la-constitution-de-la-matiere-a-lechelle-macroscopique"
+        },
+        {
+          "titre": "Les objets techniques",
+          "url": "https://maitrelucas.fr/ce2/questionner-le-monde-ce2/?_sft_Sujets=objets-techniques"
+        },
+        {
+          "titre": "L’environnement",
+          "url": "https://maitrelucas.fr/ce2/questionner-le-monde-ce2/?_sft_Sujets=environnement"
+        },
+        {
+          "titre": "La planète Terre",
+          "url": "https://maitrelucas.fr/ce2/questionner-le-monde-ce2/?_sft_Sujets=la-planete-terre-les-etres-vivants-dans-leur-environnement"
+        },
+        {
+          "titre": "La Terre dans le système solaire",
+          "url": "https://maitrelucas.fr/ce2/questionner-le-monde-ce2/?_sft_Sujets=situer-la-terre-dans-le-systeme-solaire-et-caracteriser-les-conditions-de-la-vie-terrestre"
+        },
+        {
+          "titre": "Se situer dans l’espace",
+          "url": "https://maitrelucas.fr/ce2/questionner-le-monde-ce2/?_sft_Sujets=se-situer-dans-lespace"
+        },
+        {
+          "titre": "Se situer dans le temps",
+          "url": "https://maitrelucas.fr/ce2/questionner-le-monde-ce2/?_sft_Sujets=se-situer-dans-le-temps"
+        }
+      ],
+      "titrePage": "Des vidéos pour se Questionner sur le monde en CE2 - Maître Lucas",
+      "classements": [
+        {
+          "niveau": "CE2",
+          "matiere": "Sciences"
+        }
+      ]
+    },
+    {
+      "url": "https://maitrelucas.fr/cm1/enseignement-moral-civique-cm1/",
+      "titre": "Enseignement moral et civique en CM1 : leçons en vidéo",
+      "nature": "cours",
+      "source": "Maître Lucas",
+      "parties": [
+        {
+          "titre": "Les valeurs de la République",
+          "url": "https://maitrelucas.fr/cm1/enseignement-moral-civique-cm1/?_sft_Sujets=acquerir-et-partager-les-valeurs-de-la-republique"
+        },
+        {
+          "titre": "Culture civique",
+          "url": "https://maitrelucas.fr/cm1/enseignement-moral-civique-cm1/?_sft_Sujets=construire-une-culture-civique"
+        },
+        {
+          "titre": "Respecter autrui",
+          "url": "https://maitrelucas.fr/cm1/enseignement-moral-civique-cm1/?_sft_Sujets=respecter-autrui"
+        },
+        {
+          "titre": "Empathie",
+          "url": "https://maitrelucas.fr/cm1/enseignement-moral-civique-cm1/?_sft_Sujets=empathie"
+        },
+        {
+          "titre": "Égalité",
+          "url": "https://maitrelucas.fr/cm1/enseignement-moral-civique-cm1/?_sft_Sujets=egalite"
+        },
+        {
+          "titre": "Harcèlement",
+          "url": "https://maitrelucas.fr/cm1/enseignement-moral-civique-cm1/?_sft_Sujets=harcelement"
+        },
+        {
+          "titre": "Consentement",
+          "url": "https://maitrelucas.fr/cm1/enseignement-moral-civique-cm1/?_sft_Sujets=consentement"
+        },
+        {
+          "titre": "Internet",
+          "url": "https://maitrelucas.fr/cm1/enseignement-moral-civique-cm1/?_sft_Sujets=internet"
+        },
+        {
+          "titre": "Éducation financière",
+          "url": "https://maitrelucas.fr/cm1/enseignement-moral-civique-cm1/?_sft_Sujets=education-financiere"
+        }
+      ],
+      "titrePage": "Des vidéos d’Enseignement Moral et Civique CM1 - Maître Lucas",
+      "classements": [
+        {
+          "niveau": "CM1",
+          "matiere": "EMC"
+        }
+      ]
+    },
+    {
+      "url": "https://maitrelucas.fr/cm1/francais-cm1/",
+      "titre": "Français en CM1 : leçons en vidéo",
+      "nature": "cours",
+      "source": "Maître Lucas",
+      "parties": [
+        {
+          "titre": "Grammaire",
+          "url": "https://maitrelucas.fr/cm1/francais-cm1/?_sft_Sujets=grammaire"
+        },
+        {
+          "titre": "Conjugaison",
+          "url": "https://maitrelucas.fr/cm1/francais-cm1/?_sft_Sujets=conjugaison"
+        },
+        {
+          "titre": "Orthographe",
+          "url": "https://maitrelucas.fr/cm1/francais-cm1/?_sft_Sujets=orthographe"
+        },
+        {
+          "titre": "Vocabulaire",
+          "url": "https://maitrelucas.fr/cm1/francais-cm1/?_sft_Sujets=vocabulaire"
+        },
+        {
+          "titre": "Lexique",
+          "url": "https://maitrelucas.fr/cm1/francais-cm1/?_sft_Sujets=enrichir-le-lexique"
+        },
+        {
+          "titre": "Lecture",
+          "url": "https://maitrelucas.fr/cm1/francais-cm1/?_sft_Sujets=lecture-2"
+        },
+        {
+          "titre": "Écriture",
+          "url": "https://maitrelucas.fr/cm1/francais-cm1/?_sft_Sujets=ecriture-2"
+        },
+        {
+          "titre": "Production d’écrits",
+          "url": "https://maitrelucas.fr/cm1/francais-cm1/?_sft_Sujets=production-decrits"
+        },
+        {
+          "titre": "Culture littéraire et artistique",
+          "url": "https://maitrelucas.fr/cm1/francais-cm1/?_sft_Sujets=culture-litteraire-et-artistique"
+        }
+      ],
+      "titrePage": "Découvrez des vidéos éducatives de Français CM1 - Maître Lucas",
+      "classements": [
+        {
+          "niveau": "CM1",
+          "matiere": "Français"
+        }
+      ]
+    },
+    {
+      "url": "https://maitrelucas.fr/cm1/histoire-geographie-cm1/",
+      "titre": "Histoire-Géographie en CM1 : leçons en vidéo",
+      "nature": "cours",
+      "source": "Maître Lucas",
+      "parties": [
+        {
+          "titre": "Et avant la France ?",
+          "url": "https://maitrelucas.fr/cm1/histoire-geographie-cm1/?_sft_Sujets=et-avant-la-france"
+        },
+        {
+          "titre": "Le temps des rois",
+          "url": "https://maitrelucas.fr/cm1/histoire-geographie-cm1/?_sft_Sujets=le-temps-des-rois"
+        },
+        {
+          "titre": "La Révolution et l’Empire",
+          "url": "https://maitrelucas.fr/cm1/histoire-geographie-cm1/?_sft_Sujets=le-temps-de-la-revolution-et-de-lempire"
+        },
+        {
+          "titre": "Le temps de la République",
+          "url": "https://maitrelucas.fr/cm1/histoire-geographie-cm1/?_sft_Sujets=le-temps-de-la-republique"
+        },
+        {
+          "titre": "L’âge industriel en France",
+          "url": "https://maitrelucas.fr/cm1/histoire-geographie-cm1/?_sft_Sujets=lage-industriel-en-france"
+        },
+        {
+          "titre": "Des guerres mondiales à l’Union européenne",
+          "url": "https://maitrelucas.fr/cm1/histoire-geographie-cm1/?_sft_Sujets=la-france-des-guerres-mondiales-a-lunion-europeenne"
+        },
+        {
+          "titre": "Découvrir les lieux où j’habite",
+          "url": "https://maitrelucas.fr/cm1/histoire-geographie-cm1/?_sft_Sujets=decouvrir-les-lieux-ou-jhabite"
+        },
+        {
+          "titre": "Consommer en France",
+          "url": "https://maitrelucas.fr/cm1/histoire-geographie-cm1/?_sft_Sujets=consommer-en-france"
+        }
+      ],
+      "titrePage": "Histoire et Géographie CM1 - Maître Lucas",
+      "classements": [
+        {
+          "niveau": "CM1",
+          "matiere": "Histoire-Géographie"
+        }
+      ]
+    },
+    {
+      "url": "https://maitrelucas.fr/cm1/maths-cm1/",
+      "titre": "Mathématiques en CM1 : leçons en vidéo",
+      "nature": "cours",
+      "source": "Maître Lucas",
+      "parties": [
+        {
+          "titre": "Lire, écrire et représenter les nombres entiers",
+          "url": "https://maitrelucas.fr/cm1/maths-cm1/?_sft_Sujets=nommer-lire-ecrire-representer-des-nombres-entiers"
+        },
+        {
+          "titre": "Additions",
+          "url": "https://maitrelucas.fr/cm1/maths-cm1/?_sft_Sujets=additions"
+        },
+        {
+          "titre": "Soustractions",
+          "url": "https://maitrelucas.fr/cm1/maths-cm1/?_sft_Sujets=soustractions"
+        },
+        {
+          "titre": "Multiplication",
+          "url": "https://maitrelucas.fr/cm1/maths-cm1/?_sft_Sujets=multiplication-2"
+        },
+        {
+          "titre": "Division",
+          "url": "https://maitrelucas.fr/cm1/maths-cm1/?_sft_Sujets=division-2"
+        },
+        {
+          "titre": "Fractions",
+          "url": "https://maitrelucas.fr/cm1/maths-cm1/?_sft_Sujets=fractions"
+        },
+        {
+          "titre": "Calculer avec des nombres entiers et décimaux",
+          "url": "https://maitrelucas.fr/cm1/maths-cm1/?_sft_Sujets=calculer-avec-des-nombres-entiers-et-des-nombres-decimaux"
+        },
+        {
+          "titre": "Résolution de problèmes",
+          "url": "https://maitrelucas.fr/cm1/maths-cm1/?_sft_Sujets=resoudre-des-problemes"
+        },
+        {
+          "titre": "Géométrie",
+          "url": "https://maitrelucas.fr/cm1/maths-cm1/?_sft_Sujets=geometrie"
+        },
+        {
+          "titre": "Grandeurs et mesures",
+          "url": "https://maitrelucas.fr/cm1/maths-cm1/?_sft_Sujets=grandeurs-et-mesures"
+        },
+        {
+          "titre": "Périmètre",
+          "url": "https://maitrelucas.fr/cm1/maths-cm1/?_sft_Sujets=perimetre"
+        },
+        {
+          "titre": "Aires et surfaces",
+          "url": "https://maitrelucas.fr/cm1/maths-cm1/?_sft_Sujets=surface"
+        },
+        {
+          "titre": "Heures et durées",
+          "url": "https://maitrelucas.fr/cm1/maths-cm1/?_sft_Sujets=se-situer-dans-le-temps"
+        }
+      ],
+      "titrePage": "Découvrez des vidéos éducatives de Maths CM1 - Maître Lucas",
+      "classements": [
+        {
+          "niveau": "CM1",
+          "matiere": "Mathématiques"
+        }
+      ]
+    },
+    {
+      "url": "https://maitrelucas.fr/cm1/sciences-technologie-cm1/",
+      "titre": "Sciences et technologie en CM1 : leçons en vidéo",
+      "nature": "cours",
+      "source": "Maître Lucas",
+      "parties": [
+        {
+          "titre": "Le monde du vivant",
+          "url": "https://maitrelucas.fr/cm1/sciences-technologie-cm1/?_sft_Sujets=le-monde-du-vivant"
+        },
+        {
+          "titre": "L’alimentation de l’être humain",
+          "url": "https://maitrelucas.fr/cm1/sciences-technologie-cm1/?_sft_Sujets=expliquer-les-besoins-variables-en-aliments-de-letre-humain"
+        },
+        {
+          "titre": "La santé",
+          "url": "https://maitrelucas.fr/cm1/sciences-technologie-cm1/?_sft_Sujets=reconnaitre-des-comportements-favorables-a-sa-sante"
+        },
+        {
+          "titre": "La matière",
+          "url": "https://maitrelucas.fr/cm1/sciences-technologie-cm1/?_sft_Sujets=decrire-les-etats-et-la-constitution-de-la-matiere-a-lechelle-macroscopique"
+        },
+        {
+          "titre": "Le mouvement",
+          "url": "https://maitrelucas.fr/cm1/sciences-technologie-cm1/?_sft_Sujets=mouvement"
+        },
+        {
+          "titre": "L’énergie",
+          "url": "https://maitrelucas.fr/cm1/sciences-technologie-cm1/?_sft_Sujets=energie"
+        },
+        {
+          "titre": "Les objets techniques",
+          "url": "https://maitrelucas.fr/cm1/sciences-technologie-cm1/?_sft_Sujets=objets-techniques"
+        },
+        {
+          "titre": "L’environnement",
+          "url": "https://maitrelucas.fr/cm1/sciences-technologie-cm1/?_sft_Sujets=environnement"
+        },
+        {
+          "titre": "La planète Terre",
+          "url": "https://maitrelucas.fr/cm1/sciences-technologie-cm1/?_sft_Sujets=la-planete-terre-les-etres-vivants-dans-leur-environnement"
+        },
+        {
+          "titre": "La Terre dans le système solaire",
+          "url": "https://maitrelucas.fr/cm1/sciences-technologie-cm1/?_sft_Sujets=situer-la-terre-dans-le-systeme-solaire-et-caracteriser-les-conditions-de-la-vie-terrestre"
+        }
+      ],
+      "titrePage": "Des vidéos éducatives de Sciences et technologie en CM1 - Maître Lucas",
+      "classements": [
+        {
+          "niveau": "CM1",
+          "matiere": "Sciences"
+        }
+      ]
+    },
+    {
+      "url": "https://maitrelucas.fr/cm2/enseignement-moral-civique-cm2/",
+      "titre": "Enseignement moral et civique en CM2 : leçons en vidéo",
+      "nature": "cours",
+      "source": "Maître Lucas",
+      "parties": [
+        {
+          "titre": "Les valeurs de la République",
+          "url": "https://maitrelucas.fr/cm2/enseignement-moral-civique-cm2/?_sft_Sujets=acquerir-et-partager-les-valeurs-de-la-republique"
+        },
+        {
+          "titre": "Culture civique",
+          "url": "https://maitrelucas.fr/cm2/enseignement-moral-civique-cm2/?_sft_Sujets=construire-une-culture-civique"
+        },
+        {
+          "titre": "Respecter autrui",
+          "url": "https://maitrelucas.fr/cm2/enseignement-moral-civique-cm2/?_sft_Sujets=respecter-autrui"
+        },
+        {
+          "titre": "Empathie",
+          "url": "https://maitrelucas.fr/cm2/enseignement-moral-civique-cm2/?_sft_Sujets=empathie"
+        },
+        {
+          "titre": "Égalité",
+          "url": "https://maitrelucas.fr/cm2/enseignement-moral-civique-cm2/?_sft_Sujets=egalite"
+        },
+        {
+          "titre": "Harcèlement",
+          "url": "https://maitrelucas.fr/cm2/enseignement-moral-civique-cm2/?_sft_Sujets=harcelement"
+        },
+        {
+          "titre": "Consentement",
+          "url": "https://maitrelucas.fr/cm2/enseignement-moral-civique-cm2/?_sft_Sujets=consentement"
+        },
+        {
+          "titre": "Internet",
+          "url": "https://maitrelucas.fr/cm2/enseignement-moral-civique-cm2/?_sft_Sujets=internet"
+        },
+        {
+          "titre": "Éducation financière",
+          "url": "https://maitrelucas.fr/cm2/enseignement-moral-civique-cm2/?_sft_Sujets=education-financiere"
+        }
+      ],
+      "titrePage": "Des vidéos d’Enseignement Moral et Civique CM2 - Maître Lucas",
+      "classements": [
+        {
+          "niveau": "CM2",
+          "matiere": "EMC"
+        }
+      ]
+    },
+    {
+      "url": "https://maitrelucas.fr/cm2/francais-cm2/",
+      "titre": "Français en CM2 : leçons en vidéo",
+      "nature": "cours",
+      "source": "Maître Lucas",
+      "parties": [
+        {
+          "titre": "Grammaire",
+          "url": "https://maitrelucas.fr/cm2/francais-cm2/?_sft_Sujets=grammaire"
+        },
+        {
+          "titre": "Conjugaison",
+          "url": "https://maitrelucas.fr/cm2/francais-cm2/?_sft_Sujets=conjugaison"
+        },
+        {
+          "titre": "Orthographe",
+          "url": "https://maitrelucas.fr/cm2/francais-cm2/?_sft_Sujets=orthographe"
+        },
+        {
+          "titre": "Vocabulaire",
+          "url": "https://maitrelucas.fr/cm2/francais-cm2/?_sft_Sujets=vocabulaire"
+        },
+        {
+          "titre": "Lexique",
+          "url": "https://maitrelucas.fr/cm2/francais-cm2/?_sft_Sujets=enrichir-le-lexique"
+        },
+        {
+          "titre": "Lecture",
+          "url": "https://maitrelucas.fr/cm2/francais-cm2/?_sft_Sujets=lecture-2"
+        },
+        {
+          "titre": "Écriture",
+          "url": "https://maitrelucas.fr/cm2/francais-cm2/?_sft_Sujets=ecriture-2"
+        },
+        {
+          "titre": "Production d’écrits",
+          "url": "https://maitrelucas.fr/cm2/francais-cm2/?_sft_Sujets=production-decrits"
+        },
+        {
+          "titre": "Culture littéraire et artistique",
+          "url": "https://maitrelucas.fr/cm2/francais-cm2/?_sft_Sujets=culture-litteraire-et-artistique"
+        }
+      ],
+      "titrePage": "Découvrez des vidéos éducatives de Français CM2 - Maître Lucas",
+      "classements": [
+        {
+          "niveau": "CM2",
+          "matiere": "Français"
+        }
+      ]
+    },
+    {
+      "url": "https://maitrelucas.fr/cm2/histoire-geographie-cm2/",
+      "titre": "Histoire-Géographie en CM2 : leçons en vidéo",
+      "nature": "cours",
+      "source": "Maître Lucas",
+      "parties": [
+        {
+          "titre": "Et avant la France ?",
+          "url": "https://maitrelucas.fr/cm2/histoire-geographie-cm2/?_sft_Sujets=et-avant-la-france"
+        },
+        {
+          "titre": "Le temps des rois",
+          "url": "https://maitrelucas.fr/cm2/histoire-geographie-cm2/?_sft_Sujets=le-temps-des-rois"
+        },
+        {
+          "titre": "La Révolution et l’Empire",
+          "url": "https://maitrelucas.fr/cm2/histoire-geographie-cm2/?_sft_Sujets=le-temps-de-la-revolution-et-de-lempire"
+        },
+        {
+          "titre": "Le temps de la République",
+          "url": "https://maitrelucas.fr/cm2/histoire-geographie-cm2/?_sft_Sujets=le-temps-de-la-republique"
+        },
+        {
+          "titre": "L’âge industriel en France",
+          "url": "https://maitrelucas.fr/cm2/histoire-geographie-cm2/?_sft_Sujets=lage-industriel-en-france"
+        },
+        {
+          "titre": "Des guerres mondiales à l’Union européenne",
+          "url": "https://maitrelucas.fr/cm2/histoire-geographie-cm2/?_sft_Sujets=la-france-des-guerres-mondiales-a-lunion-europeenne"
+        },
+        {
+          "titre": "Découvrir les lieux où j’habite",
+          "url": "https://maitrelucas.fr/cm2/histoire-geographie-cm2/?_sft_Sujets=decouvrir-les-lieux-ou-jhabite"
+        },
+        {
+          "titre": "Consommer en France",
+          "url": "https://maitrelucas.fr/cm2/histoire-geographie-cm2/?_sft_Sujets=consommer-en-france"
+        }
+      ],
+      "titrePage": "Histoire et Géographie CM2 - Maître Lucas",
+      "classements": [
+        {
+          "niveau": "CM2",
+          "matiere": "Histoire-Géographie"
+        }
+      ]
+    },
+    {
+      "url": "https://maitrelucas.fr/cm2/maths-cm2/",
+      "titre": "Mathématiques en CM2 : leçons en vidéo",
+      "nature": "cours",
+      "source": "Maître Lucas",
+      "parties": [
+        {
+          "titre": "Lire, écrire et représenter les nombres entiers",
+          "url": "https://maitrelucas.fr/cm2/maths-cm2/?_sft_Sujets=nommer-lire-ecrire-representer-des-nombres-entiers"
+        },
+        {
+          "titre": "Additions",
+          "url": "https://maitrelucas.fr/cm2/maths-cm2/?_sft_Sujets=additions"
+        },
+        {
+          "titre": "Soustractions",
+          "url": "https://maitrelucas.fr/cm2/maths-cm2/?_sft_Sujets=soustractions"
+        },
+        {
+          "titre": "Multiplication",
+          "url": "https://maitrelucas.fr/cm2/maths-cm2/?_sft_Sujets=multiplication-2"
+        },
+        {
+          "titre": "Division",
+          "url": "https://maitrelucas.fr/cm2/maths-cm2/?_sft_Sujets=division-2"
+        },
+        {
+          "titre": "Fractions",
+          "url": "https://maitrelucas.fr/cm2/maths-cm2/?_sft_Sujets=fractions"
+        },
+        {
+          "titre": "Calculer avec des nombres entiers et décimaux",
+          "url": "https://maitrelucas.fr/cm2/maths-cm2/?_sft_Sujets=calculer-avec-des-nombres-entiers-et-des-nombres-decimaux"
+        },
+        {
+          "titre": "Résolution de problèmes",
+          "url": "https://maitrelucas.fr/cm2/maths-cm2/?_sft_Sujets=resoudre-des-problemes"
+        },
+        {
+          "titre": "Géométrie",
+          "url": "https://maitrelucas.fr/cm2/maths-cm2/?_sft_Sujets=geometrie"
+        },
+        {
+          "titre": "Grandeurs et mesures",
+          "url": "https://maitrelucas.fr/cm2/maths-cm2/?_sft_Sujets=grandeurs-et-mesures"
+        },
+        {
+          "titre": "Périmètre",
+          "url": "https://maitrelucas.fr/cm2/maths-cm2/?_sft_Sujets=perimetre"
+        },
+        {
+          "titre": "Aires et surfaces",
+          "url": "https://maitrelucas.fr/cm2/maths-cm2/?_sft_Sujets=surface"
+        },
+        {
+          "titre": "Heures et durées",
+          "url": "https://maitrelucas.fr/cm2/maths-cm2/?_sft_Sujets=se-situer-dans-le-temps"
+        }
+      ],
+      "titrePage": "Découvrez des vidéos éducatives de Maths CM2 - Maître Lucas",
+      "classements": [
+        {
+          "niveau": "CM2",
+          "matiere": "Mathématiques"
+        }
+      ]
+    },
+    {
+      "url": "https://maitrelucas.fr/cm2/sciences-technologie-cm2/",
+      "titre": "Sciences et technologie en CM2 : leçons en vidéo",
+      "nature": "cours",
+      "source": "Maître Lucas",
+      "parties": [
+        {
+          "titre": "Le monde du vivant",
+          "url": "https://maitrelucas.fr/cm2/sciences-technologie-cm2/?_sft_Sujets=le-monde-du-vivant"
+        },
+        {
+          "titre": "L’alimentation de l’être humain",
+          "url": "https://maitrelucas.fr/cm2/sciences-technologie-cm2/?_sft_Sujets=expliquer-les-besoins-variables-en-aliments-de-letre-humain"
+        },
+        {
+          "titre": "La santé",
+          "url": "https://maitrelucas.fr/cm2/sciences-technologie-cm2/?_sft_Sujets=reconnaitre-des-comportements-favorables-a-sa-sante"
+        },
+        {
+          "titre": "La matière",
+          "url": "https://maitrelucas.fr/cm2/sciences-technologie-cm2/?_sft_Sujets=decrire-les-etats-et-la-constitution-de-la-matiere-a-lechelle-macroscopique"
+        },
+        {
+          "titre": "Le mouvement",
+          "url": "https://maitrelucas.fr/cm2/sciences-technologie-cm2/?_sft_Sujets=mouvement"
+        },
+        {
+          "titre": "L’énergie",
+          "url": "https://maitrelucas.fr/cm2/sciences-technologie-cm2/?_sft_Sujets=energie"
+        },
+        {
+          "titre": "Les objets techniques",
+          "url": "https://maitrelucas.fr/cm2/sciences-technologie-cm2/?_sft_Sujets=objets-techniques"
+        },
+        {
+          "titre": "L’environnement",
+          "url": "https://maitrelucas.fr/cm2/sciences-technologie-cm2/?_sft_Sujets=environnement"
+        },
+        {
+          "titre": "La planète Terre",
+          "url": "https://maitrelucas.fr/cm2/sciences-technologie-cm2/?_sft_Sujets=la-planete-terre-les-etres-vivants-dans-leur-environnement"
+        },
+        {
+          "titre": "La Terre dans le système solaire",
+          "url": "https://maitrelucas.fr/cm2/sciences-technologie-cm2/?_sft_Sujets=situer-la-terre-dans-le-systeme-solaire-et-caracteriser-les-conditions-de-la-vie-terrestre"
+        }
+      ],
+      "titrePage": "Des vidéos éducatives de Sciences et technologie en CM2 - Maître Lucas",
+      "classements": [
+        {
+          "niveau": "CM2",
+          "matiere": "Sciences"
+        }
+      ]
+    },
+    {
+      "url": "https://maitrelucas.fr/cp/enseignement-moral-civique-cp/",
+      "titre": "Enseignement moral et civique en CP : leçons en vidéo",
+      "nature": "cours",
+      "source": "Maître Lucas",
+      "parties": [
+        {
+          "titre": "Les valeurs de la République",
+          "url": "https://maitrelucas.fr/cp/enseignement-moral-civique-cp/?_sft_Sujets=acquerir-et-partager-les-valeurs-de-la-republique"
+        },
+        {
+          "titre": "Culture civique",
+          "url": "https://maitrelucas.fr/cp/enseignement-moral-civique-cp/?_sft_Sujets=construire-une-culture-civique"
+        },
+        {
+          "titre": "Respecter autrui",
+          "url": "https://maitrelucas.fr/cp/enseignement-moral-civique-cp/?_sft_Sujets=respecter-autrui"
+        },
+        {
+          "titre": "Empathie",
+          "url": "https://maitrelucas.fr/cp/enseignement-moral-civique-cp/?_sft_Sujets=empathie"
+        },
+        {
+          "titre": "Égalité",
+          "url": "https://maitrelucas.fr/cp/enseignement-moral-civique-cp/?_sft_Sujets=egalite"
+        },
+        {
+          "titre": "Harcèlement",
+          "url": "https://maitrelucas.fr/cp/enseignement-moral-civique-cp/?_sft_Sujets=harcelement"
+        },
+        {
+          "titre": "Consentement",
+          "url": "https://maitrelucas.fr/cp/enseignement-moral-civique-cp/?_sft_Sujets=consentement"
+        }
+      ],
+      "titrePage": "Des vidéos d’Enseignement Moral et Civique CP - Maître Lucas",
+      "classements": [
+        {
+          "niveau": "CP",
+          "matiere": "EMC"
+        }
+      ]
+    },
+    {
+      "url": "https://maitrelucas.fr/cp/francais-cp/",
+      "titre": "Français en CP : leçons en vidéo",
+      "nature": "cours",
+      "source": "Maître Lucas",
+      "parties": [
+        {
+          "titre": "Grammaire",
+          "url": "https://maitrelucas.fr/cp/francais-cp/?_sft_Sujets=grammaire"
+        },
+        {
+          "titre": "Conjugaison",
+          "url": "https://maitrelucas.fr/cp/francais-cp/?_sft_Sujets=conjugaison"
+        },
+        {
+          "titre": "Vocabulaire",
+          "url": "https://maitrelucas.fr/cp/francais-cp/?_sft_Sujets=vocabulaire"
+        },
+        {
+          "titre": "Lecture",
+          "url": "https://maitrelucas.fr/cp/francais-cp/?_sft_Sujets=lecture-2"
+        },
+        {
+          "titre": "Écriture",
+          "url": "https://maitrelucas.fr/cp/francais-cp/?_sft_Sujets=ecriture-2"
+        },
+        {
+          "titre": "Production d’écrits",
+          "url": "https://maitrelucas.fr/cp/francais-cp/?_sft_Sujets=production-decrits"
+        },
+        {
+          "titre": "Langage oral",
+          "url": "https://maitrelucas.fr/cp/francais-cp/?_sft_Sujets=langage-oral"
+        }
+      ],
+      "titrePage": "Découvrez des vidéos éducatives de Français CP - Maître Lucas",
+      "classements": [
+        {
+          "niveau": "CP",
+          "matiere": "Français"
+        }
+      ]
+    },
+    {
+      "url": "https://maitrelucas.fr/cp/maths-cp/",
+      "titre": "Mathématiques en CP : leçons en vidéo",
+      "nature": "cours",
+      "source": "Maître Lucas",
+      "parties": [
+        {
+          "titre": "Lire, écrire et représenter les nombres entiers",
+          "url": "https://maitrelucas.fr/cp/maths-cp/?_sft_Sujets=nommer-lire-ecrire-representer-des-nombres-entiers"
+        },
+        {
+          "titre": "Additions",
+          "url": "https://maitrelucas.fr/cp/maths-cp/?_sft_Sujets=additions"
+        },
+        {
+          "titre": "Soustractions",
+          "url": "https://maitrelucas.fr/cp/maths-cp/?_sft_Sujets=soustractions"
+        },
+        {
+          "titre": "Fractions",
+          "url": "https://maitrelucas.fr/cp/maths-cp/?_sft_Sujets=fractions"
+        },
+        {
+          "titre": "Géométrie",
+          "url": "https://maitrelucas.fr/cp/maths-cp/?_sft_Sujets=geometrie"
+        },
+        {
+          "titre": "Symétrie",
+          "url": "https://maitrelucas.fr/cp/maths-cp/?_sft_Sujets=symetrie"
+        },
+        {
+          "titre": "Grandeurs et mesures",
+          "url": "https://maitrelucas.fr/cp/maths-cp/?_sft_Sujets=grandeurs-et-mesures"
+        },
+        {
+          "titre": "Masses",
+          "url": "https://maitrelucas.fr/cp/maths-cp/?_sft_Sujets=les-masses"
+        },
+        {
+          "titre": "Heures et durées",
+          "url": "https://maitrelucas.fr/cp/maths-cp/?_sft_Sujets=se-situer-dans-le-temps"
+        }
+      ],
+      "titrePage": "Découvrez des vidéos éducatives de Maths CP par Maître Lucas",
+      "classements": [
+        {
+          "niveau": "CP",
+          "matiere": "Mathématiques"
+        }
+      ]
+    },
+    {
+      "url": "https://maitrelucas.fr/cp/questionner-le-monde-cp/",
+      "titre": "Questionner le monde en CP : leçons en vidéo",
+      "nature": "cours",
+      "source": "Maître Lucas",
+      "parties": [
+        {
+          "titre": "Le monde du vivant",
+          "url": "https://maitrelucas.fr/cp/questionner-le-monde-cp/?_sft_Sujets=le-monde-du-vivant"
+        },
+        {
+          "titre": "L’alimentation de l’être humain",
+          "url": "https://maitrelucas.fr/cp/questionner-le-monde-cp/?_sft_Sujets=expliquer-les-besoins-variables-en-aliments-de-letre-humain"
+        },
+        {
+          "titre": "La santé",
+          "url": "https://maitrelucas.fr/cp/questionner-le-monde-cp/?_sft_Sujets=reconnaitre-des-comportements-favorables-a-sa-sante"
+        },
+        {
+          "titre": "La matière",
+          "url": "https://maitrelucas.fr/cp/questionner-le-monde-cp/?_sft_Sujets=decrire-les-etats-et-la-constitution-de-la-matiere-a-lechelle-macroscopique"
+        },
+        {
+          "titre": "Les objets techniques",
+          "url": "https://maitrelucas.fr/cp/questionner-le-monde-cp/?_sft_Sujets=objets-techniques"
+        },
+        {
+          "titre": "L’environnement",
+          "url": "https://maitrelucas.fr/cp/questionner-le-monde-cp/?_sft_Sujets=environnement"
+        },
+        {
+          "titre": "La planète Terre",
+          "url": "https://maitrelucas.fr/cp/questionner-le-monde-cp/?_sft_Sujets=la-planete-terre-les-etres-vivants-dans-leur-environnement"
+        },
+        {
+          "titre": "La Terre dans le système solaire",
+          "url": "https://maitrelucas.fr/cp/questionner-le-monde-cp/?_sft_Sujets=situer-la-terre-dans-le-systeme-solaire-et-caracteriser-les-conditions-de-la-vie-terrestre"
+        },
+        {
+          "titre": "Se situer dans l’espace",
+          "url": "https://maitrelucas.fr/cp/questionner-le-monde-cp/?_sft_Sujets=se-situer-dans-lespace"
+        },
+        {
+          "titre": "Se situer dans le temps",
+          "url": "https://maitrelucas.fr/cp/questionner-le-monde-cp/?_sft_Sujets=se-situer-dans-le-temps"
+        }
+      ],
+      "titrePage": "Découvre des vidéos sur Questionner le Monde CP par Maître Lucas",
+      "classements": [
+        {
+          "niveau": "CP",
+          "matiere": "Sciences"
         }
       ]
     },

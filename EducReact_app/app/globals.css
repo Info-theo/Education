@@ -1339,7 +1339,9 @@ h3 {
   }
 }
 
-#classes {
+#classes,
+#matieres,
+.levels-panel {
   scroll-margin-top: 20px;
 }
 

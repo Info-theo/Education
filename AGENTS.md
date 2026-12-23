@@ -33,6 +33,14 @@ Une fois les ressources ajoutées (dans `catalogue.json`, ou après l'export de 
    Relire chaque proposition : écarter les menus, les liens de navigation entre classes et les listes
    partielles (`"exclue": true` dans le JSON), nettoyer les intitulés (chemins de dossiers, majuscules,
    noms de fichiers), puis `node tools/extraire-chapitres.mjs --appliquer`.
+   **Un chapitre est une notion du programme**, pas une activité : en mathématiques « Fractions »,
+   « Géométrie », « Grandeurs et mesures » ; en français « Conjugaison », « Grammaire ». Ouvrir quelques
+   liens de chaque liste pour vérifier qu'ils mènent bien à une leçon sur cette notion. Ne pas garder
+   comme chapitres les exercices, fiches, dictées, évaluations, corrigés, jeux, simples téléchargements
+   et rubriques hors programme (« Bonnes vacances », « Actualité »…). Une liste qui ne contient que
+   cela est écartée : mieux vaut aucune liste qu'une fausse. Si le site range ses leçons par thème,
+   prendre ces thèmes comme chapitres plutôt que la liste de toutes les leçons.
+   (Pour une ressource de nature `exercices`, une liste d'exercices rangés par notion reste valable.)
    Une proposition « incertaine » n'est pas appliquée d'office : la corriger à la main si elle est
    récupérable (ancres `#1`, `#2`… d'une page unique, par exemple).
 2. **Les ressources citées.**
@@ -49,8 +57,14 @@ nouvelles ressources ont été trouvées, retenues ou écartées (et pourquoi).
 
 ## Fichiers locaux
 
-`todo.md`, `chapitres-proposes.*`, `decouverte-*.md/json`, `forge-a-verifier.md` restent en local
-(listés dans `.git/info/exclude`) : ne pas les commiter.
+Ces fichiers de suivi restent en local (listés dans `.git/info/exclude`) : ne pas les commiter.
+
+- `todo.md` : améliorations et pistes.
+- `cours-a-verifier.md` : sites à examiner avant un éventuel ajout.
+- `chapitres-a-verifier.md` : cours sans liste de chapitres.
+
+`chapitres-proposes.*` et `decouverte-*.md/json` sont des rapports temporaires des scripts : une fois relus,
+reporter ce qui reste à traiter dans les deux fichiers « à vérifier », puis les supprimer.
 
 ## Secrets
 

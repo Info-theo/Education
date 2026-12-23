@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useEffect, useMemo, useState, type CSSProperties } from "react";
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import SiteFooter from "../components/SiteFooter";
 import SiteHeader from "../components/SiteHeader";
 import { matiereHref, niveauHref } from "../lib/slug";
@@ -107,6 +107,21 @@ function writeStorage(value: string) {
   }
 }
 
+/** Téléphone (portrait ou paysage) : l'étape suivante s'affiche hors de l'écran, on y descend. */
+const TELEPHONE = "(max-width: 760px), (max-height: 500px)";
+
+function descendreVers(cible: HTMLElement | null) {
+  if (!cible || !window.matchMedia(TELEPHONE).matches) return;
+  const doux = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  cible.scrollIntoView({ behavior: doux ? "smooth" : "auto", block: "start" });
+}
+
+/**
+ * Vrai entre le choix d'une classe et l'affichage de sa page. Un retour en arrière ou une arrivée directe
+ * sur la page ne le lève pas : la position de lecture est alors laissée au navigateur.
+ */
+let classeVientDEtreChoisie = false;
+
 /** Filtre gardé pendant la visite (sessionStorage) : il suit l'élève d'une matière à l'autre. */
 function useFiltreSession<T extends string>(cle: string): [T | null, (v: T | null | ((p: T | null) => T | null)) => void] {
   const [valeur, setValeur] = useState<T | null>(null);
@@ -178,6 +193,25 @@ export default function PageClient({
   useEffect(() => {
     setLastNiveau(readStorage());
   }, []);
+
+  const panneauClasses = useRef<HTMLElement>(null);
+  const choixMatiere = useRef<HTMLElement>(null);
+
+  // Téléphone : choisir « Primaire », « Collège »… descend jusqu'au choix de la classe.
+  useEffect(() => {
+    if (openCycle) descendreVers(panneauClasses.current);
+  }, [openCycle]);
+
+  // Téléphone : choisir une classe descend jusqu'au choix de la matière.
+  useEffect(() => {
+    if (step !== 2 || !classeVientDEtreChoisie) return;
+    // Après l'affichage de la page, que Next.js remonte d'abord tout en haut.
+    const id = window.requestAnimationFrame(() => {
+      classeVientDEtreChoisie = false;
+      descendreVers(choixMatiere.current);
+    });
+    return () => window.cancelAnimationFrame(id);
+  }, [step]);
 
   // Page /etablissements : « ?nom=… » dans l'adresse, pour le partage et le bouton « Retour ».
   useEffect(() => {
@@ -338,6 +372,7 @@ export default function PageClient({
 
   /** Retient la dernière classe choisie (bandeau « Reprendre en … »). */
   const retenirNiveau = (value: string) => {
+    classeVientDEtreChoisie = true;
     setLastNiveau(value);
     writeStorage(value);
   };
@@ -675,7 +710,7 @@ export default function PageClient({
           {lastNiveau && niveauxDisponibles.includes(lastNiveau) ? (
             <div className="resume">
               <span>Content de te revoir ! Tu étais en {lastNiveau}.</span>
-              <Link className="resume-btn" href={niveauHref(lastNiveau)}>
+              <Link className="resume-btn" href={niveauHref(lastNiveau)} onClick={() => retenirNiveau(lastNiveau)}>
                 Reprendre en {lastNiveau} →
               </Link>
             </div>
@@ -712,7 +747,7 @@ export default function PageClient({
           {cycles
             .filter((c) => c.id === openCycle)
             .map((c) => (
-              <section key={c.id} className="levels-panel card-surface">
+              <section key={c.id} ref={panneauClasses} className="levels-panel card-surface">
                 <h3>
                   <CycleIcon cycle={c.id} /> {c.label} : choisis ta classe
                 </h3>
@@ -780,7 +815,7 @@ export default function PageClient({
       {/* ---------------- Étape 2 : la matière ---------------- */}
       {step === 2 ? (
         <>
-          <section className="section-head">
+          <section className="section-head" id="matieres" ref={choixMatiere}>
             <div>
               <p className="eyebrow">Étape 2</p>
               <h2>Choisis ta matière</h2>
