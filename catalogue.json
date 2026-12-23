@@ -16334,6 +16334,24 @@
       "titre": "Calcul en Seconde en vidéo : factorisation, identités remarquables, puissances (Wonderwomath)",
       "nature": "ressource",
       "source": "Wonderwomath",
+      "parties": [
+        {
+          "titre": "Factoriser une expression",
+          "url": "https://www.wonderwomath.fr/cours/chapitre-1-factoriser-une-expression/"
+        },
+        {
+          "titre": "Les identités remarquables",
+          "url": "https://www.wonderwomath.fr/cours/chapitre-2-les-identites-remarquables/"
+        },
+        {
+          "titre": "Réduire au même dénominateur",
+          "url": "https://www.wonderwomath.fr/cours/chapitre-3-reduire-au-meme-denominateur/"
+        },
+        {
+          "titre": "Puissance d'un nombre",
+          "url": "https://www.wonderwomath.fr/cours/chapitre-4-puissances/"
+        }
+      ],
       "titrePage": "Seconde - Wonderwomath",
       "classements": [
         {
@@ -16347,6 +16365,100 @@
       "titre": "Cours de maths de 3e en vidéo : leçons et exercices corrigés (Wonderwomath)",
       "nature": "cours",
       "source": "Wonderwomath",
+      "parties": [
+        {
+          "titre": "Puissance d'exposant négatif",
+          "url": "https://www.wonderwomath.fr/cours/puissance-exposant-negatif/"
+        },
+        {
+          "titre": "Fractions irréductibles",
+          "url": "https://www.wonderwomath.fr/cours/fractions-irreductibles-2/"
+        },
+        {
+          "titre": "Double distributivité",
+          "url": "https://www.wonderwomath.fr/cours/double-distributivite/"
+        },
+        {
+          "titre": "Factoriser a² – b²",
+          "url": "https://www.wonderwomath.fr/cours/factoriser-a-b/"
+        },
+        {
+          "titre": "Équation produit-nul",
+          "url": "https://www.wonderwomath.fr/cours/equation-produit-nul/"
+        },
+        {
+          "titre": "Équation x² = a",
+          "url": "https://www.wonderwomath.fr/cours/equation-x-a/"
+        },
+        {
+          "titre": "L'étendue statistique",
+          "url": "https://www.wonderwomath.fr/cours/letendue/"
+        },
+        {
+          "titre": "Histogramme",
+          "url": "https://www.wonderwomath.fr/cours/histogramme/"
+        },
+        {
+          "titre": "Stabilisation des fréquences",
+          "url": "https://www.wonderwomath.fr/cours/stabilisation-des-frequences/"
+        },
+        {
+          "titre": "Expérience aléatoire à deux épreuves",
+          "url": "https://www.wonderwomath.fr/cours/experience-aleatoire-deux-epreuves/"
+        },
+        {
+          "titre": "Évolution de pourcentages",
+          "url": "https://www.wonderwomath.fr/cours/evolution-de-pourcentages/"
+        },
+        {
+          "titre": "Volume d'une boule",
+          "url": "https://www.wonderwomath.fr/cours/chapitre-16-volume-dune-boule/"
+        },
+        {
+          "titre": "Notion de fonction",
+          "url": "https://www.wonderwomath.fr/cours/chapitre-12-notion-de-fonction/"
+        },
+        {
+          "titre": "Représentation graphique d'une fonction",
+          "url": "https://www.wonderwomath.fr/cours/chapitre-13-representation-graphique-dune-fonction/"
+        },
+        {
+          "titre": "Fonctions linéaires",
+          "url": "https://www.wonderwomath.fr/cours/chapitre-14-fonctions-lineaires/"
+        },
+        {
+          "titre": "Fonctions affines",
+          "url": "https://www.wonderwomath.fr/cours/chapitre-15-fonctions-affines/"
+        },
+        {
+          "titre": "Se repérer sur une sphère",
+          "url": "https://www.wonderwomath.fr/cours/se-reperer-sur-une-sphere/"
+        },
+        {
+          "titre": "Triangles semblables",
+          "url": "https://www.wonderwomath.fr/cours/chapitre-18-triangles-semblables/"
+        },
+        {
+          "titre": "Égalité de Thalès",
+          "url": "https://www.wonderwomath.fr/cours/new-course/"
+        },
+        {
+          "titre": "Les homothéties",
+          "url": "https://www.wonderwomath.fr/cours/chapitre-20-les-homotheties/"
+        },
+        {
+          "titre": "La trigonométrie",
+          "url": "https://www.wonderwomath.fr/cours/chapitre-21-la-trigonometrie/"
+        },
+        {
+          "titre": "La rotation",
+          "url": "https://www.wonderwomath.fr/cours/chapitre-22-la-rotation/"
+        },
+        {
+          "titre": "Pavage du plan",
+          "url": "https://www.wonderwomath.fr/cours/chapitre-23-pavage-du-plan/"
+        }
+      ],
       "titrePage": "Troisième - Wonderwomath",
       "classements": [
         {
