@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T22:20:09.591Z",
+  "generatedAt": "2026-12-27T21:25:03.611Z",
   "ordreNiveaux": [
     "CP",
     "CE1",
@@ -3814,6 +3814,77 @@
       "niveau": "6ème",
       "matiere": "Mathématiques",
       "chapitre": "",
+      "titre": "Révisions de maths de 6e : rappels de cours et exercices corrigés (Madin'Maths)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Philippe Auria (forge des communs numériques éducatifs)",
+      "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_5eme/",
+      "langue": "fr",
+      "sousRessources": [
+        {
+          "titre": "Nombres entiers",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_5eme/#screen-chap1"
+        },
+        {
+          "titre": "Premiers éléments de géométrie",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_5eme/#screen-chap2"
+        },
+        {
+          "titre": "Fractions",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_5eme/#screen-chap3"
+        },
+        {
+          "titre": "Nombres décimaux",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_5eme/#screen-chap4"
+        },
+        {
+          "titre": "Calculs avec les décimaux",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_5eme/#screen-chap5"
+        },
+        {
+          "titre": "Triangles",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_5eme/#screen-chap6"
+        },
+        {
+          "titre": "Angles",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_5eme/#screen-chap7"
+        },
+        {
+          "titre": "Division euclidienne et décimale",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_5eme/#screen-chap8"
+        },
+        {
+          "titre": "Symétrie axiale",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_5eme/#screen-chap9"
+        },
+        {
+          "titre": "Périmètres et Aires",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_5eme/#screen-chap10"
+        },
+        {
+          "titre": "Proportionnalité",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_5eme/#screen-chap11"
+        },
+        {
+          "titre": "Probabilités",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_5eme/#screen-chap12"
+        },
+        {
+          "titre": "Statistiques",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_5eme/#screen-chap13"
+        },
+        {
+          "titre": "Espace et volumes",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_5eme/#screen-chap14"
+        }
+      ],
+      "sourceFile": "6ème/Mathématiques",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "6ème",
+      "matiere": "Mathématiques",
+      "chapitre": "",
       "titre": "Auto6ème : automatismes et tables de multiplication",
       "type": "link",
       "nature": "exercices",
@@ -5039,6 +5110,77 @@
       "niveau": "5ème",
       "matiere": "Mathématiques",
       "chapitre": "",
+      "titre": "Révisions de maths de 5e : rappels de cours et exercices corrigés (Madin'Maths)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Philippe Auria (forge des communs numériques éducatifs)",
+      "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_4eme/",
+      "langue": "fr",
+      "sousRessources": [
+        {
+          "titre": "Rappels : Nombres décimaux, les 4 opérations",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_4eme/#screen-chap1"
+        },
+        {
+          "titre": "Priorités opératoires",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_4eme/#screen-chap2"
+        },
+        {
+          "titre": "Arithmétique",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_4eme/#screen-chap3"
+        },
+        {
+          "titre": "Symétries",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_4eme/#screen-chap4"
+        },
+        {
+          "titre": "Nombres en écriture fractionnaire",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_4eme/#screen-chap5"
+        },
+        {
+          "titre": "Triangles, Angles, Parallèles",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_4eme/#screen-chap6"
+        },
+        {
+          "titre": "Calculs avec des durées",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_4eme/#screen-chap7"
+        },
+        {
+          "titre": "Quatrième proportionnelle",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_4eme/#screen-chap8"
+        },
+        {
+          "titre": "Pourcentages",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_4eme/#screen-chap9"
+        },
+        {
+          "titre": "Aires et périmètres",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_4eme/#screen-chap10"
+        },
+        {
+          "titre": "Nombres relatifs",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_4eme/#screen-chap11"
+        },
+        {
+          "titre": "Calcul littéral",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_4eme/#screen-chap12"
+        },
+        {
+          "titre": "Probabilités",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_4eme/#screen-chap13"
+        },
+        {
+          "titre": "Statistiques",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_4eme/#screen-chap14"
+        }
+      ],
+      "sourceFile": "5ème/Mathématiques",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "5ème",
+      "matiere": "Mathématiques",
+      "chapitre": "",
       "titre": "Auto5ème : automatismes et tables de multiplication",
       "type": "link",
       "nature": "exercices",
@@ -5357,6 +5499,69 @@
         {
           "titre": "45 Courts-circuits",
           "url": "https://www.pccl.fr/livre/chapitre5/index.html"
+        }
+      ],
+      "sourceFile": "5ème/Physique-Chimie",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "5ème",
+      "matiere": "Physique-Chimie",
+      "chapitre": "",
+      "titre": "Physique-chimie en 5e : leçons et tests (Physique+)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Physique+ (forge des communs numériques éducatifs)",
+      "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#5e",
+      "langue": "fr",
+      "sousRessources": [
+        {
+          "titre": "Quand la matière se transforme",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#5e-01"
+        },
+        {
+          "titre": "Les états physiques et leurs propriétés",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#5e-02"
+        },
+        {
+          "titre": "Mélanges, corps purs et solutions",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#5e-03"
+        },
+        {
+          "titre": "Propriétés des corps purs",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#5e-04"
+        },
+        {
+          "titre": "Tous en mouvement",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#5e-05"
+        },
+        {
+          "titre": "Tous sur orbite dans le système solaire",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#5e-06"
+        },
+        {
+          "titre": "La Terre, la Lune et le Soleil",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#5e-07"
+        },
+        {
+          "titre": "L'énergie, qu'est-ce que c'est ?",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#5e-08"
+        },
+        {
+          "titre": "Qu'est-ce qu'un circuit électrique ?",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#5e-09"
+        },
+        {
+          "titre": "Des circuits avec plusieurs récepteurs",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#5e-10"
+        },
+        {
+          "titre": "La lumière",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#5e-11"
+        },
+        {
+          "titre": "Le son",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#5e-12"
         }
       ],
       "sourceFile": "5ème/Physique-Chimie",
@@ -6539,6 +6744,65 @@
       "niveau": "4ème",
       "matiere": "Mathématiques",
       "chapitre": "",
+      "titre": "Révisions de maths de 4e : rappels de cours et exercices corrigés (Madin'Maths)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Philippe Auria (forge des communs numériques éducatifs)",
+      "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_3eme/",
+      "langue": "fr",
+      "sousRessources": [
+        {
+          "titre": "Nombres relatifs : les quatre opérations",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_3eme/#screen-chap1"
+        },
+        {
+          "titre": "Théorème de Pythagore et sa réciproque",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_3eme/#screen-chap2"
+        },
+        {
+          "titre": "Arithmétique et nombres premiers",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_3eme/#screen-chap3"
+        },
+        {
+          "titre": "Les 4 opérations avec les nombres rationnels",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_3eme/#screen-chap4"
+        },
+        {
+          "titre": "Puissances et calcul numérique",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_3eme/#screen-chap5"
+        },
+        {
+          "titre": "Proportionnalité",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_3eme/#screen-chap6"
+        },
+        {
+          "titre": "Théorème de Thalès et réciproque",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_3eme/#screen-chap7"
+        },
+        {
+          "titre": "Calcul littéral",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_3eme/#screen-chap8"
+        },
+        {
+          "titre": "Probabilités",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_3eme/#screen-chap9"
+        },
+        {
+          "titre": "Trigonométrie",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_3eme/#screen-chap10"
+        },
+        {
+          "titre": "Équations",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_3eme/#screen-chap11"
+        }
+      ],
+      "sourceFile": "4ème/Mathématiques",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "4ème",
+      "matiere": "Mathématiques",
+      "chapitre": "",
       "titre": "Activités interactives sur les nombres relatifs (multiplication et division)",
       "type": "link",
       "nature": "exercices",
@@ -6847,6 +7111,73 @@
         {
           "titre": "ÉVALUATION-BILAN OPTIQUE",
           "url": "https://www.pccl.fr/physique_chimie_college_lycee/quatrieme/optique/bilan_optique_4e.htm"
+        }
+      ],
+      "sourceFile": "4ème/Physique-Chimie",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "4ème",
+      "matiere": "Physique-Chimie",
+      "chapitre": "",
+      "titre": "Physique-chimie en 4e : leçons et tests (Physique+, choisir 4e en haut de la page)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Physique+ (forge des communs numériques éducatifs)",
+      "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#4e",
+      "langue": "fr",
+      "sousRessources": [
+        {
+          "titre": "L'atmosphère et les gaz à effet de serre",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#4e-01"
+        },
+        {
+          "titre": "Les propriétés de l'air",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#4e-02"
+        },
+        {
+          "titre": "Atomes, molécules et le code des chimistes",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#4e-03"
+        },
+        {
+          "titre": "Les transformations chimiques",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#4e-04"
+        },
+        {
+          "titre": "Acides, bases et pH",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#4e-05"
+        },
+        {
+          "titre": "Le mouvement vu par les scientifiques",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#4e-06"
+        },
+        {
+          "titre": "Les actions mécaniques",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#4e-07"
+        },
+        {
+          "titre": "Où sommes-nous dans l'Univers ?",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#4e-08"
+        },
+        {
+          "titre": "L'énergie, qu'est-ce que c'est ?",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#4e-09"
+        },
+        {
+          "titre": "Grandeurs électriques et unités de mesure",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#4e-10"
+        },
+        {
+          "titre": "Des lois de l'électricité",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#4e-11"
+        },
+        {
+          "titre": "Signal lumineux",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#4e-12"
+        },
+        {
+          "titre": "Signal sonore",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#4e-13"
         }
       ],
       "sourceFile": "4ème/Physique-Chimie",
@@ -8077,6 +8408,65 @@
       "niveau": "3ème",
       "matiere": "Mathématiques",
       "chapitre": "",
+      "titre": "Révisions de maths de 3e : rappels de cours et exercices corrigés (Madin'Maths)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Philippe Auria (forge des communs numériques éducatifs)",
+      "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_2nde/",
+      "langue": "fr",
+      "sousRessources": [
+        {
+          "titre": "Calcul fractionnaire",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_2nde/#screen-chap1"
+        },
+        {
+          "titre": "Calcul littéral",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_2nde/#screen-chap2"
+        },
+        {
+          "titre": "Puissances",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_2nde/#screen-chap3"
+        },
+        {
+          "titre": "Équations",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_2nde/#screen-chap4"
+        },
+        {
+          "titre": "Fonctions : Généralités",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_2nde/#screen-chap5"
+        },
+        {
+          "titre": "Fonctions affines et linéaires",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_2nde/#screen-chap6"
+        },
+        {
+          "titre": "Statistiques",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_2nde/#screen-chap7"
+        },
+        {
+          "titre": "Probabilités",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_2nde/#screen-chap8"
+        },
+        {
+          "titre": "Arithmétique",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_2nde/#screen-chap9"
+        },
+        {
+          "titre": "Théorème de Thalès",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_2nde/#screen-chap10"
+        },
+        {
+          "titre": "Trigonométrie",
+          "url": "https://auriaphilippe.forge.apps.education.fr/Revisions_passage_en_2nde/#screen-chap11"
+        }
+      ],
+      "sourceFile": "3ème/Mathématiques",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "3ème",
+      "matiere": "Mathématiques",
+      "chapitre": "",
       "titre": "Automaths : questions flash et automatismes, 3e (avec automatismes du brevet)",
       "type": "link",
       "nature": "exercices",
@@ -8439,6 +8829,73 @@
         {
           "titre": "ÉVALUATION-BILAN POIDS-ÉNERGIE",
           "url": "https://www.pccl.fr/physique_chimie_college_lycee/troisieme/energie/bilan_energie_3e.htm"
+        }
+      ],
+      "sourceFile": "3ème/Physique-Chimie",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "3ème",
+      "matiere": "Physique-Chimie",
+      "chapitre": "",
+      "titre": "Physique-chimie en 3e : leçons et tests (Physique+, choisir 3e en haut de la page)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Physique+ (forge des communs numériques éducatifs)",
+      "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#3e",
+      "langue": "fr",
+      "sousRessources": [
+        {
+          "titre": "D'où vient la matière qui nous constitue ?",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#3e-01"
+        },
+        {
+          "titre": "Des espèces chimiques au cœur de la matière",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#3e-02"
+        },
+        {
+          "titre": "Identifier des espèces chimiques",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#3e-03"
+        },
+        {
+          "titre": "Acides, bases et pH",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#3e-04"
+        },
+        {
+          "titre": "Les actions mécaniques",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#3e-05"
+        },
+        {
+          "titre": "Poids et masse",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#3e-06"
+        },
+        {
+          "titre": "La gravitation universelle",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#3e-07"
+        },
+        {
+          "titre": "Décrire le mouvement",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#3e-08"
+        },
+        {
+          "titre": "L'énergie, qu'est-ce que c'est ?",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#3e-09"
+        },
+        {
+          "titre": "Puissance, énergie et électricité",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#3e-10"
+        },
+        {
+          "titre": "L'énergie et le mouvement",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#3e-11"
+        },
+        {
+          "titre": "Rappels : des lois de l'électricité",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#3e-12"
+        },
+        {
+          "titre": "Des signaux pour observer et communiquer",
+          "url": "https://physiqueplus.forge.apps.education.fr/cours-pc/index.html#3e-13"
         }
       ],
       "sourceFile": "3ème/Physique-Chimie",

@@ -1,5 +1,5 @@
 COURS MANQUANTS
-Généré le 26/12/2026 par tools/missing-courses.mjs à partir de catalogue.json.
+Généré le 27/12/2026 par tools/missing-courses.mjs à partir de catalogue.json.
 
 Une matière n'est couverte que si elle a au moins un vrai cours (nature « cours », page ou
 document, hors vidéo). Les exercices seuls, les vidéos et les ressources générales (Lumni…)
@@ -38,28 +38,28 @@ CM2
   · Hors programme attendu, sans cours : Arts : 1 ressource ; EPS : 1 ressource
 
 6ème
-  ✓ Avec cours : Français (1), Mathématiques (4), Anglais (1), Histoire-Géographie (3), SVT (2), Physique-Chimie (1)
+  ✓ Avec cours : Français (1), Mathématiques (5), Anglais (1), Histoire-Géographie (3), SVT (2), Physique-Chimie (1)
   ✗ Pas de vrai cours (seulement exercices ou vidéos) :
       - EMC : 2 ressources
   ✗ Aucune ressource : Technologie
   · Hors programme attendu, sans cours : Arts : 1 ressource ; EPS : 1 ressource
 
 5ème
-  ✓ Avec cours : Français (1), Mathématiques (6), Anglais (1), Histoire-Géographie (3), SVT (1), Physique-Chimie (2), Technologie (1), Allemand (2)
+  ✓ Avec cours : Français (1), Mathématiques (7), Anglais (1), Histoire-Géographie (3), SVT (1), Physique-Chimie (3), Technologie (1), Allemand (2)
   ✗ Pas de vrai cours (seulement exercices ou vidéos) :
       - EMC : 2 ressources
       - Espagnol : 3 ressources
   · Hors programme attendu, sans cours : Arts : 1 ressource ; EPS : 1 ressource
 
 4ème
-  ✓ Avec cours : Français (1), Mathématiques (6), Anglais (1), Histoire-Géographie (3), SVT (1), Physique-Chimie (2), Technologie (1), Allemand (2)
+  ✓ Avec cours : Français (1), Mathématiques (7), Anglais (1), Histoire-Géographie (3), SVT (1), Physique-Chimie (3), Technologie (1), Allemand (2)
   ✗ Pas de vrai cours (seulement exercices ou vidéos) :
       - EMC : 2 ressources
       - Espagnol : 3 ressources
   · Hors programme attendu, sans cours : Arts : 1 ressource ; EPS : 1 ressource
 
 3ème
-  ✓ Avec cours : Français (1), Mathématiques (5), Anglais (1), Histoire-Géographie (3), SVT (1), Physique-Chimie (2), Technologie (1), Allemand (2)
+  ✓ Avec cours : Français (1), Mathématiques (6), Anglais (1), Histoire-Géographie (3), SVT (1), Physique-Chimie (3), Technologie (1), Allemand (2)
   ✗ Pas de vrai cours (seulement exercices ou vidéos) :
       - EMC : 2 ressources
       - Espagnol : 1 exercice, 3 ressources
