@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T20:45:08.679Z",
+  "generatedAt": "2026-12-26T22:20:09.591Z",
   "ordreNiveaux": [
     "CP",
     "CE1",
@@ -3099,6 +3099,125 @@
       "niveau": "6ème",
       "matiere": "Anglais",
       "chapitre": "",
+      "titre": "Anglais au collège : grammaire, lexique, communication (EZenglish)",
+      "type": "link",
+      "nature": "cours",
+      "source": "EZenglish (forge des communs numériques éducatifs)",
+      "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/",
+      "langue": "fr",
+      "sousRessources": [
+        {
+          "titre": "Les articles",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Articles/Articles/"
+        },
+        {
+          "titre": "Les adjectifs",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Adjectifs/Place%20de%20l-adjectif/"
+        },
+        {
+          "titre": "Les adverbes de fréquence",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Adverbes/Adverbes%20de%20fr%C3%A9quence/"
+        },
+        {
+          "titre": "Comparatif et superlatif",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Comparatif%20%26%20Superlatif/Comp_sup/"
+        },
+        {
+          "titre": "Les auxiliaires modaux",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Auxiliaires%20modaux/Can%20-%20Must/"
+        },
+        {
+          "titre": "Be et have",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Be%20et%20Have/"
+        },
+        {
+          "titre": "La forme interrogative",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Forme%20interrogative/Forme%20interrogative/"
+        },
+        {
+          "titre": "La possession",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Possession/Possession/"
+        },
+        {
+          "titre": "Pronoms personnels et adjectifs possessifs",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Pronoms%20et%20Possessifs/Pronoms%20pers%20et%20adj%20poss%20Niv%201/"
+        },
+        {
+          "titre": "Le pluriel des noms",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Pluriel%20des%20noms/"
+        },
+        {
+          "titre": "Les quantifieurs (6e/5e)",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Quantifieurs/Quantifieurs%20-%206e-5e/"
+        },
+        {
+          "titre": "Les quantifieurs (4e/3e)",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Quantifieurs/Quantifieurs%20-%204e-3e/"
+        },
+        {
+          "titre": "L'impératif",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Imp%C3%A9ratif/"
+        },
+        {
+          "titre": "Présent simple",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Pr%C3%A9sent%20simple/"
+        },
+        {
+          "titre": "Présent en be + V-ing",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Pr%C3%A9sent%20en%20-ing/"
+        },
+        {
+          "titre": "Prétérit",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Pr%C3%A9t%C3%A9rit/"
+        },
+        {
+          "titre": "Prétérit en be + V-ing",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Pr%C3%A9t%C3%A9rit%20en%20-ing/"
+        },
+        {
+          "titre": "Present perfect",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Present%20Perfect/"
+        },
+        {
+          "titre": "Futur (5e/4e)",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Futur%20-%205e%204e/"
+        },
+        {
+          "titre": "Futur (4e/3e)",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Futur%20-%204e%203e/"
+        },
+        {
+          "titre": "Conditionnel",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Conditionnel/"
+        },
+        {
+          "titre": "Passif",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Passif/"
+        },
+        {
+          "titre": "Les propositions relatives",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Propositions/Propositions%20relatives/"
+        },
+        {
+          "titre": "L'hypothèse (4e)",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Hypoth%C3%A8ses/Hypoth%C3%A8ses%204e/"
+        },
+        {
+          "titre": "L'hypothèse (3e)",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Hypoth%C3%A8ses/Hypoth%C3%A8ses%203e/"
+        },
+        {
+          "titre": "Discours direct et indirect",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Discours%20direct%20et%20indirect/Discours%20direct%20indirect%20simple/"
+        }
+      ],
+      "sourceFile": "6ème/Anglais",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "6ème",
+      "matiere": "Anglais",
+      "chapitre": "",
       "titre": "Anglais en 6ème : vidéos et révisions",
       "type": "link",
       "nature": "ressource",
@@ -3551,6 +3670,49 @@
       "url": "https://vimaths.forge.apps.education.fr/cours/6e/6e/",
       "langue": "fr",
       "titrePage": "Cours de 6ᵉ - Cours de Victoire Hérin",
+      "sourceFile": "6ème/Mathématiques",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "6ème",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Cours de maths de 6e : leçons, activités et exercices (La TeXiothèque)",
+      "type": "link",
+      "nature": "cours",
+      "source": "La TeXiothèque (forge des communs numériques éducatifs)",
+      "url": "https://lmdbt.forge.apps.education.fr/latexiotheque/ressources/6e/",
+      "langue": "fr",
+      "sousRessources": [
+        {
+          "titre": "Les nombres entiers",
+          "url": "https://lmdbt.forge.apps.education.fr/latexiotheque/ressources/6e/#les-nombres-entiers"
+        },
+        {
+          "titre": "Calculer avec les nombres entiers",
+          "url": "https://lmdbt.forge.apps.education.fr/latexiotheque/ressources/6e/#calculer-avec-les-nombres-entiers"
+        },
+        {
+          "titre": "Éléments de géométrie",
+          "url": "https://lmdbt.forge.apps.education.fr/latexiotheque/ressources/6e/#%C3%A9l%C3%A9ments-de-g%C3%A9om%C3%A9trie"
+        },
+        {
+          "titre": "Calculer avec les nombres décimaux",
+          "url": "https://lmdbt.forge.apps.education.fr/latexiotheque/ressources/6e/#calculer-avec-les-nombres-d%C3%A9cimaux"
+        },
+        {
+          "titre": "Les fractions",
+          "url": "https://lmdbt.forge.apps.education.fr/latexiotheque/ressources/6e/#les-fractions"
+        },
+        {
+          "titre": "Les angles",
+          "url": "https://lmdbt.forge.apps.education.fr/latexiotheque/ressources/6e/#les-angles"
+        },
+        {
+          "titre": "Droites parallèles et perpendiculaires",
+          "url": "https://lmdbt.forge.apps.education.fr/latexiotheque/ressources/6e/#droites-parall%C3%A8les-et-perpendiculaires"
+        }
+      ],
       "sourceFile": "6ème/Mathématiques",
       "courseLabel": "cours"
     },
@@ -4015,6 +4177,125 @@
       "langue": "fr",
       "titrePage": "Allemand en Cinquième | Lumni",
       "sourceFile": "5ème/Allemand",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "5ème",
+      "matiere": "Anglais",
+      "chapitre": "",
+      "titre": "Anglais au collège : grammaire, lexique, communication (EZenglish)",
+      "type": "link",
+      "nature": "cours",
+      "source": "EZenglish (forge des communs numériques éducatifs)",
+      "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/",
+      "langue": "fr",
+      "sousRessources": [
+        {
+          "titre": "Les articles",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Articles/Articles/"
+        },
+        {
+          "titre": "Les adjectifs",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Adjectifs/Place%20de%20l-adjectif/"
+        },
+        {
+          "titre": "Les adverbes de fréquence",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Adverbes/Adverbes%20de%20fr%C3%A9quence/"
+        },
+        {
+          "titre": "Comparatif et superlatif",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Comparatif%20%26%20Superlatif/Comp_sup/"
+        },
+        {
+          "titre": "Les auxiliaires modaux",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Auxiliaires%20modaux/Can%20-%20Must/"
+        },
+        {
+          "titre": "Be et have",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Be%20et%20Have/"
+        },
+        {
+          "titre": "La forme interrogative",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Forme%20interrogative/Forme%20interrogative/"
+        },
+        {
+          "titre": "La possession",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Possession/Possession/"
+        },
+        {
+          "titre": "Pronoms personnels et adjectifs possessifs",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Pronoms%20et%20Possessifs/Pronoms%20pers%20et%20adj%20poss%20Niv%201/"
+        },
+        {
+          "titre": "Le pluriel des noms",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Pluriel%20des%20noms/"
+        },
+        {
+          "titre": "Les quantifieurs (6e/5e)",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Quantifieurs/Quantifieurs%20-%206e-5e/"
+        },
+        {
+          "titre": "Les quantifieurs (4e/3e)",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Quantifieurs/Quantifieurs%20-%204e-3e/"
+        },
+        {
+          "titre": "L'impératif",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Imp%C3%A9ratif/"
+        },
+        {
+          "titre": "Présent simple",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Pr%C3%A9sent%20simple/"
+        },
+        {
+          "titre": "Présent en be + V-ing",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Pr%C3%A9sent%20en%20-ing/"
+        },
+        {
+          "titre": "Prétérit",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Pr%C3%A9t%C3%A9rit/"
+        },
+        {
+          "titre": "Prétérit en be + V-ing",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Pr%C3%A9t%C3%A9rit%20en%20-ing/"
+        },
+        {
+          "titre": "Present perfect",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Present%20Perfect/"
+        },
+        {
+          "titre": "Futur (5e/4e)",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Futur%20-%205e%204e/"
+        },
+        {
+          "titre": "Futur (4e/3e)",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Futur%20-%204e%203e/"
+        },
+        {
+          "titre": "Conditionnel",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Conditionnel/"
+        },
+        {
+          "titre": "Passif",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Passif/"
+        },
+        {
+          "titre": "Les propositions relatives",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Propositions/Propositions%20relatives/"
+        },
+        {
+          "titre": "L'hypothèse (4e)",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Hypoth%C3%A8ses/Hypoth%C3%A8ses%204e/"
+        },
+        {
+          "titre": "L'hypothèse (3e)",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Hypoth%C3%A8ses/Hypoth%C3%A8ses%203e/"
+        },
+        {
+          "titre": "Discours direct et indirect",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Discours%20direct%20et%20indirect/Discours%20direct%20indirect%20simple/"
+        }
+      ],
+      "sourceFile": "5ème/Anglais",
       "courseLabel": "cours"
     },
     {
@@ -4516,6 +4797,71 @@
       "url": "https://vimaths.forge.apps.education.fr/cours/5e/5e/",
       "langue": "fr",
       "titrePage": "Cours de 5ᵉ - Cours de Victoire Hérin",
+      "sousRessources": [
+        {
+          "titre": "Fractions",
+          "url": "https://vimaths.forge.apps.education.fr/cours/5e/5e/#fractions-en-cours-de-redaction"
+        },
+        {
+          "titre": "Médiatrices",
+          "url": "https://vimaths.forge.apps.education.fr/cours/5e/5e/#mediatrices"
+        },
+        {
+          "titre": "Nombres relatifs",
+          "url": "https://vimaths.forge.apps.education.fr/cours/5e/5e/#nombres-relatifs"
+        },
+        {
+          "titre": "Proportionnalité",
+          "url": "https://vimaths.forge.apps.education.fr/cours/5e/5e/#proportionnalite"
+        },
+        {
+          "titre": "Statistiques",
+          "url": "https://vimaths.forge.apps.education.fr/cours/5e/5e/#statistiques"
+        }
+      ],
+      "sourceFile": "5ème/Mathématiques",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "5ème",
+      "matiere": "Mathématiques",
+      "chapitre": "",
+      "titre": "Cours de maths de 5e : leçons, activités et exercices (La TeXiothèque)",
+      "type": "link",
+      "nature": "cours",
+      "source": "La TeXiothèque (forge des communs numériques éducatifs)",
+      "url": "https://lmdbt.forge.apps.education.fr/latexiotheque/ressources/5e/",
+      "langue": "fr",
+      "sousRessources": [
+        {
+          "titre": "Priorités opératoires",
+          "url": "https://lmdbt.forge.apps.education.fr/latexiotheque/ressources/5e/#priorit%C3%A9s-op%C3%A9ratoires"
+        },
+        {
+          "titre": "Écriture fractionnaire",
+          "url": "https://lmdbt.forge.apps.education.fr/latexiotheque/ressources/5e/#%C3%A9criture-fractionnaire"
+        },
+        {
+          "titre": "Angles, parallélismes et triangle",
+          "url": "https://lmdbt.forge.apps.education.fr/latexiotheque/ressources/5e/#angles-parall%C3%A9lismes-et-triangle"
+        },
+        {
+          "titre": "Droites remarquables du triangle",
+          "url": "https://lmdbt.forge.apps.education.fr/latexiotheque/ressources/5e/#droites-remarquables-du-triangle"
+        },
+        {
+          "titre": "Les nombres relatifs",
+          "url": "https://lmdbt.forge.apps.education.fr/latexiotheque/ressources/5e/#les-nombres-relatifs"
+        },
+        {
+          "titre": "Proportionnalité",
+          "url": "https://lmdbt.forge.apps.education.fr/latexiotheque/ressources/5e/#proportionnalit%C3%A9"
+        },
+        {
+          "titre": "Symétrie centrale",
+          "url": "https://lmdbt.forge.apps.education.fr/latexiotheque/ressources/5e/#sym%C3%A9trie-centrale"
+        }
+      ],
       "sourceFile": "5ème/Mathématiques",
       "courseLabel": "cours"
     },
@@ -5300,6 +5646,125 @@
       "langue": "fr",
       "titrePage": "Allemand en Quatrième | Lumni",
       "sourceFile": "4ème/Allemand",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "4ème",
+      "matiere": "Anglais",
+      "chapitre": "",
+      "titre": "Anglais au collège : grammaire, lexique, communication (EZenglish)",
+      "type": "link",
+      "nature": "cours",
+      "source": "EZenglish (forge des communs numériques éducatifs)",
+      "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/",
+      "langue": "fr",
+      "sousRessources": [
+        {
+          "titre": "Les articles",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Articles/Articles/"
+        },
+        {
+          "titre": "Les adjectifs",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Adjectifs/Place%20de%20l-adjectif/"
+        },
+        {
+          "titre": "Les adverbes de fréquence",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Adverbes/Adverbes%20de%20fr%C3%A9quence/"
+        },
+        {
+          "titre": "Comparatif et superlatif",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Comparatif%20%26%20Superlatif/Comp_sup/"
+        },
+        {
+          "titre": "Les auxiliaires modaux",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Auxiliaires%20modaux/Can%20-%20Must/"
+        },
+        {
+          "titre": "Be et have",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Be%20et%20Have/"
+        },
+        {
+          "titre": "La forme interrogative",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Forme%20interrogative/Forme%20interrogative/"
+        },
+        {
+          "titre": "La possession",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Possession/Possession/"
+        },
+        {
+          "titre": "Pronoms personnels et adjectifs possessifs",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Pronoms%20et%20Possessifs/Pronoms%20pers%20et%20adj%20poss%20Niv%201/"
+        },
+        {
+          "titre": "Le pluriel des noms",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Pluriel%20des%20noms/"
+        },
+        {
+          "titre": "Les quantifieurs (6e/5e)",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Quantifieurs/Quantifieurs%20-%206e-5e/"
+        },
+        {
+          "titre": "Les quantifieurs (4e/3e)",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Quantifieurs/Quantifieurs%20-%204e-3e/"
+        },
+        {
+          "titre": "L'impératif",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Imp%C3%A9ratif/"
+        },
+        {
+          "titre": "Présent simple",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Pr%C3%A9sent%20simple/"
+        },
+        {
+          "titre": "Présent en be + V-ing",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Pr%C3%A9sent%20en%20-ing/"
+        },
+        {
+          "titre": "Prétérit",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Pr%C3%A9t%C3%A9rit/"
+        },
+        {
+          "titre": "Prétérit en be + V-ing",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Pr%C3%A9t%C3%A9rit%20en%20-ing/"
+        },
+        {
+          "titre": "Present perfect",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Present%20Perfect/"
+        },
+        {
+          "titre": "Futur (5e/4e)",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Futur%20-%205e%204e/"
+        },
+        {
+          "titre": "Futur (4e/3e)",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Futur%20-%204e%203e/"
+        },
+        {
+          "titre": "Conditionnel",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Conditionnel/"
+        },
+        {
+          "titre": "Passif",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Passif/"
+        },
+        {
+          "titre": "Les propositions relatives",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Propositions/Propositions%20relatives/"
+        },
+        {
+          "titre": "L'hypothèse (4e)",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Hypoth%C3%A8ses/Hypoth%C3%A8ses%204e/"
+        },
+        {
+          "titre": "L'hypothèse (3e)",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Hypoth%C3%A8ses/Hypoth%C3%A8ses%203e/"
+        },
+        {
+          "titre": "Discours direct et indirect",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Discours%20direct%20et%20indirect/Discours%20direct%20indirect%20simple/"
+        }
+      ],
+      "sourceFile": "4ème/Anglais",
       "courseLabel": "cours"
     },
     {
@@ -6671,6 +7136,125 @@
       "langue": "fr",
       "titrePage": "Allemand en Troisième | Lumni",
       "sourceFile": "3ème/Allemand",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "3ème",
+      "matiere": "Anglais",
+      "chapitre": "",
+      "titre": "Anglais au collège : grammaire, lexique, communication (EZenglish)",
+      "type": "link",
+      "nature": "cours",
+      "source": "EZenglish (forge des communs numériques éducatifs)",
+      "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/",
+      "langue": "fr",
+      "sousRessources": [
+        {
+          "titre": "Les articles",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Articles/Articles/"
+        },
+        {
+          "titre": "Les adjectifs",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Adjectifs/Place%20de%20l-adjectif/"
+        },
+        {
+          "titre": "Les adverbes de fréquence",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Adverbes/Adverbes%20de%20fr%C3%A9quence/"
+        },
+        {
+          "titre": "Comparatif et superlatif",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Comparatif%20%26%20Superlatif/Comp_sup/"
+        },
+        {
+          "titre": "Les auxiliaires modaux",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Auxiliaires%20modaux/Can%20-%20Must/"
+        },
+        {
+          "titre": "Be et have",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Be%20et%20Have/"
+        },
+        {
+          "titre": "La forme interrogative",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Forme%20interrogative/Forme%20interrogative/"
+        },
+        {
+          "titre": "La possession",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Possession/Possession/"
+        },
+        {
+          "titre": "Pronoms personnels et adjectifs possessifs",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Pronoms%20et%20Possessifs/Pronoms%20pers%20et%20adj%20poss%20Niv%201/"
+        },
+        {
+          "titre": "Le pluriel des noms",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Pluriel%20des%20noms/"
+        },
+        {
+          "titre": "Les quantifieurs (6e/5e)",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Quantifieurs/Quantifieurs%20-%206e-5e/"
+        },
+        {
+          "titre": "Les quantifieurs (4e/3e)",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Quantifieurs/Quantifieurs%20-%204e-3e/"
+        },
+        {
+          "titre": "L'impératif",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Imp%C3%A9ratif/"
+        },
+        {
+          "titre": "Présent simple",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Pr%C3%A9sent%20simple/"
+        },
+        {
+          "titre": "Présent en be + V-ing",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Pr%C3%A9sent%20en%20-ing/"
+        },
+        {
+          "titre": "Prétérit",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Pr%C3%A9t%C3%A9rit/"
+        },
+        {
+          "titre": "Prétérit en be + V-ing",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Pr%C3%A9t%C3%A9rit%20en%20-ing/"
+        },
+        {
+          "titre": "Present perfect",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Present%20Perfect/"
+        },
+        {
+          "titre": "Futur (5e/4e)",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Futur%20-%205e%204e/"
+        },
+        {
+          "titre": "Futur (4e/3e)",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Futur%20-%204e%203e/"
+        },
+        {
+          "titre": "Conditionnel",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Conditionnel/"
+        },
+        {
+          "titre": "Passif",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Temps/Passif/"
+        },
+        {
+          "titre": "Les propositions relatives",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Propositions/Propositions%20relatives/"
+        },
+        {
+          "titre": "L'hypothèse (4e)",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Hypoth%C3%A8ses/Hypoth%C3%A8ses%204e/"
+        },
+        {
+          "titre": "L'hypothèse (3e)",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Hypoth%C3%A8ses/Hypoth%C3%A8ses%203e/"
+        },
+        {
+          "titre": "Discours direct et indirect",
+          "url": "https://lapprandchristophe.forge.apps.education.fr/ez-english/grammaire/Discours%20direct%20et%20indirect/Discours%20direct%20indirect%20simple/"
+        }
+      ],
+      "sourceFile": "3ème/Anglais",
       "courseLabel": "cours"
     },
     {
@@ -9271,6 +9855,57 @@
       "niveau": "Seconde",
       "matiere": "Physique-Chimie",
       "chapitre": "",
+      "titre": "Physique-chimie en Seconde : activités et TP corrigés (Alexandre Jedrecy)",
+      "type": "link",
+      "nature": "ressource",
+      "source": "Alexandre Jedrecy (forge des communs numériques éducatifs)",
+      "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/seconde",
+      "langue": "fr",
+      "sousRessources": [
+        {
+          "titre": "Corps purs et mélanges",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/seconde/corps_melanges"
+        },
+        {
+          "titre": "Solutions",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/seconde/solution"
+        },
+        {
+          "titre": "L'atome",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/seconde/atome"
+        },
+        {
+          "titre": "Ions et molécules",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/seconde/molecule"
+        },
+        {
+          "titre": "Transformations physiques et nucléaires",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/seconde/transformations"
+        },
+        {
+          "titre": "Réactions chimiques",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/seconde/reaction_chimie"
+        },
+        {
+          "titre": "Mouvements et forces",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/seconde/mecanique"
+        },
+        {
+          "titre": "Lumière",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/seconde/lumiere"
+        },
+        {
+          "titre": "Signaux et capteurs",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/seconde/signaux_capteurs"
+        }
+      ],
+      "sourceFile": "Seconde/Physique-Chimie",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "Seconde",
+      "matiere": "Physique-Chimie",
+      "chapitre": "",
       "titre": "Physique-chimie en Seconde : vidéos et révisions",
       "type": "link",
       "nature": "ressource",
@@ -9349,6 +9984,57 @@
       "langue": "fr",
       "titrePage": "SES en Seconde - Révisions & vidéos | Lumni",
       "sourceFile": "Seconde/SES",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "Seconde",
+      "matiere": "SNT",
+      "chapitre": "",
+      "titre": "Cours de SNT en Seconde (lycée Clemenceau, Nantes)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Lycée Clemenceau (forge des communs numériques éducatifs)",
+      "url": "https://forge.apps.education.fr/snt-clemenceau/snt-les-cours",
+      "langue": "fr",
+      "sousRessources": [
+        {
+          "titre": "Internet",
+          "url": "https://forge.apps.education.fr/snt-clemenceau/snt-les-cours/-/blob/main/Internet/SNT%20-%20Internet%20-%20Le%20cours.pdf"
+        },
+        {
+          "titre": "Le Web",
+          "url": "https://forge.apps.education.fr/snt-clemenceau/snt-les-cours/-/blob/main/Web/SNT%20-%20Le%20Web%20-%20Le%20cours.pdf"
+        },
+        {
+          "titre": "Réseaux sociaux",
+          "url": "https://forge.apps.education.fr/snt-clemenceau/snt-les-cours/-/blob/main/R%C3%A9seaux%20sociaux/SNT%20-%20R%C3%A9seaux%20sociaux%20-%20Le%20cours.pdf"
+        },
+        {
+          "titre": "Données structurées",
+          "url": "https://forge.apps.education.fr/snt-clemenceau/snt-les-cours/-/blob/main/Donn%C3%A9es%20structur%C3%A9es/SNT%20-%20Donn%C3%A9es%20structur%C3%A9es%20-%20Le%20cours.pdf"
+        },
+        {
+          "titre": "Cartographie et localisation",
+          "url": "https://forge.apps.education.fr/snt-clemenceau/snt-les-cours/-/blob/main/Cartographie%20et%20localisation/SNT%20-%20Cartographie%20et%20localisation%20-%20Le%20cours.pdf"
+        },
+        {
+          "titre": "Objets connectés",
+          "url": "https://forge.apps.education.fr/snt-clemenceau/snt-les-cours/-/blob/main/Objets%20connect%C3%A9s/SNT%20-%20Les%20objets%20connect%C3%A9s%20-%20Le%20cours.pdf"
+        },
+        {
+          "titre": "Photographie numérique",
+          "url": "https://forge.apps.education.fr/snt-clemenceau/snt-les-cours/-/blob/main/Photographie%20num%C3%A9rique/SNT%20-%20Photographie%20num%C3%A9rique%20-%20Le%20cours.pdf"
+        },
+        {
+          "titre": "Python",
+          "url": "https://forge.apps.education.fr/snt-clemenceau/snt-les-cours/-/blob/main/Python/SNT%20-%20Python%20-%20Le%20cours.pdf"
+        },
+        {
+          "titre": "Binaire et hexadécimal",
+          "url": "https://forge.apps.education.fr/snt-clemenceau/snt-les-cours/-/blob/main/Binaire%20et%20hexad%C3%A9cimal/SNT%20-%20Binaire%20et%20hexad%C3%A9cimal%20-%20Le%20cours.pdf"
+        }
+      ],
+      "sourceFile": "Seconde/SNT",
       "courseLabel": "cours"
     },
     {
@@ -9923,6 +10609,61 @@
       "url": "https://soupremanienrony.forge.apps.education.fr/revisions-eco-conception-sti2d-2/",
       "langue": "fr",
       "titrePage": "Révisions Éco-conception",
+      "sourceFile": "Première/Enseignements technologiques",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "Première",
+      "matiere": "Enseignements technologiques",
+      "chapitre": "",
+      "titre": "Physique-chimie en Première ST2S : activités et TP corrigés (Alexandre Jedrecy)",
+      "type": "link",
+      "nature": "ressource",
+      "source": "Alexandre Jedrecy (forge des communs numériques éducatifs)",
+      "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/stssPremiere",
+      "langue": "fr",
+      "sousRessources": [
+        {
+          "titre": "Sécurité chimique dans l'habitat",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/stssPremiere/securite_chimique_habitat"
+        },
+        {
+          "titre": "Antiseptiques et oxydoréduction",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/stssPremiere/antiseptique_oxydoreduction"
+        },
+        {
+          "titre": "Sécurité électrique dans l'habitat",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/stssPremiere/securite_electrique_habitat"
+        },
+        {
+          "titre": "Sécurité routière",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/stssPremiere/securite_routiere"
+        },
+        {
+          "titre": "Propagation de la lumière et vision",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/stssPremiere/propagation_lumiere_vision"
+        },
+        {
+          "titre": "Infrarouge et applications",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/stssPremiere/infrarouge_applications"
+        },
+        {
+          "titre": "Molécules organiques",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/stssPremiere/molecules_organiques"
+        },
+        {
+          "titre": "Molécules d'intérêt biologique",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/stssPremiere/molecules_interet_biologique"
+        },
+        {
+          "titre": "Biomolécules dans l'organisme",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/stssPremiere/biomolecule_organisme"
+        },
+        {
+          "titre": "Gestion des ressources naturelles",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/stssPremiere/gestion_ressources_naturelles"
+        }
+      ],
       "sourceFile": "Première/Enseignements technologiques",
       "courseLabel": "cours"
     },
@@ -11571,6 +12312,92 @@
       "niveau": "Première",
       "matiere": "NSI (option)",
       "chapitre": "",
+      "titre": "Cours de NSI en Première : notebooks Python (lycée Clemenceau, Nantes)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Lycée Clemenceau (forge des communs numériques éducatifs)",
+      "url": "https://forge.apps.education.fr/nsi-clemenceau/nsi-1ere",
+      "langue": "fr",
+      "sousRessources": [
+        {
+          "titre": "Représentation des données : types et valeurs de base",
+          "url": "https://forge.apps.education.fr/nsi-clemenceau/nsi-1ere/-/tree/master/1%20-%20Repr%C3%A9sentation%20des%20donn%C3%A9es%20-%20Types%20et%20valeurs%20de%20base"
+        },
+        {
+          "titre": "Langages et programmation",
+          "url": "https://forge.apps.education.fr/nsi-clemenceau/nsi-1ere/-/tree/master/2%20-%20Langages%20et%20programmation"
+        },
+        {
+          "titre": "Représentation des données : types construits",
+          "url": "https://forge.apps.education.fr/nsi-clemenceau/nsi-1ere/-/tree/master/3%20-%20Repr%C3%A9sentations%20des%20donn%C3%A9es%20-%20Types%20construits"
+        },
+        {
+          "titre": "Algorithmique",
+          "url": "https://forge.apps.education.fr/nsi-clemenceau/nsi-1ere/-/tree/master/4%20-%20Algorithmique"
+        },
+        {
+          "titre": "Traitement de données en tables",
+          "url": "https://forge.apps.education.fr/nsi-clemenceau/nsi-1ere/-/tree/master/5%20-%20Tables"
+        },
+        {
+          "titre": "Interactions homme-machine sur le Web",
+          "url": "https://forge.apps.education.fr/nsi-clemenceau/nsi-1ere/-/tree/master/6%20-%20IHM%20sur%20le%20Web"
+        },
+        {
+          "titre": "Architectures matérielles et systèmes d'exploitation",
+          "url": "https://forge.apps.education.fr/nsi-clemenceau/nsi-1ere/-/tree/master/7%20-%20Architectures%20mat%C3%A9rielles%20et%20syst%C3%A8mes%20d'exploitation"
+        }
+      ],
+      "sourceFile": "Première/NSI (option)",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "Première",
+      "matiere": "NSI (option)",
+      "chapitre": "",
+      "titre": "Cours de NSI en Première (NSI à Lyon 7)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Lycée Docteur Charles Mérieux, Lyon",
+      "url": "https://nsi.lycee-dcm.fr/premiere/",
+      "langue": "fr",
+      "sousRessources": [
+        {
+          "titre": "Introduction à Python",
+          "url": "https://nsi.lycee-dcm.fr/premiere/python/introduction/python/"
+        },
+        {
+          "titre": "Les conditions",
+          "url": "https://nsi.lycee-dcm.fr/premiere/python/conditions/booleen/"
+        },
+        {
+          "titre": "Les boucles",
+          "url": "https://nsi.lycee-dcm.fr/premiere/python/boucles/introduction/"
+        },
+        {
+          "titre": "Les chaînes de caractères",
+          "url": "https://nsi.lycee-dcm.fr/premiere/python/chaines/introduction/"
+        },
+        {
+          "titre": "Les fonctions",
+          "url": "https://nsi.lycee-dcm.fr/premiere/python/fonctions/definition/"
+        },
+        {
+          "titre": "Les tuples",
+          "url": "https://nsi.lycee-dcm.fr/premiere/python/tuples/introduction/"
+        },
+        {
+          "titre": "Les nombres entiers positifs",
+          "url": "https://nsi.lycee-dcm.fr/premiere/representation_donnees/entiers_positifs/generalites/"
+        }
+      ],
+      "sourceFile": "Première/NSI (option)",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "Première",
+      "matiere": "NSI (option)",
+      "chapitre": "",
       "titre": "Cours de NSI en Première (Python, données, architecture, réseaux)",
       "type": "link",
       "nature": "cours",
@@ -11652,6 +12479,85 @@
       "langue": "fr",
       "titrePage": "Numérique et sciences informatiques en Première | Lumni",
       "sourceFile": "Première/NSI (option)",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "Première",
+      "matiere": "Physique-Chimie",
+      "chapitre": "",
+      "titre": "Cours de physique-chimie en Première spécialité (Wissam Sabra)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Wissam Sabra (forge des communs numériques éducatifs)",
+      "url": "https://forge.apps.education.fr/wissam_sabra/cours-de-physique-chimie-au-lycee/-/tree/main/1_PC",
+      "langue": "fr",
+      "sousRessources": [
+        {
+          "titre": "Nomenclature des molécules organiques et spectroscopie IR",
+          "url": "https://forge.apps.education.fr/wissam_sabra/cours-de-physique-chimie-au-lycee/-/blob/main/1_PC/C1_nomenclature_IR/cours/1PC_C1_cours.pdf"
+        },
+        {
+          "titre": "Composition d'un système chimique",
+          "url": "https://forge.apps.education.fr/wissam_sabra/cours-de-physique-chimie-au-lycee/-/blob/main/1_PC/C2_compo_syst_chimique/cours/1PC_C2_cours.pdf"
+        },
+        {
+          "titre": "Évolution d'un système chimique et titrage",
+          "url": "https://forge.apps.education.fr/wissam_sabra/cours-de-physique-chimie-au-lycee/-/blob/main/1_PC/C3_evol_syst_chim_titrage_redox/cours/1PC_C3_cours.pdf"
+        },
+        {
+          "titre": "Structure des entités chimiques",
+          "url": "https://forge.apps.education.fr/wissam_sabra/cours-de-physique-chimie-au-lycee/-/blob/main/1_PC/C4_geometrie_entites/cours/1PC_C4_cours.pdf"
+        },
+        {
+          "titre": "Cohésion et dissolution des solides",
+          "url": "https://forge.apps.education.fr/wissam_sabra/cours-de-physique-chimie-au-lycee/-/blob/main/1_PC/C5_solutions_ioniques/cours/1PC_C5_cours.pdf"
+        },
+        {
+          "titre": "Synthèse en chimie organique",
+          "url": "https://forge.apps.education.fr/wissam_sabra/cours-de-physique-chimie-au-lycee/-/blob/main/1_PC/C6_synthese_orga/cours/1PC_C6_cours.pdf"
+        },
+        {
+          "titre": "Interactions fondamentales et champs",
+          "url": "https://forge.apps.education.fr/wissam_sabra/cours-de-physique-chimie-au-lycee/-/blob/main/1_PC/M1_champs_interactions/cours/1PC_M1_cours.pdf"
+        },
+        {
+          "titre": "Description d'un fluide au repos",
+          "url": "https://forge.apps.education.fr/wissam_sabra/cours-de-physique-chimie-au-lycee/-/blob/main/1_PC/M2_statique_fluides/cours/1PC_M2_cours.pdf"
+        },
+        {
+          "titre": "Mouvement et forces",
+          "url": "https://forge.apps.education.fr/wissam_sabra/cours-de-physique-chimie-au-lycee/-/blob/main/1_PC/M3_forces_mvt/cours/1PC_M3_cours.pdf"
+        },
+        {
+          "titre": "Énergie stockée dans la matière organique et combustions",
+          "url": "https://forge.apps.education.fr/wissam_sabra/cours-de-physique-chimie-au-lycee/-/blob/main/1_PC/E1_combustion/cours/1PC_E1_cours.pdf"
+        },
+        {
+          "titre": "Travail et énergie cinétique",
+          "url": "https://forge.apps.education.fr/wissam_sabra/cours-de-physique-chimie-au-lycee/-/blob/main/1_PC/E2_travail_Ec/cours/1PC_E2_cours.pdf"
+        },
+        {
+          "titre": "Énergie mécanique",
+          "url": "https://forge.apps.education.fr/wissam_sabra/cours-de-physique-chimie-au-lycee/-/blob/main/1_PC/E3_Em/cours/1PC_E3_cours.pdf"
+        },
+        {
+          "titre": "Aspects énergétiques des phénomènes électriques",
+          "url": "https://forge.apps.education.fr/wissam_sabra/cours-de-physique-chimie-au-lycee/-/blob/main/1_PC/E4_E_elec/cours/1PC_E4_cours.pdf"
+        },
+        {
+          "titre": "Images et couleurs",
+          "url": "https://forge.apps.education.fr/wissam_sabra/cours-de-physique-chimie-au-lycee/-/blob/main/1_PC/O1_images_couleurs/cours/1PC_O1_cours.pdf"
+        },
+        {
+          "titre": "Ondes mécaniques progressives",
+          "url": "https://forge.apps.education.fr/wissam_sabra/cours-de-physique-chimie-au-lycee/-/blob/main/1_PC/O2_ondes_meca_progressives/cours/1PC_O2_cours.pdf"
+        },
+        {
+          "titre": "Modèles ondulatoire et particulaire de la lumière",
+          "url": "https://forge.apps.education.fr/wissam_sabra/cours-de-physique-chimie-au-lycee/-/blob/main/1_PC/O3_dualite_onde_particules/cours/1PC_O3_cours.pdf"
+        }
+      ],
+      "sourceFile": "Première/Physique-Chimie",
       "courseLabel": "cours"
     },
     {
@@ -12701,6 +13607,53 @@
       "url": "https://www.lumni.fr/lycee/terminale/droits-et-grands-enjeux-du-monde-contemporain",
       "langue": "fr",
       "titrePage": "Droits et grands enjeux du monde contemporain en Terminale - Révisions & vidéos | Lumni",
+      "sourceFile": "Terminale/Enseignements technologiques",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "Terminale",
+      "matiere": "Enseignements technologiques",
+      "chapitre": "",
+      "titre": "Physique-chimie en Terminale ST2S : activités et TP corrigés (Alexandre Jedrecy)",
+      "type": "link",
+      "nature": "ressource",
+      "source": "Alexandre Jedrecy (forge des communs numériques éducatifs)",
+      "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/stssTerminale",
+      "langue": "fr",
+      "sousRessources": [
+        {
+          "titre": "Composition des milieux naturels et biologiques",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/stssTerminale/analyser_composition_milieux"
+        },
+        {
+          "titre": "Sécurité chimique et environnement",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/stssTerminale/securite_chimique_environnement"
+        },
+        {
+          "titre": "Sécurité routière",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/stssTerminale/securite_routiere"
+        },
+        {
+          "titre": "Physique et imagerie médicale",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/stssTerminale/physique_imagerie_medicale"
+        },
+        {
+          "titre": "Représentation des molécules organiques",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/stssTerminale/representation_molecules_organiques"
+        },
+        {
+          "titre": "Biomolécules et alimentation",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/stssTerminale/biomolecules_alimentation"
+        },
+        {
+          "titre": "Sécurité physico-chimique de l'alimentation",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/stssTerminale/securite_physico-chimique_alimentation"
+        },
+        {
+          "titre": "Molécules et médicaments",
+          "url": "https://forge.apps.education.fr/jedrecyalexandre/cours_physique-chimie_Lycee_GT/-/tree/main/stssTerminale/molecule_medicament"
+        }
+      ],
       "sourceFile": "Terminale/Enseignements technologiques",
       "courseLabel": "cours"
     },
@@ -14313,6 +15266,65 @@
       "url": "https://www.youtube.com/@YMONKA",
       "langue": "fr",
       "sourceFile": "Terminale/Mathématiques",
+      "courseLabel": "cours"
+    },
+    {
+      "niveau": "Terminale",
+      "matiere": "NSI (option)",
+      "chapitre": "",
+      "titre": "Cours de NSI en Terminale (NSI à Lyon 7)",
+      "type": "link",
+      "nature": "cours",
+      "source": "Lycée Docteur Charles Mérieux, Lyon",
+      "url": "https://nsi.lycee-dcm.fr/terminale/",
+      "langue": "fr",
+      "sousRessources": [
+        {
+          "titre": "Complexité",
+          "url": "https://nsi.lycee-dcm.fr/premiere/algorithmique/complexite/introduction/"
+        },
+        {
+          "titre": "Programmation dynamique",
+          "url": "https://nsi.lycee-dcm.fr/terminale/algorithmique/programmation_dynamique/introduction/"
+        },
+        {
+          "titre": "Programmation orientée objet",
+          "url": "https://nsi.lycee-dcm.fr/terminale/structures_de_donnees/poo/introduction/"
+        },
+        {
+          "titre": "Listes",
+          "url": "https://nsi.lycee-dcm.fr/terminale/structures_de_donnees/listes/introduction/"
+        },
+        {
+          "titre": "Piles et files",
+          "url": "https://nsi.lycee-dcm.fr/terminale/structures_de_donnees/piles_files/introduction/"
+        },
+        {
+          "titre": "Dictionnaires",
+          "url": "https://nsi.lycee-dcm.fr/terminale/structures_de_donnees/dictionnaires/introduction/"
+        },
+        {
+          "titre": "Arbres binaires",
+          "url": "https://nsi.lycee-dcm.fr/terminale/structures_de_donnees/arbres/introduction/"
+        },
+        {
+          "titre": "Récursivité",
+          "url": "https://nsi.lycee-dcm.fr/terminale/programmation/recursivite/introduction/"
+        },
+        {
+          "titre": "Bases de données : modèle relationnel",
+          "url": "https://nsi.lycee-dcm.fr/terminale/bases_de_donnees/modele_relationnel/"
+        },
+        {
+          "titre": "Le langage SQL",
+          "url": "https://nsi.lycee-dcm.fr/terminale/bases_de_donnees/sql/"
+        },
+        {
+          "titre": "Approximation des nombres réels",
+          "url": "https://nsi.lycee-dcm.fr/premiere/representation_donnees/reels/ecriture_scientifique/"
+        }
+      ],
+      "sourceFile": "Terminale/NSI (option)",
       "courseLabel": "cours"
     },
     {
